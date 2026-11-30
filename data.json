@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-11-30T17:50:14.653174-05:00",
+  "asOf": "2026-11-30T17:52:18.172094-05:00",
   "date": "2026-11-30",
   "snapshotDate": "2026-11-30",
   "dataMode": "INTRADAY",
@@ -10,8 +10,8 @@
       "name": "Amazon.com, Inc.",
       "exchange": "NasdaqGS",
       "sector": "電商",
-      "price": 258.8891,
-      "changePct": 0.05762885,
+      "price": 258.7493,
+      "changePct": 0.0035973804,
       "marketCap": 2797791084544.0,
       "volume": 45178723.0,
       "averageVolume": 41432692.0,
@@ -199,8 +199,8 @@
       "name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
       "sector": "通訊服務",
-      "price": 633.49,
-      "changePct": 0.0031602967,
+      "price": 633.66,
+      "changePct": 0.029993914,
       "marketCap": 1619302023168.0,
       "volume": 19237307.0,
       "averageVolume": 20986763.0,
@@ -221,7 +221,7 @@
       "volumeRatio": 1.1325782894612257,
       "historicalDataSource": "YAHOO_HISTORY_BACKUP",
       "atr": 23.5393,
-      "atrPct": 3.72,
+      "atrPct": 3.71,
       "support": 627.2511,
       "resistance": 648.45,
       "entryLow": 622.5433,
@@ -256,8 +256,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 9,
-      "rankChange": 5
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "PLTR",
@@ -321,8 +321,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "JNJ",
@@ -386,8 +386,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -448,8 +448,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -513,16 +513,16 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 10,
-      "rankChange": 2
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc.",
       "exchange": "NasdaqGS",
       "sector": "半導體",
-      "price": 145.96,
-      "changePct": 0.71069765,
+      "price": 145.6775,
+      "changePct": 0.5157751,
       "marketCap": 130403065856.0,
       "volume": 33699827.0,
       "averageVolume": 24316742.0,
@@ -543,7 +543,7 @@
       "volumeRatio": 1.0032336037255773,
       "historicalDataSource": "YAHOO_HISTORY_BACKUP",
       "atr": 14.5064,
-      "atrPct": 9.94,
+      "atrPct": 9.96,
       "support": 117.8,
       "resistance": 207.61,
       "entryLow": null,
@@ -579,8 +579,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 11,
-      "rankChange": 2
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -642,8 +642,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 12,
-      "rankChange": 2
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -706,8 +706,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 7,
-      "rankChange": -4
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -772,8 +772,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -837,8 +837,70 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "exchange": "NasdaqGS",
+      "sector": "半導體",
+      "price": 170.95,
+      "changePct": 0.12885915,
+      "marketCap": 182681092096.0,
+      "volume": 22474063.0,
+      "averageVolume": 13326104.0,
+      "fpe": 14.0152855,
+      "forwardEps": 12.1817,
+      "epsGrowthPct": 26.579818843629234,
+      "analysts": 28,
+      "priceAvg50": 175.90579986572266,
+      "priceAvg200": 171.31730026245117,
+      "roe": 0.52814996,
+      "margin": 0.31605,
+      "debt": 52.604,
+      "earningsDate": "2027-02-03",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [],
+      "priceAvg20": 167.44950103759766,
+      "volumeRatio": 1.438404182525094,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 10.0229,
+      "atrPct": 5.86,
+      "support": 167.4495,
+      "resistance": 183.4,
+      "entryLow": null,
+      "entryPrice": null,
+      "entryHigh": null,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward": null,
+      "entryType": "暫無訊號",
+      "entryStatus": "等待",
+      "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
+      "score": 63,
+      "label": "觀察",
+      "risk": "低",
+      "reasons": [
+        "摘要｜短線維持正向、FPE偏低",
+        "核心優勢｜短線維持正向、FPE偏低",
+        "主要風險｜目前未偵測到明顯風險",
+        "判斷｜目前量化優勢有限",
+        "＋8｜短線維持正向",
+        "＋20｜FPE偏低",
+        "＋20｜預估EPS高成長"
+      ],
+      "eventSignals": [],
+      "qualityScore": 92,
+      "profiles": [
+        "value",
+        "quality"
+      ],
+      "rank": 14,
+      "previousRank": null,
+      "rankChange": null
     },
     {
       "ticker": "WMT",
@@ -901,17 +963,17 @@
         "momentum",
         "quality"
       ],
-      "rank": 14,
-      "previousRank": 8,
-      "rankChange": -6
+      "rank": 15,
+      "previousRank": 14,
+      "rankChange": -1
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "exchange": "NYSE",
       "sector": "半導體",
-      "price": 366.4,
-      "changePct": 0.28190568,
+      "price": 366.5,
+      "changePct": 0.30927688,
       "marketCap": 1894981566464.0,
       "volume": 17190723.0,
       "averageVolume": 13270076.0,
@@ -966,17 +1028,17 @@
         "value",
         "quality"
       ],
-      "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "rank": 16,
+      "previousRank": 15,
+      "rankChange": -1
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
       "exchange": "NasdaqGS",
       "sector": "半導體",
-      "price": 324.7,
-      "changePct": 0.12335011,
+      "price": 324.5,
+      "changePct": 0.061675057,
       "marketCap": 1548088115200.0,
       "volume": 35481327.0,
       "averageVolume": 26934236.0,
@@ -1031,9 +1093,9 @@
         "value",
         "quality"
       ],
-      "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "rank": 17,
+      "previousRank": 16,
+      "rankChange": -1
     },
     {
       "ticker": "ASML",
@@ -1096,17 +1158,17 @@
         "value",
         "quality"
       ],
-      "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "rank": 18,
+      "previousRank": 17,
+      "rankChange": -1
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
       "sector": "半導體",
-      "price": 151.38,
-      "changePct": -0.76696044,
+      "price": 151.5125,
+      "changePct": -0.68010885,
       "marketCap": 3683624943616.0,
       "volume": 279804220.0,
       "averageVolume": 185815038.0,
@@ -1127,7 +1189,7 @@
       "volumeRatio": 0.7730241600857946,
       "historicalDataSource": "YAHOO_HISTORY_BACKUP",
       "atr": 14.6519,
-      "atrPct": 9.68,
+      "atrPct": 9.67,
       "support": 124.5,
       "resistance": 209.98,
       "entryLow": null,
@@ -1161,9 +1223,9 @@
         "value",
         "quality"
       ],
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null
+      "rank": 19,
+      "previousRank": 18,
+      "rankChange": -1
     },
     {
       "ticker": "ORCL",
@@ -1227,76 +1289,9 @@
         "value",
         "quality"
       ],
-      "rank": 19,
-      "previousRank": 15,
-      "rankChange": -4
-    },
-    {
-      "ticker": "XOM",
-      "name": "ExxonMobil Holdings Corporation",
-      "exchange": "NYSE",
-      "sector": "石油能源",
-      "price": 161.7,
-      "changePct": 0.12383712,
-      "marketCap": 658794414080.0,
-      "volume": 26191730.0,
-      "averageVolume": 13705385.0,
-      "fpe": 12.935274,
-      "forwardEps": 12.48524,
-      "epsGrowthPct": -8.889539173096338,
-      "analysts": 22,
-      "priceAvg50": 168.74579956054689,
-      "priceAvg200": 157.03059989929199,
-      "roe": 0.15528,
-      "margin": 0.10463,
-      "debt": 12.568,
-      "earningsDate": "2027-01-29",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [],
-      "priceAvg20": 165.1159996032715,
-      "volumeRatio": 1.6785447856188398,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 3.5307,
-      "atrPct": 2.18,
-      "support": 157.0306,
-      "resistance": 188.5,
-      "entryLow": 156.3245,
-      "entryPrice": 157.3131,
-      "entryHigh": 158.0898,
-      "stopLoss": 153.0762,
-      "takeProfit1": 188.5,
-      "takeProfit2": 192.7369,
-      "riskReward": 7.36,
-      "entryType": "支撐回踩",
-      "entryStatus": "價格偏高／不追",
-      "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
-      "score": 55,
-      "label": "觀察",
-      "risk": "中",
-      "reasons": [
-        "摘要｜站上200日均線、短線維持正向、預估EPS下滑；注意：EPS成長轉弱",
-        "核心優勢｜站上200日均線、短線維持正向",
-        "主要風險｜EPS成長轉弱",
-        "判斷｜目前量化優勢有限",
-        "＋25｜站上200日均線",
-        "＋8｜短線維持正向",
-        "＋20｜FPE偏低",
-        "⚠｜EPS成長轉弱"
-      ],
-      "eventSignals": [
-        "跌破50日線",
-        "量能放大"
-      ],
-      "qualityScore": 86,
-      "profiles": [
-        "momentum",
-        "value",
-        "quality"
-      ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 19,
+      "rankChange": -1
     }
   ],
   "coverage": 100,
@@ -1375,8 +1370,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "price": 151.38,
-      "changePct": -0.76696044,
+      "price": 151.5125,
+      "changePct": -0.68010885,
       "score": 55,
       "label": "觀察",
       "risk": "低",
@@ -1398,8 +1393,8 @@
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "exchange": "NasdaqGS",
-      "price": 258.8891,
-      "changePct": 0.05762885,
+      "price": 258.7493,
+      "changePct": 0.0035973804,
       "score": 80,
       "label": "進場候選",
       "risk": "低",
@@ -1421,8 +1416,8 @@
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "exchange": "NasdaqGS",
-      "price": 293.71,
-      "changePct": -0.49126312,
+      "price": 293.77,
+      "changePct": -0.47093597,
       "score": 43,
       "label": "暫不優先",
       "risk": "低",
@@ -1444,8 +1439,8 @@
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
-      "price": 633.49,
-      "changePct": 0.0031602967,
+      "price": 633.66,
+      "changePct": 0.029993914,
       "score": 76,
       "label": "值得研究",
       "risk": "低",
@@ -1467,8 +1462,8 @@
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
       "exchange": "NasdaqGS",
-      "price": 411.68,
-      "changePct": -0.49549663,
+      "price": 411.6141,
+      "changePct": -0.51142186,
       "score": 52,
       "label": "高風險觀察",
       "risk": "高",
