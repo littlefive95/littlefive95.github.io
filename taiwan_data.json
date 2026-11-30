@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-01T04:22:17.402444+08:00",
+  "asOf": "2026-12-01T04:37:14.826753+08:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-11-30",
   "dataMode": "LATEST_CLOSE",
@@ -156,7 +156,7 @@
       "priceAvg200": 67.00400018692017,
       "volumeRatio": 5.564493631516169,
       "fpe": null,
-      "valuation": 22.786377,
+      "valuation": 25.034012,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -187,8 +187,7 @@
         "⚠｜單日漲幅偏大"
       ],
       "profiles": [
-        "momentum",
-        "value"
+        "momentum"
       ],
       "qualityScore": 52,
       "eventSignals": [
@@ -226,12 +225,12 @@
       "priceAvg50": 1407.3,
       "priceAvg200": 1464.085,
       "volumeRatio": 2.3282140643363936,
-      "fpe": 48.394306,
-      "valuation": 48.394306,
+      "fpe": 46.42857,
+      "valuation": 46.42857,
       "valuationSource": "FPE",
       "fpeSource": "YAHOO_FORWARD_PE",
       "valuationConfidence": 100,
-      "forwardEps": 33.57833,
+      "forwardEps": 35.0,
       "forwardEpsSource": "YAHOO_INFO",
       "forwardEpsAnalysts": 6,
       "forwardEpsLow": 24.83,
