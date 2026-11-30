@@ -5095,7 +5095,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -5.9471,
-            "5": -18.2279
+            "5": -18.2279,
+            "20": -18.1723
           },
           "referenceClose": 431.809998,
           "maxRunup20dPct": -3.1773,
@@ -5119,7 +5120,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -5.3015,
-            "5": -29.743
+            "5": -29.743,
+            "20": -30.7534
           },
           "referenceClose": 934.27002,
           "maxRunup20dPct": -2.9681,
@@ -5145,7 +5147,8 @@
           ],
           "returnsPct": {
             "1": -7.9789,
-            "5": -33.3976
+            "5": -33.3976,
+            "20": -27.2403
           },
           "referenceClose": 700.469971,
           "maxRunup20dPct": -3.1379,
@@ -5169,7 +5172,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -3.732,
-            "5": -16.6797
+            "5": -16.6797,
+            "20": -20.144
           },
           "referenceClose": 433.279999,
           "maxRunup20dPct": 0.1016,
@@ -5193,7 +5197,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -10.0485,
-            "5": -38.8339
+            "5": -38.8339,
+            "20": -35.6325
           },
           "referenceClose": 218.339996,
           "maxRunup20dPct": -4.9144,
@@ -5217,7 +5222,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -3.8666,
-            "5": -11.1171
+            "5": -11.1171,
+            "20": -9.9348
           },
           "referenceClose": 312.940002,
           "maxRunup20dPct": 1.3613,
@@ -5241,7 +5247,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -6.5525,
-            "5": -19.0398
+            "5": -19.0398,
+            "20": -20.8796
           },
           "referenceClose": 1675.699951,
           "maxRunup20dPct": -3.9649,
@@ -5265,7 +5272,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -10.8789,
-            "5": -28.6042
+            "5": -28.6042,
+            "20": -25.0485
           },
           "referenceClose": 566.419983,
           "maxRunup20dPct": 4.8692,
@@ -5289,7 +5297,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -4.2986,
-            "5": -21.3477
+            "5": -21.3477,
+            "20": -30.9904
           },
           "referenceClose": 34.43,
           "maxRunup20dPct": -2.7011,
@@ -5313,7 +5322,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": 4.4576,
-            "5": 7.2567
+            "5": 7.2567,
+            "20": -2.1762
           },
           "referenceClose": 247.220001,
           "maxRunup20dPct": 9.9264,
@@ -5337,7 +5347,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -4.2217,
-            "5": -15.0051
+            "5": -15.0051,
+            "20": -29.5657
           },
           "referenceClose": 213.660004,
           "maxRunup20dPct": -1.7224,
@@ -5361,7 +5372,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -0.587,
-            "5": 7.96
+            "5": 7.96,
+            "20": -1.7506
           },
           "referenceClose": 97.110001,
           "maxRunup20dPct": 9.3605,
@@ -5385,7 +5397,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": 1.3575,
-            "5": 3.1351
+            "5": 3.1351,
+            "20": 4.9343
           },
           "referenceClose": 92.82,
           "maxRunup20dPct": 8.3387,
@@ -5433,7 +5446,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -1.411,
-            "5": 6.7353
+            "5": 6.7353,
+            "20": 4.2373
           },
           "referenceClose": 243.789993,
           "maxRunup20dPct": 12.9415,
@@ -5457,7 +5471,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -7.8449,
-            "5": -8.6993
+            "5": -8.6993,
+            "20": -42.3669
           },
           "referenceClose": 141.619995,
           "maxRunup20dPct": 3.1422,
@@ -5481,7 +5496,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -8.5729,
-            "5": -44.5695
+            "5": -44.5695,
+            "20": -44.0334
           },
           "referenceClose": 919.530029,
           "maxRunup20dPct": -3.4724,
@@ -5505,7 +5521,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -8.6055,
-            "5": -24.6424
+            "5": -24.6424,
+            "20": -26.6667
           },
           "referenceClose": 222.300003,
           "maxRunup20dPct": -0.8097,
@@ -5529,7 +5546,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -1.5524,
-            "5": 1.0922
+            "5": 1.0922,
+            "20": -7.034
           },
           "referenceClose": 530.140015,
           "maxRunup20dPct": 5.4721,
@@ -5553,7 +5571,8 @@
           "dataQualityFlags": [],
           "returnsPct": {
             "1": -3.7572,
-            "5": -11.8519
+            "5": -11.8519,
+            "20": -10.6363
           },
           "referenceClose": 108.589996,
           "maxRunup20dPct": 0.1658,
@@ -8160,7 +8179,7 @@
             "5": 0.7358
           },
           "referenceClose": 422.649994,
-          "maxRunup20dPct": 1.9733,
+          "maxRunup20dPct": 2.2146,
           "maxDrawdown20dPct": -5.184,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -8553,7 +8572,7 @@
             "5": 1.0186
           },
           "referenceClose": 422.160004,
-          "maxRunup20dPct": 2.0916,
+          "maxRunup20dPct": 2.3332,
           "maxDrawdown20dPct": -5.0739,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -9841,7 +9860,7 @@
             "5": -9.1241
           },
           "referenceClose": 172.399994,
-          "maxRunup20dPct": 0.3782,
+          "maxRunup20dPct": 0.4756,
           "maxDrawdown20dPct": -17.471,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -9992,7 +10011,7 @@
             "5": -8.5413
           },
           "referenceClose": 177.139999,
-          "maxRunup20dPct": 0.2202,
+          "maxRunup20dPct": 1.8403,
           "maxDrawdown20dPct": -15.8123,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -10184,7 +10203,7 @@
             "5": -10.4325
           },
           "referenceClose": 171.580002,
-          "maxRunup20dPct": 0.408,
+          "maxRunup20dPct": 0.9558,
           "maxDrawdown20dPct": -17.0766,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -10531,7 +10550,7 @@
             "5": -13.0631
           },
           "referenceClose": 172.470001,
-          "maxRunup20dPct": 0.2609,
+          "maxRunup20dPct": 4.5979,
           "maxDrawdown20dPct": -13.5328,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -10725,7 +10744,7 @@
             "5": -11.3782
           },
           "referenceClose": 390.220001,
-          "maxRunup20dPct": 0.9251,
+          "maxRunup20dPct": 2.8087,
           "maxDrawdown20dPct": -11.76,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -10868,7 +10887,7 @@
             "5": -3.8482
           },
           "referenceClose": 356.269989,
-          "maxRunup20dPct": 0.2414,
+          "maxRunup20dPct": 0.9066,
           "maxDrawdown20dPct": -4.4096,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -10940,7 +10959,7 @@
             "5": -14.5842
           },
           "referenceClose": 167.990005,
-          "maxRunup20dPct": -0.5119,
+          "maxRunup20dPct": 3.1133,
           "maxDrawdown20dPct": -15.3045,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11021,7 +11040,7 @@
             "5": -4.5992
           },
           "referenceClose": 626.409973,
-          "maxRunup20dPct": 0.5827,
+          "maxRunup20dPct": 1.6299,
           "maxDrawdown20dPct": -10.8124,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11045,7 +11064,7 @@
             "5": -1.8633
           },
           "referenceClose": 168.520004,
-          "maxRunup20dPct": 1.4716,
+          "maxRunup20dPct": 7.0496,
           "maxDrawdown20dPct": -11.5061,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11213,7 +11232,7 @@
             "5": -1.0488
           },
           "referenceClose": 352.779999,
-          "maxRunup20dPct": 1.1253,
+          "maxRunup20dPct": 1.9049,
           "maxDrawdown20dPct": -3.4639,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -11358,7 +11377,7 @@
             "5": -0.6422
           },
           "referenceClose": 160.389999,
-          "maxRunup20dPct": 4.2023,
+          "maxRunup20dPct": 7.9993,
           "maxDrawdown20dPct": -11.2912,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11384,7 +11403,7 @@
             "5": 1.5063
           },
           "referenceClose": 379.73999,
-          "maxRunup20dPct": 3.7104,
+          "maxRunup20dPct": 5.646,
           "maxDrawdown20dPct": -9.3248,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11511,7 +11530,7 @@
             "5": 0.0024
           },
           "referenceClose": 416.769989,
-          "maxRunup20dPct": 2.3754,
+          "maxRunup20dPct": 3.6567,
           "maxDrawdown20dPct": -3.8462,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -11631,7 +11650,7 @@
             "5": 0.6138
           },
           "referenceClose": 351.910004,
-          "maxRunup20dPct": 1.3754,
+          "maxRunup20dPct": 2.1568,
           "maxDrawdown20dPct": -3.2253,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -11727,7 +11746,7 @@
             "5": -0.2789
           },
           "referenceClose": 35.849998,
-          "maxRunup20dPct": 3.3752,
+          "maxRunup20dPct": 4.4073,
           "maxDrawdown20dPct": -8.2566,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -11775,7 +11794,7 @@
             "5": -1.026
           },
           "referenceClose": 166.669998,
-          "maxRunup20dPct": 2.46,
+          "maxRunup20dPct": 8.2378,
           "maxDrawdown20dPct": -10.5238,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -11799,7 +11818,7 @@
             "5": 2.9509
           },
           "referenceClose": 156.559998,
-          "maxRunup20dPct": 6.7514,
+          "maxRunup20dPct": 10.6413,
           "maxDrawdown20dPct": -9.1211,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -12119,7 +12138,7 @@
             "5": 0.8881
           },
           "referenceClose": 352.450012,
-          "maxRunup20dPct": 1.22,
+          "maxRunup20dPct": 2.0003,
           "maxDrawdown20dPct": -3.3735,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -12289,7 +12308,7 @@
             "5": 4.4169
           },
           "referenceClose": 156.669998,
-          "maxRunup20dPct": 6.6765,
+          "maxRunup20dPct": 10.5636,
           "maxDrawdown20dPct": -9.1849,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -12435,7 +12454,8 @@
           "takeProfit1": 284.411,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -4.0992
+            "1": -4.0992,
+            "5": -1.2628
           },
           "referenceClose": 257.369995,
           "maxRunup20dPct": 1.9855,
@@ -12458,7 +12478,8 @@
           "takeProfit1": 317.2,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -7.699
+            "1": -7.699,
+            "5": -1.3648
           },
           "referenceClose": 285.75,
           "maxRunup20dPct": 4.3675,
@@ -12481,7 +12502,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -12.1852
+            "1": -12.1852,
+            "5": -9.8976
           },
           "referenceClose": 346.649994,
           "maxRunup20dPct": -1.05,
@@ -12504,7 +12526,8 @@
           "takeProfit1": 559.15,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -2.7654
+            "1": -2.7654,
+            "5": -1.0937
           },
           "referenceClose": 498.299988,
           "maxRunup20dPct": 2.1774,
@@ -12529,10 +12552,11 @@
             "Forward PE 異常範圍，已標記供核對"
           ],
           "returnsPct": {
-            "1": -7.636
+            "1": -7.636,
+            "5": 6.8348
           },
           "referenceClose": 374.410004,
-          "maxRunup20dPct": 5.1868,
+          "maxRunup20dPct": 7.1499,
           "maxDrawdown20dPct": -8.034,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -12552,7 +12576,8 @@
           "takeProfit1": 658.52,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -13.2464
+            "1": -13.2464,
+            "5": -13.2157
           },
           "referenceClose": 489.190002,
           "maxRunup20dPct": -2.3386,
@@ -12575,10 +12600,11 @@
           "takeProfit1": 370.3471,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -1.9043
+            "1": -1.9043,
+            "5": 2.6717
           },
           "referenceClose": 349.209991,
-          "maxRunup20dPct": 2.1592,
+          "maxRunup20dPct": 2.9467,
           "maxDrawdown20dPct": -2.477,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -12598,7 +12624,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -12.019
+            "1": -12.019,
+            "5": -1.5736
           },
           "referenceClose": 296.779999,
           "maxRunup20dPct": 3.8749,
@@ -12621,7 +12648,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -10.7102
+            "1": -10.7102,
+            "5": -4.9833
           },
           "referenceClose": 338.929993,
           "maxRunup20dPct": 4.1247,
@@ -12644,10 +12672,11 @@
           "takeProfit1": 202.63,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -6.6307
+            "1": -6.6307,
+            "5": 12.0315
           },
           "referenceClose": 153.679993,
-          "maxRunup20dPct": 7.2033,
+          "maxRunup20dPct": 12.7147,
           "maxDrawdown20dPct": -7.418,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -12667,7 +12696,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -9.4805
+            "1": -9.4805,
+            "5": 0.355
           },
           "referenceClose": 352.089996,
           "maxRunup20dPct": 9.8867,
@@ -12690,7 +12720,8 @@
           "takeProfit1": 433.72,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -8.351
+            "1": -8.351,
+            "5": -8.3298
           },
           "referenceClose": 377.440002,
           "maxRunup20dPct": 2.9939,
@@ -12715,7 +12746,8 @@
             "ROE超過200%，需核對股東權益基期"
           ],
           "returnsPct": {
-            "1": -12.3478
+            "1": -12.3478,
+            "5": -2.2498
           },
           "referenceClose": 521.390015,
           "maxRunup20dPct": 6.3312,
@@ -12738,7 +12770,8 @@
           "takeProfit1": 173.59,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": 0.9056
+            "1": 0.9056,
+            "5": 2.9848
           },
           "referenceClose": 167.850006,
           "maxRunup20dPct": 3.9976,
@@ -12761,7 +12794,8 @@
           "takeProfit1": 100.56,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": 0.9366
+            "1": 0.9366,
+            "5": 1.3633
           },
           "referenceClose": 96.089996,
           "maxRunup20dPct": 2.7995,
@@ -12784,7 +12818,8 @@
           "takeProfit1": 131.82,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": 1.5154
+            "1": 1.5154,
+            "5": 5.6252
           },
           "referenceClose": 126.040001,
           "maxRunup20dPct": 5.6728,
@@ -12807,7 +12842,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -12.8966
+            "1": -12.8966,
+            "5": 4.1174
           },
           "referenceClose": 214.940002,
           "maxRunup20dPct": 9.2537,
@@ -12830,7 +12866,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -6.6347
+            "1": -6.6347,
+            "5": -2.2401
           },
           "referenceClose": 1356.199951,
           "maxRunup20dPct": 4.315,
@@ -12853,7 +12890,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -10.0206
+            "1": -10.0206,
+            "5": -5.3957
           },
           "referenceClose": 203.679993,
           "maxRunup20dPct": 6.633,
@@ -12876,7 +12914,8 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {
-            "1": -4.2872
+            "1": -4.2872,
+            "5": 2.471
           },
           "referenceClose": 94.699997,
           "maxRunup20dPct": 2.6822,
@@ -12932,7 +12971,7 @@
             "1": 10.2975
           },
           "referenceClose": 149.940002,
-          "maxRunup20dPct": 12.6784,
+          "maxRunup20dPct": 20.3148,
           "maxDrawdown20dPct": 3.6281,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13001,7 +13040,7 @@
             "1": 1.9033
           },
           "referenceClose": 342.559998,
-          "maxRunup20dPct": 4.1423,
+          "maxRunup20dPct": 4.9451,
           "maxDrawdown20dPct": 0.7502,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13143,7 +13182,7 @@
             "1": 1.8737
           },
           "referenceClose": 401.869995,
-          "maxRunup20dPct": 6.1712,
+          "maxRunup20dPct": 7.4999,
           "maxDrawdown20dPct": 0.5325,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13327,7 +13366,7 @@
             "1": -1.0558
           },
           "referenceClose": 208.369995,
-          "maxRunup20dPct": 1.7037,
+          "maxRunup20dPct": 3.1434,
           "maxDrawdown20dPct": -1.4541,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13493,7 +13532,7 @@
             "1": 1.4295
           },
           "referenceClose": 349.079987,
-          "maxRunup20dPct": 2.1972,
+          "maxRunup20dPct": 2.985,
           "maxDrawdown20dPct": -1.1315,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13532,7 +13571,7 @@
             "1": 1.2417
           },
           "referenceClose": 206.169998,
-          "maxRunup20dPct": 2.789,
+          "maxRunup20dPct": 4.2441,
           "maxDrawdown20dPct": 0.0048,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13555,7 +13594,7 @@
             "1": 1.7258
           },
           "referenceClose": 336.079987,
-          "maxRunup20dPct": 3.5587,
+          "maxRunup20dPct": 5.2011,
           "maxDrawdown20dPct": -1.9579,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13601,7 +13640,7 @@
             "1": -7.8385
           },
           "referenceClose": 297.25,
-          "maxRunup20dPct": -2.8192,
+          "maxRunup20dPct": -1.5643,
           "maxDrawdown20dPct": -17.6552,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13670,7 +13709,7 @@
             "1": -0.254
           },
           "referenceClose": 165.380005,
-          "maxRunup20dPct": 2.1587,
+          "maxRunup20dPct": 9.0821,
           "maxDrawdown20dPct": -6.0467,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13739,7 +13778,7 @@
             "1": -3.977
           },
           "referenceClose": 313.549988,
-          "maxRunup20dPct": -1.3937,
+          "maxRunup20dPct": -0.1339,
           "maxDrawdown20dPct": -11.3379,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13762,7 +13801,7 @@
             "1": -9.0991
           },
           "referenceClose": 144.740005,
-          "maxRunup20dPct": -2.7567,
+          "maxRunup20dPct": -2.0174,
           "maxDrawdown20dPct": -18.6127,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13838,7 +13877,7 @@
             "1": -3.1155
           },
           "referenceClose": 252.289993,
-          "maxRunup20dPct": -2.2712,
+          "maxRunup20dPct": 1.1851,
           "maxDrawdown20dPct": -6.4727,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -13861,7 +13900,7 @@
             "1": 1.8259
           },
           "referenceClose": 416.779999,
-          "maxRunup20dPct": 2.373,
+          "maxRunup20dPct": 3.6542,
           "maxDrawdown20dPct": -0.7942,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13884,7 +13923,7 @@
             "1": 4.5465
           },
           "referenceClose": 258.440002,
-          "maxRunup20dPct": 4.5968,
+          "maxRunup20dPct": 10.3467,
           "maxDrawdown20dPct": -5.274,
           "stopHitWithin20d": true,
           "targetHitWithin20d": false
@@ -13907,7 +13946,7 @@
             "1": -1.2497
           },
           "referenceClose": 496.130005,
-          "maxRunup20dPct": -0.5422,
+          "maxRunup20dPct": 0.8748,
           "maxDrawdown20dPct": -3.7772,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13930,7 +13969,7 @@
             "1": 0.4265
           },
           "referenceClose": 354.070007,
-          "maxRunup20dPct": 0.7569,
+          "maxRunup20dPct": 1.5336,
           "maxDrawdown20dPct": -2.5249,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13976,7 +14015,7 @@
             "1": -1.7519
           },
           "referenceClose": 413.269989,
-          "maxRunup20dPct": -1.3308,
+          "maxRunup20dPct": 3.2933,
           "maxDrawdown20dPct": -10.3734,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -13999,7 +14038,7 @@
             "1": -0.0731
           },
           "referenceClose": 301.079987,
-          "maxRunup20dPct": 0.0631,
+          "maxRunup20dPct": 4.0023,
           "maxDrawdown20dPct": -7.6657,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14024,7 +14063,7 @@
             "1": -1.1802
           },
           "referenceClose": 384.679993,
-          "maxRunup20dPct": -0.247,
+          "maxRunup20dPct": 4.2893,
           "maxDrawdown20dPct": -7.0292,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14048,7 +14087,7 @@
           },
           "referenceClose": 276.459991,
           "maxRunup20dPct": 1.2371,
-          "maxDrawdown20dPct": -1.0888,
+          "maxDrawdown20dPct": -1.389,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
         },
@@ -14070,7 +14109,7 @@
             "1": 1.4952
           },
           "referenceClose": 161.179993,
-          "maxRunup20dPct": 2.2149,
+          "maxRunup20dPct": 7.4699,
           "maxDrawdown20dPct": -5.9995,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14093,7 +14132,7 @@
             "1": -0.7501
           },
           "referenceClose": 111.980003,
-          "maxRunup20dPct": -0.7323,
+          "maxRunup20dPct": 7.1263,
           "maxDrawdown20dPct": -8.9927,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14116,7 +14155,7 @@
             "1": -0.5475
           },
           "referenceClose": 273.950012,
-          "maxRunup20dPct": -0.3614,
+          "maxRunup20dPct": 6.8078,
           "maxDrawdown20dPct": -10.6516,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14139,7 +14178,7 @@
             "1": -3.913
           },
           "referenceClose": 155.380005,
-          "maxRunup20dPct": -3.2244,
+          "maxRunup20dPct": -2.1882,
           "maxDrawdown20dPct": -9.1453,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14162,7 +14201,7 @@
             "1": 2.243
           },
           "referenceClose": 164.960007,
-          "maxRunup20dPct": 2.4188,
+          "maxRunup20dPct": 9.3598,
           "maxDrawdown20dPct": -5.8075,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14185,7 +14224,7 @@
             "1": -3.8856
           },
           "referenceClose": 323.76001,
-          "maxRunup20dPct": -3.7713,
+          "maxRunup20dPct": 0.3799,
           "maxDrawdown20dPct": -10.5912,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14208,7 +14247,7 @@
             "1": -2.0247
           },
           "referenceClose": 276.579987,
-          "maxRunup20dPct": -1.8006,
+          "maxRunup20dPct": 0.2603,
           "maxDrawdown20dPct": -5.7445,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14231,7 +14270,7 @@
             "1": -0.0412
           },
           "referenceClose": 48.560001,
-          "maxRunup20dPct": 0.3501,
+          "maxRunup20dPct": 1.6268,
           "maxDrawdown20dPct": -3.3361,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14254,7 +14293,7 @@
             "1": 0.8924
           },
           "referenceClose": 352.98999,
-          "maxRunup20dPct": 1.4986,
+          "maxRunup20dPct": 4.0426,
           "maxDrawdown20dPct": -4.4647,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14277,7 +14316,7 @@
             "1": -1.9645
           },
           "referenceClose": 349.200012,
-          "maxRunup20dPct": -1.7268,
+          "maxRunup20dPct": 1.4777,
           "maxDrawdown20dPct": -8.047,
           "stopHitWithin20d": false,
           "targetHitWithin20d": false
@@ -14303,8 +14342,14 @@
           "stopLoss": 1348.9775,
           "takeProfit1": 1475.25,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 1392.219971
+          "returnsPct": {
+            "1": 0.0115
+          },
+          "referenceClose": 1392.219971,
+          "maxRunup20dPct": 0.8662,
+          "maxDrawdown20dPct": -0.6622,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "ABBV",
@@ -14320,8 +14365,14 @@
           "stopLoss": 283.6588,
           "takeProfit1": 308.5012,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 294.480011
+          "returnsPct": {
+            "1": -0.8829
+          },
+          "referenceClose": 294.480011,
+          "maxRunup20dPct": -0.4245,
+          "maxDrawdown20dPct": -1.6945,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "MSFT",
@@ -14337,8 +14388,14 @@
           "stopLoss": 461.4348,
           "takeProfit1": 559.15,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 489.929993
+          "returnsPct": {
+            "1": 0.596
+          },
+          "referenceClose": 489.929993,
+          "maxRunup20dPct": 2.1513,
+          "maxDrawdown20dPct": -0.2245,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "AAPL",
@@ -14354,8 +14411,14 @@
           "stopLoss": 339.5265,
           "takeProfit1": 367.644,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 355.579987
+          "returnsPct": {
+            "1": 0.8324
+          },
+          "referenceClose": 355.579987,
+          "maxRunup20dPct": 1.1024,
+          "maxDrawdown20dPct": 0.0169,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "PG",
@@ -14371,8 +14434,14 @@
           "stopLoss": 163.6628,
           "takeProfit1": 173.59,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 173.229996
+          "returnsPct": {
+            "1": -0.2136
+          },
+          "referenceClose": 173.229996,
+          "maxRunup20dPct": 0.0462,
+          "maxDrawdown20dPct": -1.0564,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "KO",
@@ -14388,8 +14457,14 @@
           "stopLoss": 94.2968,
           "takeProfit1": 100.56,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 97.589996
+          "returnsPct": {
+            "1": -0.1947
+          },
+          "referenceClose": 97.589996,
+          "maxRunup20dPct": 0.2254,
+          "maxDrawdown20dPct": -1.1169,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "WMT",
@@ -14405,8 +14480,14 @@
           "stopLoss": 122.7053,
           "takeProfit1": 138.2871,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 131.940002
+          "returnsPct": {
+            "1": 0.9019
+          },
+          "referenceClose": 131.940002,
+          "maxRunup20dPct": 0.9247,
+          "maxDrawdown20dPct": -0.1895,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "PLTR",
@@ -14422,8 +14503,14 @@
           "stopLoss": 144.0654,
           "takeProfit1": 201.83,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 163.589996
+          "returnsPct": {
+            "1": 5.2448
+          },
+          "referenceClose": 163.589996,
+          "maxRunup20dPct": 5.8867,
+          "maxDrawdown20dPct": 0.7397,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "CRWD",
@@ -14441,8 +14528,14 @@
           "dataQualityFlags": [
             "Forward PE 異常範圍，已標記供核對"
           ],
-          "returnsPct": {},
-          "referenceClose": 209.300003
+          "returnsPct": {
+            "1": 3.7745
+          },
+          "referenceClose": 209.300003,
+          "maxRunup20dPct": 3.9704,
+          "maxDrawdown20dPct": -1.6866,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "XOM",
@@ -14474,8 +14567,14 @@
           "stopLoss": 234.262,
           "takeProfit1": 275.34,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 244.429993
+          "returnsPct": {
+            "1": 3.9643
+          },
+          "referenceClose": 244.429993,
+          "maxRunup20dPct": 4.4389,
+          "maxDrawdown20dPct": 1.6446,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "BAC",
@@ -14491,8 +14590,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 48.540001
+          "returnsPct": {
+            "1": 1.0919
+          },
+          "referenceClose": 48.540001,
+          "maxRunup20dPct": 1.6687,
+          "maxDrawdown20dPct": 0.8035,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "UNH",
@@ -14508,8 +14613,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 346.190002
+          "returnsPct": {
+            "1": 1.5078
+          },
+          "referenceClose": 346.190002,
+          "maxRunup20dPct": 2.1289,
+          "maxDrawdown20dPct": 0.8117,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "QCOM",
@@ -14525,8 +14636,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 168.660004
+          "returnsPct": {
+            "1": 6.2908
+          },
+          "referenceClose": 168.660004,
+          "maxRunup20dPct": 6.9607,
+          "maxDrawdown20dPct": 1.0139,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "MDT",
@@ -14542,8 +14659,14 @@
           "stopLoss": 91.9022,
           "takeProfit1": 106.2,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 96.059998
+          "returnsPct": {
+            "1": -0.6767
+          },
+          "referenceClose": 96.059998,
+          "maxRunup20dPct": 0.8745,
+          "maxDrawdown20dPct": -1.5199,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "TSLA",
@@ -14561,8 +14684,14 @@
           "dataQualityFlags": [
             "Forward PE 異常範圍，已標記供核對"
           ],
-          "returnsPct": {},
-          "referenceClose": 380.140015
+          "returnsPct": {
+            "1": 5.2244
+          },
+          "referenceClose": 380.140015,
+          "maxRunup20dPct": 5.5348,
+          "maxDrawdown20dPct": 1.189,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "NFLX",
@@ -14578,8 +14707,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 59.41
+          "returnsPct": {
+            "1": 2.5585
+          },
+          "referenceClose": 59.41,
+          "maxRunup20dPct": 2.8783,
+          "maxDrawdown20dPct": 0.9594,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "WDC",
@@ -14595,8 +14730,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 272.450012
+          "returnsPct": {
+            "1": 7.216
+          },
+          "referenceClose": 272.450012,
+          "maxRunup20dPct": 7.3958,
+          "maxDrawdown20dPct": 2.2389,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "NVDA",
@@ -14612,8 +14753,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 149.300003
+          "returnsPct": {
+            "1": 0.7971
+          },
+          "referenceClose": 149.300003,
+          "maxRunup20dPct": 1.795,
+          "maxDrawdown20dPct": -2.6189,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "AMAT",
@@ -14629,8 +14776,14 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "returnsPct": {},
-          "referenceClose": 311.179993
+          "returnsPct": {
+            "1": 3.4899
+          },
+          "referenceClose": 311.179993,
+          "maxRunup20dPct": 4.4379,
+          "maxDrawdown20dPct": -1.144,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": false
         }
       ]
     },
@@ -14654,7 +14807,7 @@
           "takeProfit1": 317.2,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 270.190002
+          "referenceClose": 281.850006
         },
         {
           "ticker": "ACN",
@@ -14671,7 +14824,7 @@
           "takeProfit1": 271.76,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 240.490005
+          "referenceClose": 241.839996
         },
         {
           "ticker": "PLTR",
@@ -14688,7 +14841,7 @@
           "takeProfit1": 198.74,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 163.589996
+          "referenceClose": 172.169998
         },
         {
           "ticker": "AAPL",
@@ -14705,7 +14858,7 @@
           "takeProfit1": 367.9401,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 355.579987
+          "referenceClose": 358.540009
         },
         {
           "ticker": "PG",
@@ -14722,7 +14875,7 @@
           "takeProfit1": 175.4518,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 173.229996
+          "referenceClose": 172.860001
         },
         {
           "ticker": "QCOM",
@@ -14739,7 +14892,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 168.660004
+          "referenceClose": 179.270004
         },
         {
           "ticker": "MDT",
@@ -14756,7 +14909,7 @@
           "takeProfit1": 106.2,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 96.059998
+          "referenceClose": 95.410004
         },
         {
           "ticker": "MSFT",
@@ -14773,7 +14926,7 @@
           "takeProfit1": 559.15,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 489.929993
+          "referenceClose": 492.850006
         },
         {
           "ticker": "JNJ",
@@ -14790,7 +14943,7 @@
           "takeProfit1": 290.25,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 273.940002
+          "referenceClose": 275.51001
         },
         {
           "ticker": "KO",
@@ -14807,7 +14960,7 @@
           "takeProfit1": 100.56,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 97.589996
+          "referenceClose": 97.400002
         },
         {
           "ticker": "WMT",
@@ -14824,7 +14977,7 @@
           "takeProfit1": 134.5555,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 131.940002
+          "referenceClose": 133.130005
         },
         {
           "ticker": "HOOD",
@@ -14841,7 +14994,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 65.779999
+          "referenceClose": 67.919998
         },
         {
           "ticker": "META",
@@ -14858,7 +15011,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 609.890015
+          "referenceClose": 628.960022
         },
         {
           "ticker": "WDC",
@@ -14875,7 +15028,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 272.450012
+          "referenceClose": 292.109985
         },
         {
           "ticker": "TSM",
@@ -14892,7 +15045,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 342.339996
+          "referenceClose": 353.339996
         },
         {
           "ticker": "AVGO",
@@ -14909,7 +15062,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 300.859985
+          "referenceClose": 312.339996
         },
         {
           "ticker": "CSCO",
@@ -14926,7 +15079,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 94.199997
+          "referenceClose": 97.040001
         },
         {
           "ticker": "NFLX",
@@ -14943,7 +15096,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 59.41
+          "referenceClose": 60.93
         },
         {
           "ticker": "MRVL",
@@ -14960,7 +15113,7 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 130.929993
+          "referenceClose": 140.539993
         },
         {
           "ticker": "KLAC",
@@ -14977,10 +15130,361 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "returnsPct": {},
-          "referenceClose": 134.199997
+          "referenceClose": 140.860001
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "asOf": "2026-11-30T00:06:50.484749-05:00",
+      "sourceMode": "YAHOO_FALLBACK",
+      "signals": [
+        {
+          "ticker": "QCOM",
+          "score": 95,
+          "label": "高分觀察",
+          "risk": "中",
+          "entryStatus": "等待回踩",
+          "entryType": "回踩50日線",
+          "signalPrice": 179.27,
+          "entryLow": 174.0112,
+          "entryPrice": 176.8594,
+          "entryHigh": 179.0972,
+          "stopLoss": 164.6528,
+          "takeProfit1": 205.85,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 179.270004
+        },
+        {
+          "ticker": "TXN",
+          "score": 85,
+          "label": "高分觀察",
+          "risk": "低",
+          "entryStatus": "等待回踩",
+          "entryType": "支撐回踩",
+          "signalPrice": 281.85,
+          "entryLow": 263.6601,
+          "entryPrice": 269.3294,
+          "entryHigh": 274.0539,
+          "stopLoss": 247.5969,
+          "takeProfit1": 317.2,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 281.850006
+        },
+        {
+          "ticker": "META",
+          "score": 83,
+          "label": "進場候選",
+          "risk": "低",
+          "entryStatus": "可考慮進場區",
+          "entryType": "支撐回踩",
+          "signalPrice": 628.96,
+          "entryLow": 622.381,
+          "entryPrice": 629.8088,
+          "entryHigh": 635.9986,
+          "stopLoss": 601.3356,
+          "takeProfit1": 779.82,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 628.960022
+        },
+        {
+          "ticker": "MSFT",
+          "score": 83,
+          "label": "高分觀察",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "支撐回踩",
+          "signalPrice": 492.85,
+          "entryLow": 474.0112,
+          "entryPrice": 478.7416,
+          "entryHigh": 482.4583,
+          "stopLoss": 458.4684,
+          "takeProfit1": 559.15,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 492.850006
+        },
+        {
+          "ticker": "AAPL",
+          "score": 81,
+          "label": "高分觀察",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 358.54,
+          "entryLow": 347.5983,
+          "entryPrice": 349.9304,
+          "entryHigh": 351.8738,
+          "stopLoss": 340.9908,
+          "takeProfit1": 367.8096,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 358.540009
+        },
+        {
+          "ticker": "AMZN",
+          "score": 77,
+          "label": "值得研究",
+          "risk": "低",
+          "entryStatus": "等待回踩",
+          "entryType": "支撐回踩",
+          "signalPrice": 254.12,
+          "entryLow": 243.8647,
+          "entryPrice": 247.1146,
+          "entryHigh": 249.8228,
+          "stopLoss": 234.6568,
+          "takeProfit1": 275.34,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 254.119995
+        },
+        {
+          "ticker": "WMT",
+          "score": 76,
+          "label": "值得研究",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "深度回調",
+          "signalPrice": 133.13,
+          "entryLow": 127.1768,
+          "entryPrice": 127.8227,
+          "entryHigh": 128.3394,
+          "stopLoss": 124.464,
+          "takeProfit1": 133.19,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 133.130005
+        },
+        {
+          "ticker": "PLTR",
+          "score": 75,
+          "label": "高風險觀察",
+          "risk": "高",
+          "entryStatus": "等待回踩",
+          "entryType": "回踩20日線",
+          "signalPrice": 172.17,
+          "entryLow": 163.2485,
+          "entryPrice": 166.0257,
+          "entryHigh": 168.34,
+          "stopLoss": 155.3798,
+          "takeProfit1": 198.51,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 172.169998
+        },
+        {
+          "ticker": "TSLA",
+          "score": 75,
+          "label": "高風險觀察",
+          "risk": "高",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "深度回調",
+          "signalPrice": 400.0,
+          "entryLow": 377.9599,
+          "entryPrice": 382.9881,
+          "entryHigh": 387.0107,
+          "stopLoss": 356.8414,
+          "takeProfit1": 435.2816,
+          "dataQualityFlags": [
+            "Forward PE 異常範圍，已標記供核對"
+          ],
+          "returnsPct": {},
+          "referenceClose": 400.0
+        },
+        {
+          "ticker": "NVDA",
+          "score": 70,
+          "label": "值得研究",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 150.49,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 150.490005
+        },
+        {
+          "ticker": "AMAT",
+          "score": 70,
+          "label": "值得研究",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 322.04,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 322.040009
+        },
+        {
+          "ticker": "PANW",
+          "score": 67,
+          "label": "高風險觀察",
+          "risk": "高",
+          "entryStatus": "可考慮進場區",
+          "entryType": "支撐回踩",
+          "signalPrice": 366.76,
+          "entryLow": 361.9105,
+          "entryPrice": 368.0646,
+          "entryHigh": 373.193,
+          "stopLoss": 344.474,
+          "takeProfit1": 432.33,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 366.76001
+        },
+        {
+          "ticker": "TSM",
+          "score": 66,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 353.34,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 353.339996
+        },
+        {
+          "ticker": "LRCX",
+          "score": 66,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 192.69,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 192.690002
+        },
+        {
+          "ticker": "AVGO",
+          "score": 66,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 312.34,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 312.339996
+        },
+        {
+          "ticker": "HOOD",
+          "score": 66,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 67.92,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 67.919998
+        },
+        {
+          "ticker": "ASML",
+          "score": 66,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 1325.82,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 1325.819946
+        },
+        {
+          "ticker": "KO",
+          "score": 65,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "可考慮進場區",
+          "entryType": "回踩20日線",
+          "signalPrice": 97.4,
+          "entryLow": 96.5023,
+          "entryPrice": 97.0269,
+          "entryHigh": 97.464,
+          "stopLoss": 95.016,
+          "takeProfit1": 100.56,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 97.400002
+        },
+        {
+          "ticker": "SHOP",
+          "score": 65,
+          "label": "高風險觀察",
+          "risk": "高",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "支撐回踩",
+          "signalPrice": 141.78,
+          "entryLow": 129.2446,
+          "entryPrice": 131.7035,
+          "entryHigh": 133.7527,
+          "stopLoss": 122.2776,
+          "takeProfit1": 168.55,
+          "dataQualityFlags": [],
+          "returnsPct": {},
+          "referenceClose": 141.779999
+        },
+        {
+          "ticker": "CRWD",
+          "score": 65,
+          "label": "高風險觀察",
+          "risk": "高",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "支撐回踩",
+          "signalPrice": 217.2,
+          "entryLow": 191.6781,
+          "entryPrice": 196.211,
+          "entryHigh": 199.9883,
+          "stopLoss": 178.8349,
+          "takeProfit1": 268.6,
+          "dataQualityFlags": [
+            "Forward PE 異常範圍，已標記供核對"
+          ],
+          "returnsPct": {},
+          "referenceClose": 217.199997
         }
       ]
     }
   ],
-  "updatedAt": "2026-11-29T23:52:01.296015-05:00"
+  "updatedAt": "2026-11-30T00:06:53.686488-05:00"
 }
