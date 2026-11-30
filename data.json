@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-11-29T21:51:46.619192-05:00",
+  "asOf": "2026-11-29T22:06:46.604075-05:00",
   "date": "2026-11-29",
   "snapshotDate": "2026-11-27",
   "dataMode": "LATEST_CLOSE",
@@ -1055,7 +1055,7 @@
       "averageVolume": 1578826.0,
       "fpe": 20.724653,
       "forwardEps": 63.973083,
-      "epsGrowthPct": 54.5968737025919,
+      "epsGrowthPct": 54.597396741068984,
       "analysts": 16,
       "priceAvg50": 1603.7497998046874,
       "priceAvg200": 1599.788701171875,
