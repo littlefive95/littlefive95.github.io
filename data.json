@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-11-30T00:21:50.591268-05:00",
+  "asOf": "2026-11-30T00:36:44.741684-05:00",
   "date": "2026-11-30",
   "snapshotDate": "2026-11-30",
   "dataMode": "LATEST_CLOSE",
@@ -583,8 +583,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -649,8 +649,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "PANW",
@@ -711,8 +711,8 @@
         "momentum"
       ],
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "TSLA",
@@ -776,8 +776,8 @@
         "momentum"
       ],
       "rank": 12,
-      "previousRank": 9,
-      "rankChange": -3
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
