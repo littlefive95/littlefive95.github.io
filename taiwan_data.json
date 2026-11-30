@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-11-30T13:51:50.645373+08:00",
+  "asOf": "2026-11-30T14:06:48.386502+08:00",
   "date": "2026-11-30",
   "snapshotDate": "2026-11-30",
   "dataMode": "INTRADAY",
@@ -493,14 +493,14 @@
       "ticker": "4198",
       "name": "欣大健康",
       "exchange": "TPEx",
-      "price": 47.650001525878906,
-      "changePct": 1.1677314774499041,
-      "volume": 534220.0,
+      "price": 47.599998474121094,
+      "changePct": 1.0615678856074147,
+      "volume": 535220.0,
       "pe": null,
       "priceAvg20": 46.52749938964844,
       "priceAvg50": 47.29800003051758,
       "priceAvg200": 41.66550009727478,
-      "volumeRatio": 3.3293737995196206,
+      "volumeRatio": 3.335606014336587,
       "fpe": null,
       "valuation": null,
       "valuationSource": null,
@@ -830,8 +830,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 12,
-      "previousRank": 17,
-      "rankChange": 5
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "6148",
@@ -896,8 +896,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "6199",
@@ -963,8 +963,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "6274",
@@ -1035,8 +1035,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 15,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "3260",
@@ -1107,8 +1107,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 16,
-      "previousRank": 14,
-      "rankChange": -2
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "6245",
@@ -1177,8 +1177,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 17,
-      "previousRank": 15,
-      "rankChange": -2
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "4923",
@@ -1247,8 +1247,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 18,
-      "previousRank": 16,
-      "rankChange": -2
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "5381",
@@ -1318,8 +1318,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 19,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "5347",
@@ -1389,8 +1389,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 90,
