@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T15:07:32.894494+08:00",
+  "asOf": "2026-12-01T15:22:36.242408+08:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "INTRADAY",
@@ -985,7 +985,7 @@
       "priceAvg200": 40.744999933242795,
       "volumeRatio": 5.3655974603040155,
       "fpe": null,
-      "valuation": 17.286821,
+      "valuation": 18.978724,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1181,7 +1181,7 @@
     },
     {
       "ticker": "4973",
-      "name": "廣穎",
+      "name": "廣穎電通",
       "exchange": "TPEx",
       "price": 108.5,
       "changePct": 3.3333333333333335,
