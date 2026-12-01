@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T02:52:39.943454-05:00",
+  "asOf": "2026-12-01T03:07:38.082623-05:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "LATEST_CLOSE",
@@ -256,8 +256,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -322,8 +322,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 6,
-      "rankChange": 1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -388,8 +388,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -453,8 +453,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "TSLA",
@@ -520,8 +520,8 @@
         "momentum"
       ],
       "rank": 8,
-      "previousRank": 4,
-      "rankChange": -4
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -800,7 +800,7 @@
       "fpe": 33.482365,
       "forwardEps": 10.57273,
       "epsGrowthPct": 12.244078981592278,
-      "analysts": 39,
+      "analysts": 38,
       "priceAvg50": 343.8334014892578,
       "priceAvg200": 305.2787001037598,
       "roe": 1.42257,
