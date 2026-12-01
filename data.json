@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T00:07:30.256510-05:00",
+  "asOf": "2026-12-01T00:22:42.200280-05:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "LATEST_CLOSE",
@@ -259,8 +259,8 @@
         "momentum"
       ],
       "rank": 4,
-      "previousRank": 8,
-      "rankChange": 4
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "V",
@@ -323,8 +323,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -389,8 +389,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -455,8 +455,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -520,8 +520,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
