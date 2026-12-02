@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-02T03:23:16.166768-05:00",
+  "asOf": "2026-12-02T03:38:27.333749-05:00",
   "date": "2026-12-02",
   "snapshotDate": "2026-12-02",
   "dataMode": "LATEST_CLOSE",
@@ -208,9 +208,9 @@
       "marketCap": 1656367480832.0,
       "volume": 14909227.0,
       "averageVolume": 21167206.0,
-      "fpe": 18.222914,
-      "forwardEps": 35.55798,
-      "epsGrowthPct": 21.119568086791407,
+      "fpe": 18.163057,
+      "forwardEps": 35.67516,
+      "epsGrowthPct": 21.51871311663871,
       "analysts": 58,
       "priceAvg50": 668.8385986328125,
       "priceAvg200": 627.2921475219727,
@@ -274,9 +274,9 @@
       "marketCap": 1631913115648.0,
       "volume": 26353693.0,
       "averageVolume": 27279141.0,
-      "fpe": 17.688646,
-      "forwardEps": 19.32652,
-      "epsGrowthPct": 65.83536696287295,
+      "fpe": 17.683157,
+      "forwardEps": 19.33252,
+      "epsGrowthPct": 65.88685125501542,
       "analysts": 47,
       "priceAvg50": 338.76999938964843,
       "priceAvg200": 367.20565002441407,
@@ -328,6 +328,73 @@
       "rank": 5,
       "previousRank": 5,
       "rankChange": 0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "汽車",
+      "price": 424.46,
+      "changePct": 2.59347,
+      "marketCap": 1677787660288.0,
+      "volume": 34990000.0,
+      "averageVolume": 37195235.0,
+      "fpe": 196.16597,
+      "forwardEps": 2.16378,
+      "epsGrowthPct": 25.170941654229285,
+      "analysts": 41,
+      "priceAvg50": 379.8169989013672,
+      "priceAvg200": 381.02314910888674,
+      "roe": 0.03844,
+      "margin": 0.031070001,
+      "debt": 18.295,
+      "earningsDate": "2027-01-27",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [
+        "Forward PE 異常範圍，已標記供核對"
+      ],
+      "priceAvg20": 383.7104995727539,
+      "volumeRatio": 0.9831395362722715,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 19.8236,
+      "atrPct": 4.67,
+      "support": 383.7105,
+      "resistance": 464.1071,
+      "entryLow": 379.7458,
+      "entryPrice": 384.7017,
+      "entryHigh": 388.6664,
+      "stopLoss": 358.931,
+      "takeProfit1": 464.1071,
+      "takeProfit2": 489.8778,
+      "riskReward": 3.08,
+      "entryType": "深度回調",
+      "entryStatus": "價格偏高／不追",
+      "entryNote": "等待更深支撐區才評估。",
+      "score": 75,
+      "label": "高風險觀察",
+      "risk": "高",
+      "reasons": [
+        "摘要｜站上200日均線、站上50日均線；注意：Forward PE 極高，需核對估值資料",
+        "核心優勢｜站上200日均線、站上50日均線",
+        "主要風險｜Forward PE 極高，需核對估值資料",
+        "判斷｜條件偏多，但仍需確認風險",
+        "＋25｜站上200日均線",
+        "＋10｜站上50日均線",
+        "＋15｜短線動能健康",
+        "⚠｜Forward PE 極高，需核對估值資料",
+        "資料品質｜Forward PE 異常範圍，已標記供核對"
+      ],
+      "eventSignals": [
+        "突破20日高點"
+      ],
+      "qualityScore": 60,
+      "profiles": [
+        "momentum"
+      ],
+      "rank": 6,
+      "previousRank": 13,
+      "rankChange": 7
     },
     {
       "ticker": "BE",
@@ -393,9 +460,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 6,
+      "rank": 7,
       "previousRank": 6,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "SKHY",
@@ -458,9 +525,9 @@
         "value",
         "quality"
       ],
-      "rank": 7,
+      "rank": 8,
       "previousRank": 7,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "WDC",
@@ -524,9 +591,9 @@
         "value",
         "quality"
       ],
-      "rank": 8,
+      "rank": 9,
       "previousRank": 8,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "NVDA",
@@ -590,9 +657,9 @@
         "value",
         "quality"
       ],
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "AMAT",
@@ -656,9 +723,9 @@
         "value",
         "quality"
       ],
-      "rank": 10,
+      "rank": 11,
       "previousRank": 10,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "AMD",
@@ -670,9 +737,9 @@
       "marketCap": 767453954048.0,
       "volume": 29721186.0,
       "averageVolume": 29480080.0,
-      "fpe": 26.289455,
-      "forwardEps": 17.63825,
-      "epsGrowthPct": 118.11107456330178,
+      "fpe": 26.336176,
+      "forwardEps": 17.60696,
+      "epsGrowthPct": 117.72414867648844,
       "analysts": 49,
       "priceAvg50": 540.2623980712891,
       "priceAvg200": 436.40575004577636,
@@ -722,9 +789,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 11,
+      "rank": 12,
       "previousRank": 11,
-      "rankChange": 0
+      "rankChange": -1
     },
     {
       "ticker": "MSFT",
@@ -736,9 +803,9 @@
       "marketCap": 3530858430464.0,
       "volume": 34207075.0,
       "averageVolume": 24127914.0,
-      "fpe": 19.624556,
-      "forwardEps": 24.22781,
-      "epsGrowthPct": 20.62290459125402,
+      "fpe": 19.644054,
+      "forwardEps": 24.20376,
+      "epsGrowthPct": 20.503166948626816,
       "analysts": 54,
       "priceAvg50": 518.7985992431641,
       "priceAvg200": 446.12509887695313,
@@ -787,76 +854,9 @@
         "value",
         "quality"
       ],
-      "rank": 12,
-      "previousRank": 12,
-      "rankChange": 0
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "exchange": "NasdaqGS",
-      "sector": "汽車",
-      "price": 424.46,
-      "changePct": 2.59347,
-      "marketCap": 1677787660288.0,
-      "volume": 34990000.0,
-      "averageVolume": 37195235.0,
-      "fpe": 196.58025,
-      "forwardEps": 2.15922,
-      "epsGrowthPct": 24.907153517753635,
-      "analysts": 41,
-      "priceAvg50": 379.8169989013672,
-      "priceAvg200": 381.02314910888674,
-      "roe": 0.03844,
-      "margin": 0.031070001,
-      "debt": 18.295,
-      "earningsDate": "2027-01-27",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [
-        "Forward PE 異常範圍，已標記供核對"
-      ],
-      "priceAvg20": 383.7104995727539,
-      "volumeRatio": 0.9831395362722715,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 19.8236,
-      "atrPct": 4.67,
-      "support": 383.7105,
-      "resistance": 464.1071,
-      "entryLow": 379.7458,
-      "entryPrice": 384.7017,
-      "entryHigh": 388.6664,
-      "stopLoss": 358.931,
-      "takeProfit1": 464.1071,
-      "takeProfit2": 489.8778,
-      "riskReward": 3.08,
-      "entryType": "深度回調",
-      "entryStatus": "價格偏高／不追",
-      "entryNote": "等待更深支撐區才評估。",
-      "score": 67,
-      "label": "高風險觀察",
-      "risk": "高",
-      "reasons": [
-        "摘要｜站上200日均線、站上50日均線；注意：Forward PE 極高，需核對估值資料",
-        "核心優勢｜站上200日均線、站上50日均線",
-        "主要風險｜Forward PE 極高，需核對估值資料",
-        "判斷｜目前量化優勢有限",
-        "＋25｜站上200日均線",
-        "＋10｜站上50日均線",
-        "＋15｜短線動能健康",
-        "⚠｜Forward PE 極高，需核對估值資料",
-        "資料品質｜Forward PE 異常範圍，已標記供核對"
-      ],
-      "eventSignals": [
-        "突破20日高點"
-      ],
-      "qualityScore": 60,
-      "profiles": [
-        "momentum"
-      ],
       "rank": 13,
-      "previousRank": 13,
-      "rankChange": 0
+      "previousRank": 12,
+      "rankChange": -1
     },
     {
       "ticker": "AAPL",
@@ -1063,9 +1063,9 @@
       "marketCap": 513569128448.0,
       "volume": 2205321.0,
       "averageVolume": 1595629.0,
-      "fpe": 20.829073,
-      "forwardEps": 63.973083,
-      "epsGrowthPct": 54.631775600634654,
+      "fpe": 21.017586,
+      "forwardEps": 63.39929,
+      "epsGrowthPct": 53.2448386850382,
       "analysts": 16,
       "priceAvg50": 1588.8976000976563,
       "priceAvg200": 1598.9644512939453,
@@ -1129,9 +1129,9 @@
       "marketCap": 136278958080.0,
       "volume": 4628979.0,
       "averageVolume": 5006577.0,
-      "fpe": 9.22859,
-      "forwardEps": 64.32727,
-      "epsGrowthPct": 59.82482376410017,
+      "fpe": 9.085335,
+      "forwardEps": 65.34157,
+      "epsGrowthPct": 62.34491079319262,
       "analysts": 24,
       "priceAvg50": 668.7584027099609,
       "priceAvg200": 706.1154991149903,
@@ -1316,7 +1316,7 @@
     }
   ],
   "coverage": 95,
-  "universeCount": 416,
+  "universeCount": 417,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
@@ -1380,8 +1380,8 @@
       "entryHigh": 450.9549,
       "stopLoss": 428.0939,
       "takeProfit1": 559.15,
-      "fpe": 19.624556,
-      "epsGrowthPct": 20.62290459125402,
+      "fpe": 19.644054,
+      "epsGrowthPct": 20.503166948626816,
       "volumeRatio": 1.1585729536619251,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
@@ -1449,8 +1449,8 @@
       "entryHigh": null,
       "stopLoss": null,
       "takeProfit1": null,
-      "fpe": 19.609568,
-      "epsGrowthPct": 18.864917576760654,
+      "fpe": 19.469807,
+      "epsGrowthPct": 19.718171964054676,
       "volumeRatio": 1.0574790891914065,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
@@ -1472,8 +1472,8 @@
       "entryHigh": 635.7561,
       "stopLoss": 601.9002,
       "takeProfit1": 779.82,
-      "fpe": 18.222914,
-      "epsGrowthPct": 21.119568086791407,
+      "fpe": 18.163057,
+      "epsGrowthPct": 21.51871311663871,
       "volumeRatio": 0.8894321805611111,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
@@ -1485,7 +1485,7 @@
       "exchange": "NasdaqGS",
       "price": 424.46,
       "changePct": 2.59347,
-      "score": 67,
+      "score": 75,
       "label": "高風險觀察",
       "risk": "高",
       "entryStatus": "價格偏高／不追",
@@ -1495,8 +1495,8 @@
       "entryHigh": 388.6664,
       "stopLoss": 358.931,
       "takeProfit1": 464.1071,
-      "fpe": 196.58025,
-      "epsGrowthPct": 24.907153517753635,
+      "fpe": 196.16597,
+      "epsGrowthPct": 25.170941654229285,
       "volumeRatio": 0.9831395362722715,
       "dataQualityFlags": [
         "Forward PE 異常範圍，已標記供核對"
