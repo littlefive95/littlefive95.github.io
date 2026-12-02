@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T20:53:03.927814-05:00",
+  "asOf": "2026-12-01T21:08:02.379052-05:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "LATEST_CLOSE",
@@ -1316,7 +1316,7 @@
     }
   ],
   "coverage": 95,
-  "universeCount": 416,
+  "universeCount": 417,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
