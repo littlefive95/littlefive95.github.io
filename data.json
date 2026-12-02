@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T21:53:03.379166-05:00",
+  "asOf": "2026-12-01T22:07:58.149383-05:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "LATEST_CLOSE",
@@ -393,8 +393,8 @@
         "momentum"
       ],
       "rank": 6,
-      "previousRank": 13,
-      "rankChange": 7
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "BE",
@@ -461,8 +461,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -526,8 +526,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -592,8 +592,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -658,8 +658,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -724,8 +724,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 10,
-      "rankChange": -1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -790,8 +790,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -855,8 +855,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
