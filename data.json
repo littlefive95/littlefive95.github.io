@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-01T20:38:02.779095-05:00",
+  "asOf": "2026-12-01T20:53:03.927814-05:00",
   "date": "2026-12-01",
   "snapshotDate": "2026-12-01",
   "dataMode": "LATEST_CLOSE",
@@ -273,7 +273,7 @@
       "changePct": 5.41474,
       "marketCap": 1631913115648.0,
       "volume": 26353693.0,
-      "averageVolume": 27277262.0,
+      "averageVolume": 27279141.0,
       "fpe": 17.683157,
       "forwardEps": 19.33252,
       "epsGrowthPct": 65.88685125501542,
@@ -338,7 +338,7 @@
       "changePct": 2.59347,
       "marketCap": 1677787660288.0,
       "volume": 34990000.0,
-      "averageVolume": 37193259.0,
+      "averageVolume": 37195235.0,
       "fpe": 196.16597,
       "forwardEps": 2.16378,
       "epsGrowthPct": 25.170941654229285,
@@ -393,8 +393,8 @@
         "momentum"
       ],
       "rank": 6,
-      "previousRank": 13,
-      "rankChange": 7
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "BE",
@@ -405,7 +405,7 @@
       "changePct": 18.0854,
       "marketCap": 67179118592.0,
       "volume": 41292497.0,
-      "averageVolume": 16978000.0,
+      "averageVolume": 16990638.0,
       "fpe": 42.43882,
       "forwardEps": 5.35406,
       "epsGrowthPct": 63.803853661222895,
@@ -461,8 +461,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -526,8 +526,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -538,7 +538,7 @@
       "changePct": 4.84718,
       "marketCap": 126229291008.0,
       "volume": 6703336.0,
-      "averageVolume": 8305303.0,
+      "averageVolume": 8305733.0,
       "fpe": 8.495065,
       "forwardEps": 39.69599,
       "epsGrowthPct": 60.79342762369888,
@@ -592,8 +592,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -658,8 +658,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -670,7 +670,7 @@
       "changePct": 4.20046,
       "marketCap": 274235523072.0,
       "volume": 8199612.0,
-      "averageVolume": 7499225.0,
+      "averageVolume": 7499475.0,
       "fpe": 13.948325,
       "forwardEps": 24.7743,
       "epsGrowthPct": 28.493341237647574,
@@ -724,8 +724,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 10,
-      "rankChange": -1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -736,7 +736,7 @@
       "changePct": 8.39684,
       "marketCap": 767453954048.0,
       "volume": 29721186.0,
-      "averageVolume": 29478135.0,
+      "averageVolume": 29480080.0,
       "fpe": 26.336176,
       "forwardEps": 17.60696,
       "epsGrowthPct": 117.72414867648844,
@@ -790,8 +790,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -855,8 +855,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -867,7 +867,7 @@
       "changePct": -0.793785,
       "marketCap": 5103557279744.0,
       "volume": 38431177.0,
-      "averageVolume": 44019817.0,
+      "averageVolume": 44020787.0,
       "fpe": 33.216587,
       "forwardEps": 10.57273,
       "epsGrowthPct": 12.244078981592278,
@@ -1261,7 +1261,7 @@
       "changePct": -1.49879,
       "marketCap": 404292796416.0,
       "volume": 22741777.0,
-      "averageVolume": 17638543.0,
+      "averageVolume": 17638835.0,
       "fpe": 26.595806,
       "forwardEps": 3.53364,
       "epsGrowthPct": 5.500056726239189,
