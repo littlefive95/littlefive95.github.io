@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-03T03:38:46.690507-05:00",
+  "asOf": "2026-12-03T03:53:43.922057-05:00",
   "date": "2026-12-03",
   "snapshotDate": "2026-12-03",
   "dataMode": "LATEST_CLOSE",
@@ -259,8 +259,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "MDT",
@@ -322,8 +322,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 6,
-      "rankChange": 1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -384,8 +384,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "DELL",
@@ -449,8 +449,8 @@
         "value"
       ],
       "rank": 7,
-      "previousRank": 4,
-      "rankChange": -3
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "JNJ",
@@ -703,8 +703,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -767,8 +767,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "CRWD",
@@ -832,8 +832,8 @@
         "momentum"
       ],
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "XOM",
@@ -898,8 +898,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "TXN",
@@ -961,8 +961,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "AVGO",
@@ -1026,8 +1026,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1089,8 +1089,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "HOOD",
@@ -1155,8 +1155,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "TSLA",
@@ -1220,8 +1220,8 @@
         "momentum"
       ],
       "rank": 19,
-      "previousRank": 11,
-      "rankChange": -8
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "MRVL",
