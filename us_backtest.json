@@ -1,49 +1,49 @@
 {
-  "asOf": "2026-12-02T00:08:19.876255-05:00",
+  "asOf": "2026-12-03T00:08:51.230349-05:00",
   "source": "Yahoo historical daily bars used for forward outcome measurement",
-  "records": 34,
+  "records": 35,
   "method": "Daily TOP20 signal cohorts; close-to-close forward returns; not a simulated fill engine and excludes fees/slippage.",
   "results": {
     "1d": {
       "allTop20": {
-        "samples": 640,
-        "averageReturnPct": -0.4862,
-        "positiveRatePct": 45.62
+        "samples": 660,
+        "averageReturnPct": -0.5044,
+        "positiveRatePct": 45.3
       },
       "actionableEntrySignals": {
-        "samples": 52,
-        "averageReturnPct": -0.678,
-        "positiveRatePct": 46.15
+        "samples": 54,
+        "averageReturnPct": -0.6578,
+        "positiveRatePct": 44.44
       }
     },
     "5d": {
       "allTop20": {
-        "samples": 560,
-        "averageReturnPct": -2.7848,
-        "positiveRatePct": 40.54
+        "samples": 580,
+        "averageReturnPct": -2.4901,
+        "positiveRatePct": 41.55
       },
       "actionableEntrySignals": {
-        "samples": 46,
-        "averageReturnPct": -5.9886,
-        "positiveRatePct": 19.57
+        "samples": 49,
+        "averageReturnPct": -5.349,
+        "positiveRatePct": 22.45
       }
     },
     "20d": {
       "allTop20": {
-        "samples": 260,
-        "averageReturnPct": -14.5336,
-        "positiveRatePct": 19.23
+        "samples": 280,
+        "averageReturnPct": -13.8016,
+        "positiveRatePct": 20.0
       },
       "actionableEntrySignals": {
-        "samples": 27,
-        "averageReturnPct": -16.0554,
-        "positiveRatePct": 18.52
+        "samples": 28,
+        "averageReturnPct": -15.4903,
+        "positiveRatePct": 17.86
       }
     },
     "entrySignals20d": {
-      "samples": 27,
-      "stopHitRatePct": 92.59,
-      "targetHitRatePct": 18.52
+      "samples": 28,
+      "stopHitRatePct": 92.86,
+      "targetHitRatePct": 21.43
     }
   }
 }
