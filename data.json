@@ -1,8 +1,8 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-03T23:54:17.584174-05:00",
-  "date": "2026-12-03",
-  "snapshotDate": "2026-12-03",
+  "asOf": "2026-12-04T00:09:30.291230-05:00",
+  "date": "2026-12-04",
+  "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
   "rows": [
     {
@@ -259,8 +259,8 @@
         "value"
       ],
       "rank": 4,
-      "previousRank": 11,
-      "rankChange": 7
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "AVGO",
@@ -324,8 +324,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "PG",
@@ -387,8 +387,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -449,8 +449,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -512,8 +512,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "ACN",
@@ -576,8 +576,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -641,8 +641,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -707,8 +707,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 10,
-      "rankChange": -1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -1031,8 +1031,8 @@
         "momentum"
       ],
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -1094,8 +1094,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -1160,8 +1160,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "COHR",
@@ -1226,8 +1226,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -1292,8 +1292,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 95,
