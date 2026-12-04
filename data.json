@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-03T20:24:26.131090-05:00",
+  "asOf": "2026-12-03T20:39:18.556034-05:00",
   "date": "2026-12-03",
   "snapshotDate": "2026-12-03",
   "dataMode": "LATEST_CLOSE",
@@ -258,8 +258,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 5,
-      "rankChange": 1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "PG",
@@ -323,8 +323,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 6,
-      "rankChange": 1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -385,8 +385,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -397,7 +397,7 @@
       "changePct": -1.40588,
       "marketCap": 2798223884288.0,
       "volume": 34560670.0,
-      "averageVolume": 42595032.0,
+      "averageVolume": 42596429.0,
       "fpe": 23.684616,
       "forwardEps": 10.92608,
       "epsGrowthPct": 13.783702160895617,
@@ -448,8 +448,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "ACN",
@@ -512,8 +512,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 9,
-      "rankChange": 1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -577,8 +577,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -589,7 +589,7 @@
       "changePct": 2.03589,
       "marketCap": 123444322304.0,
       "volume": 4837545.0,
-      "averageVolume": 8332232.0,
+      "averageVolume": 8332603.0,
       "fpe": 8.30764,
       "forwardEps": 39.69599,
       "epsGrowthPct": 60.79342762369888,
@@ -643,8 +643,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "DELL",
@@ -655,7 +655,7 @@
       "changePct": 5.32829,
       "marketCap": 239180038144.0,
       "volume": 7307346.0,
-      "averageVolume": 8576875.0,
+      "averageVolume": 8577796.0,
       "fpe": 12.275295,
       "forwardEps": 30.64529,
       "epsGrowthPct": 2.619218159126757,
@@ -708,8 +708,8 @@
         "value"
       ],
       "rank": 11,
-      "previousRank": 4,
-      "rankChange": -7
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -851,7 +851,7 @@
       "changePct": -2.90732,
       "marketCap": 1604066869248.0,
       "volume": 10399298.0,
-      "averageVolume": 21016962.0,
+      "averageVolume": 21017217.0,
       "fpe": 17.647516,
       "forwardEps": 35.55798,
       "epsGrowthPct": 21.119568086791407,
@@ -916,7 +916,7 @@
       "changePct": -1.97885,
       "marketCap": 3468849577984.0,
       "volume": 20273463.0,
-      "averageVolume": 24413559.0,
+      "averageVolume": 24414191.0,
       "fpe": 19.27991,
       "forwardEps": 24.22781,
       "epsGrowthPct": 20.631973499395293,
@@ -981,7 +981,7 @@
       "changePct": 1.46785,
       "marketCap": 1950373117952.0,
       "volume": 9544667.0,
-      "averageVolume": 13664106.0,
+      "averageVolume": 13664774.0,
       "fpe": 16.060019,
       "forwardEps": 23.41529,
       "epsGrowthPct": 33.76909392342207,
@@ -1035,8 +1035,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "COHR",
@@ -1047,7 +1047,7 @@
       "changePct": 3.6065,
       "marketCap": 53186719744.0,
       "volume": 5809476.0,
-      "averageVolume": 8405990.0,
+      "averageVolume": 8406837.0,
       "fpe": 17.143885,
       "forwardEps": 15.75139,
       "epsGrowthPct": 51.85282662347679,
@@ -1101,8 +1101,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -1167,8 +1167,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "ASML",
@@ -1233,8 +1233,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -1296,12 +1296,12 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
-  "universeCount": 417,
+  "universeCount": 384,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
