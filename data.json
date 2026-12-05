@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-04T20:09:43.999217-05:00",
+  "asOf": "2026-12-04T20:24:53.540353-05:00",
   "date": "2026-12-04",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -67,8 +67,8 @@
         "quality"
       ],
       "rank": 1,
-      "previousRank": 2,
-      "rankChange": 1
+      "previousRank": 1,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -129,8 +129,8 @@
         "quality"
       ],
       "rank": 2,
-      "previousRank": 3,
-      "rankChange": 1
+      "previousRank": 2,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -192,8 +192,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 6,
-      "rankChange": 3
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "MDT",
@@ -255,8 +255,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 7,
-      "rankChange": 3
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "PG",
@@ -320,8 +320,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 1,
-      "rankChange": -4
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "MRK",
@@ -386,8 +386,8 @@
         "value"
       ],
       "rank": 6,
-      "previousRank": 13,
-      "rankChange": 7
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "IBM",
@@ -452,8 +452,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 4,
-      "rankChange": -3
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "PANW",
@@ -516,8 +516,8 @@
         "momentum"
       ],
       "rank": 8,
-      "previousRank": 19,
-      "rankChange": 11
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -579,8 +579,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "XOM",
@@ -645,8 +645,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 17,
-      "rankChange": 7
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -708,8 +708,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 10,
-      "rankChange": -1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "TXN",
@@ -772,8 +772,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 5,
-      "rankChange": -7
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -838,8 +838,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "PLTR",
@@ -901,8 +901,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 11,
-      "rankChange": -3
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "CRWD",
@@ -968,8 +968,8 @@
         "momentum"
       ],
       "rank": 15,
-      "previousRank": 12,
-      "rankChange": -3
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -1034,8 +1034,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 9,
-      "rankChange": -7
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -1099,8 +1099,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 14,
-      "rankChange": -3
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -1165,8 +1165,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 15,
-      "rankChange": -3
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1231,8 +1231,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -1297,8 +1297,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": 16,
-      "rankChange": -4
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 95,
