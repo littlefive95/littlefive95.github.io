@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-05T08:24:50.330828+08:00",
+  "asOf": "2026-12-05T08:54:52.493549+08:00",
   "date": "2026-12-05",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -716,7 +716,7 @@
       "priceAvg200": 69.64674990653992,
       "volumeRatio": 1.1414575529076956,
       "fpe": null,
-      "valuation": 60.58442,
+      "valuation": 57.592594,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1056,12 +1056,12 @@
       "priceAvg50": 1427.9,
       "priceAvg200": 1476.035,
       "volumeRatio": 1.2369023163044557,
-      "fpe": 48.2454,
-      "valuation": 48.2454,
+      "fpe": 46.285713,
+      "valuation": 46.285713,
       "valuationSource": "FPE",
       "fpeSource": "YAHOO_FORWARD_PE",
       "valuationConfidence": 100,
-      "forwardEps": 33.57833,
+      "forwardEps": 35.0,
       "forwardEpsSource": "YAHOO_INFO",
       "forwardEpsAnalysts": 6,
       "forwardEpsLow": 24.83,
@@ -1392,8 +1392,5 @@
   "holiday": [
     "Outside Taiwan cash-session; latest completed trading day shown"
   ],
-  "note": "目前非台股即時交易時段；顯示最近交易日 2026-12-04 收盤 TOP 20，並維持量化排序，研究/監控工具，不構成投資建議。",
-  "fallback": true,
-  "refreshCheckedAt": "2026-12-05T08:41:42.079339+08:00",
-  "refreshError": "Yahoo Finance Taiwan fallback unavailable: HTTP Error 401: "
+  "note": "目前非台股即時交易時段；顯示最近交易日 2026-12-04 收盤 TOP 20，並維持量化排序，研究/監控工具，不構成投資建議。"
 }
