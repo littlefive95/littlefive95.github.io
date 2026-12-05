@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-05T13:25:02.239081+08:00",
+  "asOf": "2026-12-05T13:39:54.961440+08:00",
   "date": "2026-12-05",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -926,8 +926,8 @@
       "forwardEps": 14.08,
       "forwardEpsSource": "YAHOO_INFO",
       "forwardEpsAnalysts": 2,
-      "forwardEpsLow": 14.08,
-      "forwardEpsHigh": 14.08,
+      "forwardEpsLow": 14.03,
+      "forwardEpsHigh": 14.03,
       "epsGrowthPct": 49.8,
       "analysts": 2,
       "earningsDate": "2025-08-06",
