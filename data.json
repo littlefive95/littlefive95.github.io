@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-04T21:24:53.000459-05:00",
+  "asOf": "2026-12-04T21:39:53.960957-05:00",
   "date": "2026-12-04",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -1295,7 +1295,7 @@
     }
   ],
   "coverage": 95,
-  "universeCount": 383,
+  "universeCount": 381,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
@@ -1475,7 +1475,7 @@
       "stopLoss": 368.8575,
       "takeProfit1": 430.5,
       "fpe": 190.18442,
-      "epsGrowthPct": 24.907153517753635,
+      "epsGrowthPct": 24.994645286404825,
       "volumeRatio": 0.9489477001260166,
       "dataQualityFlags": [
         "Forward PE 異常範圍，已標記供核對"
