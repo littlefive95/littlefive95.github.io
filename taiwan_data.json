@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-06T05:55:17.005250+08:00",
+  "asOf": "2026-12-06T06:10:29.757672+08:00",
   "date": "2026-12-06",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -716,7 +716,7 @@
       "priceAvg200": 69.64674990653992,
       "volumeRatio": 1.1414575529076956,
       "fpe": null,
-      "valuation": 60.58442,
+      "valuation": 57.592594,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
