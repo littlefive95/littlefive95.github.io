@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-04T20:39:55.552502-05:00",
+  "asOf": "2026-12-04T20:54:55.818396-05:00",
   "date": "2026-12-04",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -65,8 +65,8 @@
         "quality"
       ],
       "rank": 1,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 1,
+      "rankChange": 0
     },
     {
       "ticker": "CSCO",
@@ -130,8 +130,8 @@
         "quality"
       ],
       "rank": 2,
-      "previousRank": 1,
-      "rankChange": -1
+      "previousRank": 2,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -192,8 +192,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 2,
-      "rankChange": -1
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -204,7 +204,7 @@
       "changePct": 0.571248,
       "marketCap": 1003745312768.0,
       "volume": 19418879.0,
-      "averageVolume": 22721093.0,
+      "averageVolume": 22721296.0,
       "fpe": 39.28496,
       "forwardEps": 3.22668,
       "epsGrowthPct": 11.72173094102087,
@@ -255,8 +255,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 3,
-      "rankChange": -1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "PG",
@@ -464,7 +464,7 @@
       "changePct": 1.01751,
       "marketCap": 383086788608.0,
       "volume": 9371791.0,
-      "averageVolume": 6916666.0,
+      "averageVolume": 6917353.0,
       "fpe": 94.79935,
       "forwardEps": 4.92208,
       "epsGrowthPct": 15.000257005742924,
@@ -657,7 +657,7 @@
       "changePct": -1.64618,
       "marketCap": 2752159940608.0,
       "volume": 37485399.0,
-      "averageVolume": 42660072.0,
+      "averageVolume": 42660770.0,
       "fpe": 23.294724,
       "forwardEps": 10.92608,
       "epsGrowthPct": 13.783702160895617,
@@ -784,7 +784,7 @@
       "changePct": -3.66295,
       "marketCap": 3341787594752.0,
       "volume": 27915997.0,
-      "averageVolume": 24450824.0,
+      "averageVolume": 24451296.0,
       "fpe": 18.592152,
       "forwardEps": 24.20376,
       "epsGrowthPct": 20.51222685441745,
@@ -913,7 +913,7 @@
       "changePct": -1.58677,
       "marketCap": 275488768000.0,
       "volume": 11690895.0,
-      "averageVolume": 10774712.0,
+      "averageVolume": 10775491.0,
       "fpe": 161.17479,
       "forwardEps": 1.65851,
       "epsGrowthPct": 29.237902283176176,
@@ -980,7 +980,7 @@
       "changePct": -8.02229,
       "marketCap": 746666328064.0,
       "volume": 34429562.0,
-      "averageVolume": 30038346.0,
+      "averageVolume": 30040006.0,
       "fpe": 25.622822,
       "forwardEps": 17.60696,
       "epsGrowthPct": 117.72414867648844,
@@ -1100,8 +1100,8 @@
         "momentum"
       ],
       "rank": 17,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -1112,7 +1112,7 @@
       "changePct": -5.7684,
       "marketCap": 933085380608.0,
       "volume": 18402573.0,
-      "averageVolume": 22016629.0,
+      "averageVolume": 22025375.0,
       "fpe": 3.2717283,
       "forwardEps": 40.44346,
       "epsGrowthPct": 51.83131797380347,
@@ -1165,8 +1165,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -1231,8 +1231,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1297,8 +1297,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 90,
