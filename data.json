@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-06T21:40:48.160415-05:00",
+  "asOf": "2026-12-06T21:55:41.482596-05:00",
   "date": "2026-12-06",
   "snapshotDate": "2026-12-04",
   "dataMode": "LATEST_CLOSE",
@@ -1090,8 +1090,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -1156,8 +1156,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1222,8 +1222,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -1288,8 +1288,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 95,
