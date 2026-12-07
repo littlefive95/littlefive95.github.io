@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-07T18:26:08.731009+08:00",
+  "asOf": "2026-12-07T18:41:06.931217+08:00",
   "date": "2026-12-07",
   "snapshotDate": "2026-12-07",
   "dataMode": "INTRADAY",
@@ -555,7 +555,7 @@
     },
     {
       "ticker": "6140",
-      "name": "訊達",
+      "name": "訊達電腦",
       "exchange": "TPEx",
       "price": 37.75,
       "changePct": 0.0,
