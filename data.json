@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-07T03:10:54.280298-05:00",
+  "asOf": "2026-12-07T03:26:05.692064-05:00",
   "date": "2026-12-07",
   "snapshotDate": "2026-12-07",
   "dataMode": "LATEST_CLOSE",
@@ -1105,7 +1105,7 @@
       "averageVolume": 8269230.0,
       "fpe": 7.9514327,
       "forwardEps": 39.69599,
-      "epsGrowthPct": 60.79342762369888,
+      "epsGrowthPct": 60.82176474544247,
       "analysts": 24,
       "priceAvg50": 349.32940185546875,
       "priceAvg200": 423.47144943237305,
