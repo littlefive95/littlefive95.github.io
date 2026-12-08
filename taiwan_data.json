@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-08T17:41:48.137712+08:00",
+  "asOf": "2026-12-08T17:56:44.629635+08:00",
   "date": "2026-12-08",
   "snapshotDate": "2026-12-08",
   "dataMode": "INTRADAY",
@@ -1335,7 +1335,7 @@
       "earningsDate": null,
       "margin": -0.27208,
       "roe": -0.31955,
-      "debt": 60.177,
+      "debt": 70.051,
       "quality": -0.31955,
       "sector": "電子零組件",
       "score": 50,
