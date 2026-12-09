@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T21:27:17.328039+08:00",
+  "asOf": "2026-12-09T21:42:26.466078+08:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "INTRADAY",
@@ -1388,7 +1388,7 @@
   "directFpeCoverage": 40,
   "derivedFpeCoverage": 0,
   "valuationFallbackCoverage": 35,
-  "universeCount": 159,
+  "universeCount": 160,
   "focusCount": 20,
   "method": "TWSE/TPEx official snapshots supplemented by Yahoo Finance screener + Yahoo Finance technical/valuation data",
   "sourceMode": "MIXED",
