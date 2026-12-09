@@ -1,79 +1,10 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T17:57:06.807145+08:00",
+  "asOf": "2026-12-09T18:12:09.435184+08:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "INTRADAY",
   "rows": [
-    {
-      "ticker": "6245",
-      "name": "立端",
-      "exchange": "TPEx",
-      "price": 115.0,
-      "changePct": 0.0,
-      "volume": 37369869.0,
-      "pe": null,
-      "priceAvg20": 85.72999954223633,
-      "priceAvg50": 87.84199981689453,
-      "priceAvg200": 80.94300004959106,
-      "volumeRatio": 6.292735741933952,
-      "fpe": null,
-      "valuation": 22.862822,
-      "valuationSource": "PE",
-      "fpeSource": null,
-      "valuationConfidence": 50,
-      "forwardEps": null,
-      "forwardEpsSource": null,
-      "forwardEpsAnalysts": 1,
-      "forwardEpsLow": null,
-      "forwardEpsHigh": null,
-      "epsGrowthPct": 66.4,
-      "analysts": 1,
-      "earningsDate": null,
-      "margin": 0.09192,
-      "roe": 0.12356,
-      "debt": 1.745,
-      "quality": 0.12356,
-      "sector": "科技",
-      "score": 73,
-      "label": "值得研究",
-      "risk": "低",
-      "reasons": [
-        "摘要｜站上200日均線、站上50日均線",
-        "核心優勢｜站上200日均線、站上50日均線",
-        "主要風險｜目前未偵測到明顯風險",
-        "判斷｜條件偏多，但仍需確認風險",
-        "＋20｜站上200日均線",
-        "＋10｜站上50日均線",
-        "＋5｜站上20日均線"
-      ],
-      "profiles": [
-        "momentum",
-        "value"
-      ],
-      "qualityScore": 60,
-      "eventSignals": [
-        "突破20日高點",
-        "量能放大"
-      ],
-      "atr": 7.4857,
-      "atrPct": 6.51,
-      "support": 87.842,
-      "resistance": 117.5,
-      "entryLow": 86.3449,
-      "entryPrice": 88.5906,
-      "entryHigh": 90.462,
-      "stopLoss": 79.982,
-      "takeProfit1": 117.5,
-      "takeProfit2": 126.1086,
-      "riskReward": 3.36,
-      "entryType": "支撐回踩",
-      "entryStatus": "價格偏高／不追",
-      "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "rank": 1,
-      "previousRank": 1,
-      "rankChange": 0
-    },
     {
       "ticker": "4556",
       "name": "旭然",
@@ -138,9 +69,9 @@
       "entryType": "突破",
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 2,
+      "rank": 1,
       "previousRank": 2,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3529",
@@ -208,9 +139,9 @@
       "entryType": "突破",
       "entryStatus": "等待回踩",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 3,
+      "rank": 2,
       "previousRank": 3,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3219",
@@ -278,9 +209,9 @@
       "entryType": "支撐回踩",
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "rank": 4,
+      "rank": 3,
       "previousRank": 4,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "5490",
@@ -348,9 +279,9 @@
       "entryType": "突破",
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 5,
+      "rank": 4,
       "previousRank": 5,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3285",
@@ -415,9 +346,9 @@
       "entryType": "回踩20日線",
       "entryStatus": "等待回踩",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "rank": 6,
+      "rank": 5,
       "previousRank": 6,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "4541",
@@ -485,9 +416,9 @@
       "entryType": "暫無訊號",
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "rank": 7,
+      "rank": 6,
       "previousRank": 7,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3685",
@@ -553,9 +484,9 @@
       "entryType": "突破",
       "entryStatus": "等待回踩",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 8,
+      "rank": 7,
       "previousRank": 8,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3479",
@@ -624,9 +555,9 @@
       "entryType": "暫無訊號",
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "rank": 9,
+      "rank": 8,
       "previousRank": 9,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3564",
@@ -692,9 +623,9 @@
       "entryType": "支撐回踩",
       "entryStatus": "等待回踩",
       "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
-      "rank": 10,
+      "rank": 9,
       "previousRank": 10,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3088",
@@ -763,9 +694,9 @@
       "entryType": "暫無訊號",
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "rank": 11,
+      "rank": 10,
       "previousRank": 11,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "6173",
@@ -834,9 +765,9 @@
       "entryType": "暫無訊號",
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "rank": 12,
+      "rank": 11,
       "previousRank": 12,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3211",
@@ -904,9 +835,9 @@
       "entryType": "暫無訊號",
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "rank": 13,
+      "rank": 12,
       "previousRank": 13,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "4533",
@@ -972,9 +903,9 @@
       "entryType": "深度回調",
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
-      "rank": 14,
+      "rank": 13,
       "previousRank": 14,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3105",
@@ -1037,9 +968,9 @@
       "entryType": "支撐回踩",
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "rank": 15,
+      "rank": 14,
       "previousRank": 15,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "6140",
@@ -1104,9 +1035,9 @@
       "entryType": "支撐回踩",
       "entryStatus": "價格偏高／不追",
       "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
-      "rank": 16,
+      "rank": 15,
       "previousRank": 16,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3609",
@@ -1171,9 +1102,9 @@
       "entryType": "回踩20日線",
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "rank": 17,
+      "rank": 16,
       "previousRank": 17,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "3597",
@@ -1239,9 +1170,9 @@
       "entryType": "支撐回踩",
       "entryStatus": "等待回踩",
       "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
-      "rank": 18,
+      "rank": 17,
       "previousRank": 18,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "4174",
@@ -1307,9 +1238,9 @@
       "entryType": "突破",
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 19,
+      "rank": 18,
       "previousRank": 19,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "4198",
@@ -1375,19 +1306,88 @@
       "entryType": "突破",
       "entryStatus": "價格偏高／不追",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "rank": 20,
+      "rank": 19,
       "previousRank": 20,
-      "rankChange": 0
+      "rankChange": 1
+    },
+    {
+      "ticker": "3234",
+      "name": "光環",
+      "exchange": "TPEx",
+      "price": 128.0,
+      "changePct": 0.0,
+      "volume": 6667556.0,
+      "pe": null,
+      "priceAvg20": 119.2099998474121,
+      "priceAvg50": 146.72399993896485,
+      "priceAvg200": 127.16381366729736,
+      "volumeRatio": 3.4871473614257584,
+      "fpe": 1066.6667,
+      "valuation": 1066.6667,
+      "valuationSource": "FPE",
+      "fpeSource": "YAHOO_FORWARD_PE",
+      "valuationConfidence": 100,
+      "forwardEps": 0.12,
+      "forwardEpsSource": "YAHOO_INFO",
+      "forwardEpsAnalysts": 0,
+      "forwardEpsLow": null,
+      "forwardEpsHigh": null,
+      "epsGrowthPct": null,
+      "analysts": 0,
+      "earningsDate": "2025-07-31",
+      "margin": -0.07745,
+      "roe": -0.04383,
+      "debt": 4.466,
+      "quality": -0.04383,
+      "sector": "半導體",
+      "score": 48,
+      "label": "暫不優先",
+      "risk": "高",
+      "reasons": [
+        "摘要｜站上200日均線、站上20日均線；注意：估值很高",
+        "核心優勢｜站上200日均線、站上20日均線",
+        "主要風險｜估值很高",
+        "判斷｜目前量化優勢有限",
+        "＋20｜站上200日均線",
+        "＋5｜站上20日均線",
+        "＋8｜短線維持正向",
+        "⚠｜估值很高"
+      ],
+      "profiles": [
+        "momentum"
+      ],
+      "qualityScore": 40,
+      "eventSignals": [
+        "跌破50日線",
+        "量能放大"
+      ],
+      "atr": 11.6071,
+      "atrPct": 9.07,
+      "support": 127.1638,
+      "resistance": 148.0,
+      "entryLow": 124.8424,
+      "entryPrice": 128.3245,
+      "entryHigh": 131.2263,
+      "stopLoss": 114.9763,
+      "takeProfit1": 203.0,
+      "takeProfit2": 216.3482,
+      "riskReward": 5.59,
+      "entryType": "支撐回踩",
+      "entryStatus": "可考慮進場區",
+      "entryNote": "等待20日線／近端支撐回踩，不追高。",
+      "rank": 20,
+      "previousRank": null,
+      "rankChange": null
     }
   ],
   "coverage": 75,
   "valuationCoverage": 75,
-  "fpeCoverage": 35,
-  "peCoverage": 40,
-  "epsGrowthCoverage": 70,
-  "directFpeCoverage": 35,
+  "fpeCoverage": 40,
+  "peCoverage": 35,
+  "epsGrowthCoverage": 65,
+  "directFpeCoverage": 40,
   "derivedFpeCoverage": 0,
-  "valuationFallbackCoverage": 40,
+  "valuationFallbackCoverage": 35,
   "universeCount": 160,
   "focusCount": 20,
   "method": "TWSE/TPEx official snapshots supplemented by Yahoo Finance screener + Yahoo Finance technical/valuation data",
