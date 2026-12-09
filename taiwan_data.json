@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T21:14:13.299928+08:00",
+  "asOf": "2026-12-09T21:27:17.328039+08:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "INTRADAY",
@@ -1064,11 +1064,11 @@
       "epsGrowthPct": null,
       "analysts": 0,
       "earningsDate": null,
-      "margin": null,
-      "roe": null,
-      "debt": null,
-      "quality": null,
-      "sector": "未分類",
+      "margin": -0.27208,
+      "roe": -0.31955,
+      "debt": 70.051,
+      "quality": -0.31955,
+      "sector": "電子零組件",
       "score": 50,
       "label": "暫不優先",
       "risk": "低",
@@ -1084,7 +1084,7 @@
       "profiles": [
         "momentum"
       ],
-      "qualityScore": 0,
+      "qualityScore": 32,
       "eventSignals": [
         "量能放大"
       ],
@@ -1388,7 +1388,7 @@
   "directFpeCoverage": 40,
   "derivedFpeCoverage": 0,
   "valuationFallbackCoverage": 35,
-  "universeCount": 160,
+  "universeCount": 159,
   "focusCount": 20,
   "method": "TWSE/TPEx official snapshots supplemented by Yahoo Finance screener + Yahoo Finance technical/valuation data",
   "sourceMode": "MIXED",
