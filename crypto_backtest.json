@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-09T00:28:22.109890+08:00",
+  "asOf": "2026-12-10T00:28:34.942780+08:00",
   "source": "Binance Spot 1d klines",
-  "records": 44,
+  "records": 45,
   "method": "加密貨幣每日 TOP20 名單；以訊號快照價格計算後續日 K 報酬，停損率依未來日 K 低點判斷；非成交模擬，不含手續費與滑價。",
   "results": {
     "1d": {
       "actionableEntrySignals": {
-        "samples": 54,
-        "averageReturnPct": -1.9937,
-        "positiveRatePct": 35.19
+        "samples": 56,
+        "averageReturnPct": -1.9589,
+        "positiveRatePct": 35.71
       }
     },
     "5d": {
       "actionableEntrySignals": {
-        "samples": 51,
-        "averageReturnPct": -6.6877,
-        "positiveRatePct": 17.65
+        "samples": 53,
+        "averageReturnPct": -6.6104,
+        "positiveRatePct": 18.87
       }
     },
     "20d": {
