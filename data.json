@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T22:57:37.738689-05:00",
+  "asOf": "2026-12-09T23:12:42.138606-05:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "LATEST_CLOSE",
@@ -529,9 +529,9 @@
       "marketCap": 3207204700160.0,
       "volume": 258616084.0,
       "averageVolume": 202143342.0,
-      "fpe": 7.9614363,
-      "forwardEps": 16.68292,
-      "epsGrowthPct": 72.86943078091599,
+      "fpe": 7.9858108,
+      "forwardEps": 16.632,
+      "epsGrowthPct": 72.34179464675219,
       "analysts": 58,
       "priceAvg50": 188.9598016357422,
       "priceAvg200": 200.87155029296875,
@@ -1170,8 +1170,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -1237,8 +1237,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1300,8 +1300,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
@@ -1392,8 +1392,8 @@
       "entryHigh": null,
       "stopLoss": null,
       "takeProfit1": null,
-      "fpe": 7.9614363,
-      "epsGrowthPct": 72.86943078091599,
+      "fpe": 7.9858108,
+      "epsGrowthPct": 72.34179464675219,
       "volumeRatio": 0.7002163536676269,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
