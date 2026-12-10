@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-10T02:12:55.270256-05:00",
+  "asOf": "2026-12-10T02:27:45.907886-05:00",
   "date": "2026-12-10",
   "snapshotDate": "2026-12-10",
   "dataMode": "LATEST_CLOSE",
@@ -976,72 +976,6 @@
       "rankChange": 0
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "exchange": "NasdaqGS",
-      "sector": "半導體",
-      "price": 316.37,
-      "changePct": 1.38764,
-      "marketCap": 1510233341952.0,
-      "volume": 34105660.0,
-      "averageVolume": 26008142.0,
-      "fpe": 16.405046,
-      "forwardEps": 19.28492,
-      "epsGrowthPct": 65.49829051614056,
-      "analysts": 47,
-      "priceAvg50": 335.0275988769531,
-      "priceAvg200": 366.9642999267578,
-      "roe": 0.44245,
-      "margin": 0.42944,
-      "debt": 59.604,
-      "earningsDate": "2026-12-09",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [],
-      "priceAvg20": 328.5469940185547,
-      "volumeRatio": 1.1244012773848062,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 18.9929,
-      "atrPct": 6.0,
-      "support": 278.0,
-      "resistance": 369.82,
-      "entryLow": null,
-      "entryPrice": null,
-      "entryHigh": null,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward": null,
-      "entryType": "暫無訊號",
-      "entryStatus": "等待",
-      "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "score": 66,
-      "label": "觀察",
-      "risk": "低",
-      "reasons": [
-        "摘要｜短線動能健康、FPE合理",
-        "核心優勢｜短線動能健康、FPE合理",
-        "主要風險｜目前未偵測到明顯風險",
-        "判斷｜目前量化優勢有限",
-        "＋15｜短線動能健康",
-        "＋16｜FPE合理",
-        "＋20｜預估EPS高成長"
-      ],
-      "eventSignals": [
-        "跌破50日線",
-        "跌破200日線"
-      ],
-      "qualityScore": 92,
-      "profiles": [
-        "momentum",
-        "value",
-        "quality"
-      ],
-      "rank": 16,
-      "previousRank": 16,
-      "rankChange": 0
-    },
-    {
       "ticker": "STX",
       "name": "Seagate Technology Holdings plc",
       "exchange": "NasdaqGS",
@@ -1107,9 +1041,9 @@
         "value",
         "quality"
       ],
-      "rank": 17,
+      "rank": 16,
       "previousRank": 17,
-      "rankChange": 0
+      "rankChange": 1
     },
     {
       "ticker": "KO",
@@ -1169,8 +1103,8 @@
         "momentum",
         "quality"
       ],
-      "rank": 18,
-      "previousRank": 19,
+      "rank": 17,
+      "previousRank": 18,
       "rankChange": 1
     },
     {
@@ -1236,8 +1170,8 @@
         "value",
         "quality"
       ],
-      "rank": 19,
-      "previousRank": 20,
+      "rank": 18,
+      "previousRank": 19,
       "rankChange": 1
     },
     {
@@ -1298,6 +1232,71 @@
       "profiles": [
         "momentum",
         "quality"
+      ],
+      "rank": 19,
+      "previousRank": 20,
+      "rankChange": 1
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "科技",
+      "price": 582.62,
+      "changePct": 4.55835,
+      "marketCap": 52834844672.0,
+      "volume": 3250570.0,
+      "averageVolume": 5253512.0,
+      "fpe": 14.530666,
+      "forwardEps": 40.09589,
+      "epsGrowthPct": 60.131449046621,
+      "analysts": 26,
+      "priceAvg50": 738.1198999023437,
+      "priceAvg200": 812.7992501831054,
+      "roe": -2.45788,
+      "margin": -1.75777,
+      "debt": 31.278,
+      "earningsDate": "2027-02-02",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [],
+      "priceAvg20": 557.2909973144531,
+      "volumeRatio": 0.7276494105954039,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 52.9533,
+      "atrPct": 9.09,
+      "support": 557.291,
+      "resistance": 678.67,
+      "entryLow": null,
+      "entryPrice": null,
+      "entryHigh": null,
+      "stopLoss": null,
+      "takeProfit1": null,
+      "takeProfit2": null,
+      "riskReward": null,
+      "entryType": "暫無訊號",
+      "entryStatus": "等待",
+      "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
+      "score": 60,
+      "label": "觀察",
+      "risk": "低",
+      "reasons": [
+        "摘要｜短線動能健康、FPE偏低",
+        "核心優勢｜短線動能健康、FPE偏低",
+        "主要風險｜目前未偵測到明顯風險",
+        "判斷｜目前量化優勢有限",
+        "＋15｜短線動能健康",
+        "＋20｜FPE偏低",
+        "＋20｜預估EPS高成長"
+      ],
+      "eventSignals": [
+        "跌破50日線",
+        "跌破200日線"
+      ],
+      "qualityScore": 40,
+      "profiles": [
+        "momentum",
+        "value"
       ],
       "rank": 20,
       "previousRank": null,
