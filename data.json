@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-10T00:27:39.228384-05:00",
+  "asOf": "2026-12-10T00:42:43.088351-05:00",
   "date": "2026-12-10",
   "snapshotDate": "2026-12-10",
   "dataMode": "LATEST_CLOSE",
@@ -1170,8 +1170,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -1185,7 +1185,7 @@
       "averageVolume": 35829258.0,
       "fpe": 8.994279,
       "forwardEps": 11.04591,
-      "epsGrowthPct": 35.60301849917194,
+      "epsGrowthPct": 35.57505722649419,
       "analysts": 41,
       "priceAvg50": 122.97340026855468,
       "priceAvg200": 150.21134990692138,
@@ -1237,8 +1237,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1300,8 +1300,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
