@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-10T17:42:47.231801+08:00",
+  "asOf": "2026-12-10T18:12:44.249803+08:00",
   "date": "2026-12-10",
   "snapshotDate": "2026-12-10",
   "dataMode": "INTRADAY",
@@ -554,8 +554,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 8,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "1591",
@@ -622,12 +622,12 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "6140",
-      "name": "訊達",
+      "name": "訊達電腦",
       "exchange": "TPEx",
       "price": 39.95000076293945,
       "changePct": 1.909735795451387e-06,
@@ -689,8 +689,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "4198",
@@ -756,8 +756,8 @@
       "entryStatus": "等待價格靠近",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "3162",
@@ -826,8 +826,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 12,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "3088",
@@ -897,8 +897,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "3564",
@@ -962,8 +962,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 14,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "4561",
@@ -1029,8 +1029,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 15,
-      "previousRank": 9,
-      "rankChange": -6
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "3374",
@@ -1098,8 +1098,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "1799",
@@ -1167,12 +1167,12 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 17,
-      "previousRank": 15,
-      "rankChange": -2
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "6023",
-      "name": "元大期",
+      "name": "元大期貨",
       "exchange": "TPEx",
       "price": 84.4000015258789,
       "changePct": 1.8079133892958032e-06,
@@ -1236,8 +1236,8 @@
       "entryStatus": "等待價格靠近",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 18,
-      "previousRank": 16,
-      "rankChange": -2
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "3491",
@@ -1301,8 +1301,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 19,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "3147",
@@ -1366,8 +1366,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 75,
@@ -1384,8 +1384,5 @@
   "sourceMode": "MIXED",
   "fpeFormula": "Yahoo Forward P/E, fallback to latest price / forward EPS",
   "holiday": [],
-  "note": "盤中使用當日即時行情；依趨勢、動能、量能、FPE/PE、EPS成長篩選進場候選；研究/監控工具，不構成投資建議。",
-  "fallback": true,
-  "refreshCheckedAt": "2026-12-10T18:01:47.865175+08:00",
-  "refreshError": "Yahoo Finance Taiwan fallback unavailable: HTTP Error 401: "
+  "note": "盤中使用當日即時行情；依趨勢、動能、量能、FPE/PE、EPS成長篩選進場候選；研究/監控工具，不構成投資建議。"
 }
