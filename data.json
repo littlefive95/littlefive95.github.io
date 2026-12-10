@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T20:12:24.309178-05:00",
+  "asOf": "2026-12-09T20:27:42.126899-05:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "LATEST_CLOSE",
@@ -142,9 +142,9 @@
       "marketCap": 453973442560.0,
       "volume": 17004483.0,
       "averageVolume": 23333715.0,
-      "fpe": 74.03435,
-      "forwardEps": 2.5449,
-      "epsGrowthPct": 49.103585657370516,
+      "fpe": 73.42127,
+      "forwardEps": 2.56615,
+      "epsGrowthPct": 50.348605577689234,
       "analysts": 31,
       "priceAvg50": 181.4011993408203,
       "priceAvg200": 156.1032744216919,
@@ -194,8 +194,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 8,
-      "rankChange": 5
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "GE",
@@ -259,8 +259,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 3,
-      "rankChange": -1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -322,8 +322,8 @@
         "quality"
       ],
       "rank": 5,
-      "previousRank": 4,
-      "rankChange": -1
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "IBM",
@@ -387,8 +387,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 5,
-      "rankChange": -1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -452,8 +452,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -518,8 +518,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 15,
-      "rankChange": 7
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -584,8 +584,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 6,
-      "rankChange": -3
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -650,8 +650,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -716,8 +716,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -782,8 +782,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 7,
-      "rankChange": -5
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "META",
@@ -845,8 +845,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 9,
-      "rankChange": -4
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -908,8 +908,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -921,9 +921,9 @@
       "marketCap": 239491055616.0,
       "volume": 12384510.0,
       "averageVolume": 11730079.0,
-      "fpe": 15.649208,
-      "forwardEps": 12.2511,
-      "epsGrowthPct": 26.87262717709413,
+      "fpe": 15.622046,
+      "forwardEps": 12.2724,
+      "epsGrowthPct": 27.09321038667305,
       "analysts": 30,
       "priceAvg50": 246.1902001953125,
       "priceAvg200": 281.28014930725095,
@@ -974,8 +974,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 20,
-      "rankChange": 5
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "AVGO",
@@ -1040,8 +1040,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 12,
-      "rankChange": -4
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "STX",
@@ -1053,9 +1053,9 @@
       "marketCap": 123485503488.0,
       "volume": 2597695.0,
       "averageVolume": 4996630.0,
-      "fpe": 8.362239,
-      "forwardEps": 64.32727,
-      "epsGrowthPct": 59.846468319088245,
+      "fpe": 8.232431,
+      "forwardEps": 65.34157,
+      "epsGrowthPct": 62.36689663535368,
       "analysts": 24,
       "priceAvg50": 631.5114019775391,
       "priceAvg200": 709.4057490539551,
@@ -1110,71 +1110,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": null,
-      "rankChange": null
-    },
-    {
-      "ticker": "PG",
-      "name": "The Procter & Gamble Company",
-      "exchange": "NYSE",
-      "sector": "必需消費",
-      "price": 176.53,
-      "changePct": -0.310596,
-      "marketCap": 409158221824.0,
-      "volume": 6912341.0,
-      "averageVolume": 9321434.0,
-      "fpe": 23.72189,
-      "forwardEps": 7.44165,
-      "epsGrowthPct": 6.3285767560685935,
-      "analysts": 23,
-      "priceAvg50": 162.76380096435548,
-      "priceAvg200": 151.03175064086915,
-      "roe": 0.29609,
-      "margin": 0.18229,
-      "debt": 70.343,
-      "earningsDate": "2027-01-22",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [],
-      "priceAvg20": 171.9375015258789,
-      "volumeRatio": 0.7718835844362356,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 2.585,
-      "atrPct": 1.46,
-      "support": 171.9375,
-      "resistance": 178.24,
-      "entryLow": 171.4205,
-      "entryPrice": 172.196,
-      "entryHigh": 172.8423,
-      "stopLoss": 169.2233,
-      "takeProfit1": 178.24,
-      "takeProfit2": 181.2128,
-      "riskReward": 2.03,
-      "entryType": "回踩20日線",
-      "entryStatus": "價格偏高／不追",
-      "entryNote": "等待20日線／近端支撐回踩，不追高。",
-      "score": 65,
-      "label": "觀察",
-      "risk": "低",
-      "reasons": [
-        "摘要｜站上200日均線、站上50日均線",
-        "核心優勢｜站上200日均線、站上50日均線",
-        "主要風險｜目前未偵測到明顯風險",
-        "判斷｜目前量化優勢有限",
-        "＋25｜站上200日均線",
-        "＋10｜站上50日均線",
-        "＋10｜FPE中性"
-      ],
-      "eventSignals": [],
-      "qualityScore": 92,
-      "profiles": [
-        "momentum",
-        "value",
-        "quality"
-      ],
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1234,9 +1171,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 19,
-      "previousRank": 14,
-      "rankChange": -5
+      "rank": 18,
+      "previousRank": 19,
+      "rankChange": 1
     },
     {
       "ticker": "ORCL",
@@ -1301,13 +1238,76 @@
         "value",
         "quality"
       ],
+      "rank": 19,
+      "previousRank": 20,
+      "rankChange": 1
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "必需消費",
+      "price": 126.22,
+      "changePct": -0.0712504,
+      "marketCap": 999469285376.0,
+      "volume": 14855730.0,
+      "averageVolume": 22708017.0,
+      "fpe": 39.117607,
+      "forwardEps": 3.22668,
+      "epsGrowthPct": 11.72173094102087,
+      "analysts": 41,
+      "priceAvg50": 121.14980026245117,
+      "priceAvg200": 119.00854969024658,
+      "roe": 0.20552999,
+      "margin": 0.02802,
+      "debt": 77.307,
+      "earningsDate": "2027-02-18",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [],
+      "priceAvg20": 127.92950019836425,
+      "volumeRatio": 0.6250182226667886,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 2.9143,
+      "atrPct": 2.31,
+      "support": 123.27,
+      "resistance": 133.19,
+      "entryLow": 122.6871,
+      "entryPrice": 123.5614,
+      "entryHigh": 124.29,
+      "stopLoss": 120.21,
+      "takeProfit1": 133.19,
+      "takeProfit2": 136.5414,
+      "riskReward": 2.87,
+      "entryType": "支撐回踩",
+      "entryStatus": "價格偏高／不追",
+      "entryNote": "等待20日線／近端支撐回踩，不追高。",
+      "score": 61,
+      "label": "觀察",
+      "risk": "中",
+      "reasons": [
+        "摘要｜站上200日均線、站上50日均線；注意：FPE偏高",
+        "核心優勢｜站上200日均線、站上50日均線",
+        "主要風險｜FPE偏高",
+        "判斷｜目前量化優勢有限",
+        "＋25｜站上200日均線",
+        "＋10｜站上50日均線",
+        "＋4｜FPE偏高但仍有估值分",
+        "⚠｜FPE偏高"
+      ],
+      "eventSignals": [],
+      "qualityScore": 75,
+      "profiles": [
+        "momentum",
+        "quality"
+      ],
       "rank": 20,
-      "previousRank": 16,
-      "rankChange": -4
+      "previousRank": null,
+      "rankChange": null
     }
   ],
   "coverage": 100,
-  "universeCount": 419,
+  "universeCount": 420,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
@@ -1371,8 +1371,8 @@
       "entryHigh": 452.7261,
       "stopLoss": 429.8235,
       "takeProfit1": 548.28,
-      "fpe": 18.899357,
-      "epsGrowthPct": 20.631973499395293,
+      "fpe": 18.918135,
+      "epsGrowthPct": 20.51222685441745,
       "volumeRatio": 0.9520185854395128,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
