@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T20:27:42.126899-05:00",
+  "asOf": "2026-12-09T20:42:37.834804-05:00",
   "date": "2026-12-09",
   "snapshotDate": "2026-12-09",
   "dataMode": "LATEST_CLOSE",
@@ -14,7 +14,7 @@
       "changePct": 3.04247,
       "marketCap": 475340963840.0,
       "volume": 28730212.0,
-      "averageVolume": 20324936.0,
+      "averageVolume": 20325263.0,
       "fpe": 19.931068,
       "forwardEps": 6.04935,
       "epsGrowthPct": 10.477093172329898,
@@ -141,7 +141,7 @@
       "changePct": 2.16354,
       "marketCap": 453973442560.0,
       "volume": 17004483.0,
-      "averageVolume": 23333715.0,
+      "averageVolume": 23334898.0,
       "fpe": 73.42127,
       "forwardEps": 2.56615,
       "epsGrowthPct": 50.348605577689234,
@@ -271,7 +271,7 @@
       "changePct": -0.724667,
       "marketCap": 2784923484160.0,
       "volume": 27985571.0,
-      "averageVolume": 42560911.0,
+      "averageVolume": 42561617.0,
       "fpe": 23.560677,
       "forwardEps": 10.93135,
       "epsGrowthPct": 13.83858370216091,
@@ -399,7 +399,7 @@
       "changePct": 4.72798,
       "marketCap": 943451340800.0,
       "volume": 17394216.0,
-      "averageVolume": 21541158.0,
+      "averageVolume": 21546446.0,
       "fpe": 3.376586,
       "forwardEps": 39.62286,
       "epsGrowthPct": 48.7506522857218,
@@ -464,7 +464,7 @@
       "changePct": 5.56077,
       "marketCap": 117956747264.0,
       "volume": 4187246.0,
-      "averageVolume": 8228512.0,
+      "averageVolume": 8228673.0,
       "fpe": 7.9385066,
       "forwardEps": 39.69512,
       "epsGrowthPct": 60.81824008374923,
@@ -530,7 +530,7 @@
       "changePct": 2.27938,
       "marketCap": 3207204700160.0,
       "volume": 258616084.0,
-      "averageVolume": 202121119.0,
+      "averageVolume": 202143342.0,
       "fpe": 7.96126,
       "forwardEps": 16.68329,
       "epsGrowthPct": 72.87326474339912,
@@ -728,7 +728,7 @@
       "changePct": 1.12249,
       "marketCap": 1770817454080.0,
       "volume": 15468173.0,
-      "averageVolume": 13837776.0,
+      "averageVolume": 13838376.0,
       "fpe": 14.581497,
       "forwardEps": 23.41529,
       "epsGrowthPct": 33.76909392342207,
@@ -794,7 +794,7 @@
       "changePct": -1.43048,
       "marketCap": 1664547553280.0,
       "volume": 12221872.0,
-      "averageVolume": 20461223.0,
+      "averageVolume": 20461647.0,
       "fpe": 18.312908,
       "forwardEps": 35.55798,
       "epsGrowthPct": 21.119568086791407,
@@ -1172,8 +1172,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -1239,8 +1239,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1302,8 +1302,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
