@@ -1,8 +1,8 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-09T23:57:43.647496-05:00",
-  "date": "2026-12-09",
-  "snapshotDate": "2026-12-09",
+  "asOf": "2026-12-10T00:12:32.964102-05:00",
+  "date": "2026-12-10",
+  "snapshotDate": "2026-12-10",
   "dataMode": "LATEST_CLOSE",
   "rows": [
     {
@@ -1171,8 +1171,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1233,8 +1233,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -1300,8 +1300,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
