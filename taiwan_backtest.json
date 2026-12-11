@@ -1,34 +1,34 @@
 {
-  "asOf": "2026-12-10T13:58:26.586509+08:00",
+  "asOf": "2026-12-11T15:42:09.871268+08:00",
   "source": "Yahoo Finance historical daily bars",
-  "records": 33,
+  "records": 34,
   "method": "台股每日收盤後 TOP20 名單；以後續收盤價計算 5／20 個交易日報酬，停損率依未來日線低點判斷；非成交模擬，不含手續費與滑價。",
   "results": {
     "1d": {
       "actionableEntrySignals": {
-        "samples": 123,
-        "averageReturnPct": -1.3087,
-        "positiveRatePct": 34.96
+        "samples": 125,
+        "averageReturnPct": -1.3705,
+        "positiveRatePct": 34.4
       }
     },
     "5d": {
       "actionableEntrySignals": {
-        "samples": 107,
-        "averageReturnPct": -4.9205,
-        "positiveRatePct": 32.71
+        "samples": 110,
+        "averageReturnPct": -4.5293,
+        "positiveRatePct": 34.55
       }
     },
     "20d": {
       "actionableEntrySignals": {
-        "samples": 47,
-        "averageReturnPct": -13.6901,
-        "positiveRatePct": 17.02
+        "samples": 57,
+        "averageReturnPct": -15.2252,
+        "positiveRatePct": 15.79
       }
     },
     "entrySignals20d": {
-      "samples": 47,
-      "stopHitRatePct": 97.87,
-      "targetHitRatePct": 31.91
+      "samples": 57,
+      "stopHitRatePct": 98.25,
+      "targetHitRatePct": 26.32
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:13:57.536466+08:00",
+  "updatedAt": "2026-12-11T15:42:08.803923+08:00",
   "records": [
     {
       "date": "2026-10-27",
@@ -5385,9 +5385,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -10.0,
-            "5": -26.0185
+            "5": -26.0185,
+            "20": -31.5741
           },
-          "referencePrice": 108.0
+          "referencePrice": 108.0,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3693",
@@ -5427,9 +5430,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -4.9521,
-            "5": -26.6773
+            "5": -26.6773,
+            "20": -9.5847
           },
-          "referencePrice": 313.0
+          "referencePrice": 313.0,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "4953",
@@ -5488,9 +5494,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -10.0,
-            "5": -34.2308
+            "5": -34.2308,
+            "20": 3.8462
           },
-          "referencePrice": 104.0
+          "referencePrice": 104.0,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "5209",
@@ -5530,9 +5539,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": 1.2048,
-            "5": -11.747
+            "5": -11.747,
+            "20": -17.4699
           },
-          "referencePrice": 16.6
+          "referencePrice": 16.6,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3597",
@@ -5553,9 +5565,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -8.8757,
-            "5": -28.9941
+            "5": -28.9941,
+            "20": -33.3728
           },
-          "referencePrice": 42.25
+          "referencePrice": 42.25,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3441",
@@ -5576,9 +5591,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -9.8485,
-            "5": -32.3232
+            "5": -32.3232,
+            "20": -32.8283
           },
-          "referencePrice": 198.0
+          "referencePrice": 198.0,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "2061",
@@ -5618,9 +5636,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -9.8837,
-            "5": -36.5552
+            "5": -36.5552,
+            "20": -43.2413
           },
-          "referencePrice": 68.8
+          "referencePrice": 68.8,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "4577",
@@ -5717,9 +5738,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -4.9327,
-            "5": -24.2152
+            "5": -24.2152,
+            "20": -17.2646
           },
-          "referencePrice": 89.2
+          "referencePrice": 89.2,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3631",
@@ -5740,9 +5764,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -5.8893,
-            "5": -18.0212
+            "5": -18.0212,
+            "20": -14.4876
           },
-          "referencePrice": 42.45
+          "referencePrice": 42.45,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3324",
@@ -5763,9 +5790,12 @@
           "signalTime": "2026-11-13T13:53:53.782539+08:00",
           "returnsPct": {
             "1": -9.6491,
-            "5": -30.3509
+            "5": -30.3509,
+            "20": -28.4211
           },
-          "referencePrice": 1140.0
+          "referencePrice": 1140.0,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "3141",
@@ -11448,7 +11478,8 @@
           "dataQualityFlags": [],
           "signalTime": "2026-12-04T13:54:28.915680+08:00",
           "returnsPct": {
-            "1": -9.8722
+            "1": -9.8722,
+            "5": 2.2067
           },
           "referencePrice": 86.1
         },
@@ -11489,7 +11520,8 @@
           "dataQualityFlags": [],
           "signalTime": "2026-12-04T13:54:28.915680+08:00",
           "returnsPct": {
-            "1": -0.86
+            "1": -0.86,
+            "5": 3.8084
           },
           "referencePrice": 81.4
         },
@@ -11549,7 +11581,8 @@
           "dataQualityFlags": [],
           "signalTime": "2026-12-04T13:54:28.915680+08:00",
           "returnsPct": {
-            "1": 2.359
+            "1": 2.359,
+            "5": 22.2564
           },
           "referencePrice": 48.75
         },
@@ -13043,7 +13076,9 @@
           "takeProfit1": 88.0429,
           "dataQualityFlags": [],
           "signalTime": "2026-12-10T13:57:40.343955+08:00",
-          "returnsPct": {},
+          "returnsPct": {
+            "1": -0.3538
+          },
           "referencePrice": 84.8
         },
         {
@@ -13215,7 +13250,9 @@
           "takeProfit1": 114.5,
           "dataQualityFlags": [],
           "signalTime": "2026-12-10T13:57:40.343955+08:00",
-          "returnsPct": {},
+          "returnsPct": {
+            "1": -9.9878
+          },
           "referencePrice": 82.1
         },
         {
@@ -13387,6 +13424,395 @@
           "takeProfit1": 57.7,
           "dataQualityFlags": [],
           "signalTime": "2026-12-10T13:57:40.343955+08:00",
+          "returnsPct": {}
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "asOf": "2026-12-11T15:41:37.151048+08:00",
+      "sourceMode": "MIXED",
+      "signals": [
+        {
+          "ticker": "6161",
+          "name": "捷波",
+          "historySymbol": "6161.TWO",
+          "score": 80,
+          "label": "進場候選",
+          "risk": "低",
+          "entryStatus": "等待回踩",
+          "entryType": "突破",
+          "signalPrice": 50.599998474121094,
+          "entryLow": 49.1982,
+          "entryPrice": 49.4864,
+          "entryHigh": 50.0628,
+          "stopLoss": 47.0846,
+          "takeProfit1": 54.29,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "6150",
+          "name": "撼訊",
+          "historySymbol": "6150.TWO",
+          "score": 80,
+          "label": "進場候選",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 88.0,
+          "entryLow": 74.3,
+          "entryPrice": 76.46,
+          "entryHigh": 78.26,
+          "stopLoss": 68.18,
+          "takeProfit1": 89.4,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "3564",
+          "name": "其陽",
+          "historySymbol": "3564.TWO",
+          "score": 69,
+          "label": "值得研究",
+          "risk": "中",
+          "entryStatus": "等待回踩",
+          "entryType": "突破",
+          "signalPrice": 60.099998474121094,
+          "entryLow": 57.615,
+          "entryPrice": 58.2177,
+          "entryHigh": 59.423,
+          "stopLoss": 53.1954,
+          "takeProfit1": 75.3,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "1799",
+          "name": "易威",
+          "historySymbol": "1799.TWO",
+          "score": 69,
+          "label": "值得研究",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "突破",
+          "signalPrice": 31.700000762939453,
+          "entryLow": 29.2584,
+          "entryPrice": 29.5032,
+          "entryHigh": 29.9929,
+          "stopLoss": 27.463,
+          "takeProfit1": 34.9643,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "1591",
+          "name": "駿吉-KY",
+          "historySymbol": "1591.TWO",
+          "score": 65,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "可考慮進場區",
+          "entryType": "突破",
+          "signalPrice": 44.599998474121094,
+          "entryLow": 43.7373,
+          "entryPrice": 44.1294,
+          "entryHigh": 44.9137,
+          "stopLoss": 40.8616,
+          "takeProfit1": 49.8286,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {},
+          "referencePrice": 44.6
+        },
+        {
+          "ticker": "4105",
+          "name": "東洋",
+          "historySymbol": "4105.TWO",
+          "score": 63,
+          "label": "觀察",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 84.5,
+          "entryLow": 80.7164,
+          "entryPrice": 81.2243,
+          "entryHigh": 81.6475,
+          "stopLoss": 79.2775,
+          "takeProfit1": 84.9,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "2221",
+          "name": "大甲",
+          "historySymbol": "2221.TWO",
+          "score": 59,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "可考慮進場區",
+          "entryType": "回踩20日線",
+          "signalPrice": 126.5,
+          "entryLow": 123.9393,
+          "entryPrice": 127.5929,
+          "entryHigh": 130.6375,
+          "stopLoss": 113.5875,
+          "takeProfit1": 160.5,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {},
+          "referencePrice": 126.5
+        },
+        {
+          "ticker": "3285",
+          "name": "微端",
+          "historySymbol": "3285.TWO",
+          "score": 58,
+          "label": "觀察",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 65.5,
+          "entryLow": 54.8893,
+          "entryPrice": 56.7204,
+          "entryHigh": 58.2463,
+          "stopLoss": 49.7012,
+          "takeProfit1": 70.7586,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "3685",
+          "name": "元創精密",
+          "historySymbol": "3685.TWO",
+          "score": 58,
+          "label": "觀察",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "深度回調",
+          "signalPrice": 35.20000076293945,
+          "entryLow": 31.9551,
+          "entryPrice": 32.5015,
+          "entryHigh": 32.9387,
+          "stopLoss": 29.6601,
+          "takeProfit1": 39.95,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "4556",
+          "name": "旭然",
+          "historySymbol": "4556.TWO",
+          "score": 57,
+          "label": "觀察",
+          "risk": "中",
+          "entryStatus": "等待回踩",
+          "entryType": "支撐回踩",
+          "signalPrice": 108.0,
+          "entryLow": 102.5211,
+          "entryPrice": 105.0904,
+          "entryHigh": 107.2315,
+          "stopLoss": 95.2415,
+          "takeProfit1": 149.0,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "5009",
+          "name": "榮剛",
+          "historySymbol": "5009.TWO",
+          "score": 57,
+          "label": "觀察",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 28.899999618530273,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "3293",
+          "name": "鈊象",
+          "historySymbol": "3293.TWO",
+          "score": 55,
+          "label": "觀察",
+          "risk": "中",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "支撐回踩",
+          "signalPrice": 785.0,
+          "entryLow": 749.4314,
+          "entryPrice": 757.8743,
+          "entryHigh": 764.91,
+          "stopLoss": 725.51,
+          "takeProfit1": 843.0,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "5013",
+          "name": "強新",
+          "historySymbol": "5013.TWO",
+          "score": 54,
+          "label": "暫不優先",
+          "risk": "低",
+          "entryStatus": "等待回踩",
+          "entryType": "支撐回踩",
+          "signalPrice": 42.650001525878906,
+          "entryLow": 39.0029,
+          "entryPrice": 40.1189,
+          "entryHigh": 40.9957,
+          "stopLoss": 35.336,
+          "takeProfit1": 70.4,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "4174",
+          "name": "浩鼎",
+          "historySymbol": "4174.TWO",
+          "score": 54,
+          "label": "暫不優先",
+          "risk": "中",
+          "entryStatus": "等待回踩",
+          "entryType": "突破",
+          "signalPrice": 106.0,
+          "entryLow": 99.7992,
+          "entryPrice": 101.0946,
+          "entryHigh": 103.6853,
+          "stopLoss": 90.2999,
+          "takeProfit1": 123.2714,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "3609",
+          "name": "三一東林",
+          "historySymbol": "3609.TWO",
+          "score": 50,
+          "label": "暫不優先",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 36.5,
+          "entryLow": 31.5204,
+          "entryPrice": 32.1461,
+          "entryHigh": 32.6675,
+          "stopLoss": 29.7475,
+          "takeProfit1": 37.2,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "4198",
+          "name": "欣大健康",
+          "historySymbol": "4198.TWO",
+          "score": 50,
+          "label": "暫不優先",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 59.599998474121094,
+          "entryLow": 48.9404,
+          "entryPrice": 49.5886,
+          "entryHigh": 50.1287,
+          "stopLoss": 47.1037,
+          "takeProfit1": 63.6,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "5490",
+          "name": "同亨",
+          "historySymbol": "5490.TWO",
+          "score": 50,
+          "label": "暫不優先",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "深度回調",
+          "signalPrice": 42.099998474121094,
+          "entryLow": 29.1736,
+          "entryPrice": 29.8066,
+          "entryHigh": 30.313,
+          "stopLoss": 26.5148,
+          "takeProfit1": 42.7,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "5209",
+          "name": "新鼎",
+          "historySymbol": "5209.TWO",
+          "score": 47,
+          "label": "暫不優先",
+          "risk": "中",
+          "entryStatus": "等待回踩",
+          "entryType": "支撐回踩",
+          "signalPrice": 203.0,
+          "entryLow": 194.9029,
+          "entryPrice": 198.8136,
+          "entryHigh": 202.0725,
+          "stopLoss": 183.8225,
+          "takeProfit1": 234.0,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "1586",
+          "name": "和勤",
+          "historySymbol": "1586.TWO",
+          "score": 44,
+          "label": "暫不優先",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 16.799999237060547,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "6199",
+          "name": "天品",
+          "historySymbol": "6199.TWO",
+          "score": 43,
+          "label": "暫不優先",
+          "risk": "低",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 183.0,
+          "entryLow": 174.4714,
+          "entryPrice": 174.9643,
+          "entryHigh": 175.375,
+          "stopLoss": 173.075,
+          "takeProfit1": 184.0,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-11T15:41:37.151048+08:00",
           "returnsPct": {}
         }
       ]
