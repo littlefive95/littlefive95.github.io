@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-11T20:51:57.875547-05:00",
+  "asOf": "2026-12-11T21:05:02.319685-05:00",
   "date": "2026-12-11",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -403,9 +403,9 @@
       "marketCap": 111969902592.0,
       "volume": 10486988.0,
       "averageVolume": 16980973.0,
-      "fpe": 14.476874,
-      "forwardEps": 6.30661,
-      "epsGrowthPct": 5.740733909882589,
+      "fpe": 14.252398,
+      "forwardEps": 6.40594,
+      "epsGrowthPct": 7.406165433199985,
       "analysts": 26,
       "priceAvg50": 95.66219970703125,
       "priceAvg200": 87.92289989471436,
@@ -721,74 +721,6 @@
       "rankChange": 0
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "exchange": "NasdaqGS",
-      "sector": "半導體",
-      "price": 350.8,
-      "changePct": 8.72125,
-      "marketCap": 1674589372416.0,
-      "volume": 58049413.0,
-      "averageVolume": 26794646.0,
-      "fpe": 11.41652,
-      "forwardEps": 30.7274,
-      "epsGrowthPct": 55.55916684512172,
-      "analysts": 47,
-      "priceAvg50": 334.4569989013672,
-      "priceAvg200": 366.9160499572754,
-      "roe": 0.46925,
-      "margin": 0.42679,
-      "debt": 50.87,
-      "earningsDate": "2027-03-03",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [],
-      "priceAvg20": 327.418994140625,
-      "volumeRatio": 1.8407505708604177,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 19.355,
-      "atrPct": 5.52,
-      "support": 334.457,
-      "resistance": 369.82,
-      "entryLow": null,
-      "entryPrice": null,
-      "entryHigh": null,
-      "stopLoss": null,
-      "takeProfit1": null,
-      "takeProfit2": null,
-      "riskReward": null,
-      "entryType": "暫無訊號",
-      "entryStatus": "等待",
-      "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
-      "score": 70,
-      "label": "值得研究",
-      "risk": "中",
-      "reasons": [
-        "摘要｜站上50日均線、單日仍有正向動能；注意：單日漲幅偏大",
-        "核心優勢｜站上50日均線、單日仍有正向動能",
-        "主要風險｜單日漲幅偏大",
-        "判斷｜條件偏多，但仍需確認風險",
-        "＋10｜站上50日均線",
-        "＋5｜單日仍有正向動能",
-        "＋20｜FPE偏低",
-        "⚠｜單日漲幅偏大"
-      ],
-      "eventSignals": [
-        "跌破200日線",
-        "量能放大",
-        "高波動"
-      ],
-      "qualityScore": 92,
-      "profiles": [
-        "momentum",
-        "value",
-        "quality"
-      ],
-      "rank": 12,
-      "previousRank": null,
-      "rankChange": null
-    },
-    {
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
       "exchange": "NasdaqGS",
@@ -850,9 +782,9 @@
         "value",
         "quality"
       ],
-      "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "rank": 12,
+      "previousRank": 13,
+      "rankChange": 1
     },
     {
       "ticker": "TSM",
@@ -916,9 +848,9 @@
         "value",
         "quality"
       ],
-      "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "rank": 13,
+      "previousRank": 14,
+      "rankChange": 1
     },
     {
       "ticker": "LRCX",
@@ -930,9 +862,9 @@
       "marketCap": 227536486400.0,
       "volume": 11996002.0,
       "averageVolume": 11845930.0,
-      "fpe": 14.8680525,
-      "forwardEps": 12.2511,
-      "epsGrowthPct": 26.87262717709413,
+      "fpe": 14.842247,
+      "forwardEps": 12.2724,
+      "epsGrowthPct": 27.09321038667305,
       "analysts": 30,
       "priceAvg50": 240.53460021972657,
       "priceAvg200": 280.65944931030276,
@@ -982,9 +914,9 @@
         "value",
         "quality"
       ],
-      "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1
+      "rank": 14,
+      "previousRank": 15,
+      "rankChange": 1
     },
     {
       "ticker": "ASML",
@@ -1048,9 +980,9 @@
         "value",
         "quality"
       ],
-      "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1
+      "rank": 15,
+      "previousRank": 16,
+      "rankChange": 1
     },
     {
       "ticker": "KO",
@@ -1110,9 +1042,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "rank": 16,
+      "previousRank": 17,
+      "rankChange": 1
     },
     {
       "ticker": "STX",
@@ -1124,9 +1056,9 @@
       "marketCap": 116970569728.0,
       "volume": 3380662.0,
       "averageVolume": 4990023.0,
-      "fpe": 7.9210577,
-      "forwardEps": 64.32727,
-      "epsGrowthPct": 59.846468319088245,
+      "fpe": 7.798099,
+      "forwardEps": 65.34157,
+      "epsGrowthPct": 62.36689663535368,
       "analysts": 24,
       "priceAvg50": 615.6454010009766,
       "priceAvg200": 710.528849029541,
@@ -1180,9 +1112,9 @@
         "value",
         "quality"
       ],
-      "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "rank": 17,
+      "previousRank": 18,
+      "rankChange": 1
     },
     {
       "ticker": "WMT",
@@ -1194,9 +1126,9 @@
       "marketCap": 983236411392.0,
       "volume": 19179006.0,
       "averageVolume": 22705752.0,
-      "fpe": 38.462967,
-      "forwardEps": 3.2283,
-      "epsGrowthPct": 11.777822404731065,
+      "fpe": 38.482277,
+      "forwardEps": 3.22668,
+      "epsGrowthPct": 11.72173094102087,
       "analysts": 41,
       "priceAvg50": 121.95220031738282,
       "priceAvg200": 119.00024971008301,
@@ -1243,9 +1175,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "rank": 18,
+      "previousRank": 19,
+      "rankChange": 1
     },
     {
       "ticker": "LITE",
@@ -1308,13 +1240,76 @@
         "momentum",
         "value"
       ],
+      "rank": 19,
+      "previousRank": 20,
+      "rankChange": 1
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "exchange": "NasdaqGS",
+      "sector": "基礎軟體",
+      "price": 179.83,
+      "changePct": -0.574995,
+      "marketCap": 433299947520.0,
+      "volume": 18593241.0,
+      "averageVolume": 23307080.0,
+      "fpe": 70.07774,
+      "forwardEps": 2.56615,
+      "epsGrowthPct": 50.348605577689234,
+      "analysts": 31,
+      "priceAvg50": 181.30639923095703,
+      "priceAvg200": 156.6345244216919,
+      "roe": 0.40907001,
+      "margin": 0.50343,
+      "debt": 1.986,
+      "earningsDate": "2027-02-01",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [],
+      "priceAvg20": 169.51949920654297,
+      "volumeRatio": 0.9367322709984284,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 9.2141,
+      "atrPct": 5.12,
+      "support": 169.5195,
+      "resistance": 189.35,
+      "entryLow": 167.6767,
+      "entryPrice": 170.2566,
+      "entryHigh": 172.2837,
+      "stopLoss": 159.1997,
+      "takeProfit1": 189.35,
+      "takeProfit2": 203.4273,
+      "riskReward": 1.73,
+      "entryType": "支撐回踩",
+      "entryStatus": "價格偏高／不追",
+      "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
+      "score": 60,
+      "label": "高風險觀察",
+      "risk": "高",
+      "reasons": [
+        "摘要｜站上200日均線、預估EPS高成長；注意：FPE很高",
+        "核心優勢｜站上200日均線、預估EPS高成長",
+        "主要風險｜FPE很高",
+        "判斷｜目前量化優勢有限",
+        "＋25｜站上200日均線",
+        "＋20｜預估EPS高成長",
+        "＋5｜分析師覆蓋度佳",
+        "⚠｜FPE很高"
+      ],
+      "eventSignals": [],
+      "qualityScore": 100,
+      "profiles": [
+        "momentum",
+        "quality"
+      ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": null,
+      "rankChange": null
     }
   ],
   "coverage": 100,
-  "universeCount": 425,
+  "universeCount": 424,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
@@ -1378,8 +1373,8 @@
       "entryHigh": null,
       "stopLoss": null,
       "takeProfit1": null,
-      "fpe": 18.157234,
-      "epsGrowthPct": 20.631973499395293,
+      "fpe": 18.175276,
+      "epsGrowthPct": 20.51222685441745,
       "volumeRatio": 0.946564926855698,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
