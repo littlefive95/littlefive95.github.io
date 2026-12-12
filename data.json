@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-12T00:35:11.941987-05:00",
+  "asOf": "2026-12-12T00:50:15.921355-05:00",
   "date": "2026-12-12",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -663,7 +663,7 @@
       "averageVolume": 207673160.0,
       "fpe": 7.658668,
       "forwardEps": 16.65172,
-      "epsGrowthPct": 72.45517664214225,
+      "epsGrowthPct": 72.4592846527091,
       "analysts": 59,
       "priceAvg50": 184.83700149536133,
       "priceAvg200": 200.23480030059815,
@@ -780,8 +780,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -846,8 +846,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -912,8 +912,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "ASML",
@@ -978,8 +978,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1040,8 +1040,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "STX",
@@ -1110,8 +1110,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1173,8 +1173,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "LITE",
@@ -1238,8 +1238,8 @@
         "value"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "PLTR",
@@ -1301,8 +1301,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
@@ -1394,7 +1394,7 @@
       "stopLoss": null,
       "takeProfit1": null,
       "fpe": 7.658668,
-      "epsGrowthPct": 72.45517664214225,
+      "epsGrowthPct": 72.4592846527091,
       "volumeRatio": 0.7996932390906996,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
