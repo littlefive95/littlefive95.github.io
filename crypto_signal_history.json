@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:07:14.090571+08:00",
+  "updatedAt": "2026-12-14T00:22:11.985638+08:00",
   "records": [
     {
       "date": "2026-10-27",
@@ -9262,9 +9262,12 @@
           "signalTime": "2026-11-24T00:16:16.104348+08:00",
           "returnsPct": {
             "1": -8.011,
-            "5": -6.6298
+            "5": -6.6298,
+            "20": 1.6575
           },
-          "referencePrice": 3.62e-06
+          "referencePrice": 3.62e-06,
+          "stopHitWithin20d": false,
+          "targetHitWithin20d": true
         },
         {
           "ticker": "ZEC",
@@ -9285,9 +9288,12 @@
           "signalTime": "2026-11-24T00:16:16.104348+08:00",
           "returnsPct": {
             "1": -15.916,
-            "5": -14.2864
+            "5": -14.2864,
+            "20": -14.2011
           },
-          "referencePrice": 843.74
+          "referencePrice": 843.74,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "UNI",
@@ -9308,9 +9314,12 @@
           "signalTime": "2026-11-24T00:16:16.104348+08:00",
           "returnsPct": {
             "1": -7.5179,
-            "5": -7.2395
+            "5": -7.2395,
+            "20": -21.3405
           },
-          "referencePrice": 5.028
+          "referencePrice": 5.028,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "NVDAB",
@@ -13970,7 +13979,8 @@
           "dataQualityFlags": [],
           "signalTime": "2026-12-09T00:28:04.821044+08:00",
           "returnsPct": {
-            "1": 0.01
+            "1": 0.01,
+            "5": 0.02
           },
           "referencePrice": 1.0004
         },
@@ -13992,7 +14002,8 @@
           "dataQualityFlags": [],
           "signalTime": "2026-12-09T00:28:04.821044+08:00",
           "returnsPct": {
-            "1": -2.0478
+            "1": -2.0478,
+            "5": -14.2662
           },
           "referencePrice": 2.93
         },
@@ -15313,7 +15324,9 @@
           "takeProfit1": 1.0025,
           "dataQualityFlags": [],
           "signalTime": "2026-12-13T00:21:06.733234+08:00",
-          "returnsPct": {},
+          "returnsPct": {
+            "1": 0.02
+          },
           "referencePrice": 1.0004
         },
         {
@@ -15523,6 +15536,184 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "signalTime": "2026-12-13T00:21:06.733234+08:00",
+          "returnsPct": {}
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "asOf": "2026-12-14T00:21:47.519524+08:00",
+      "sourceMode": null,
+      "signals": [
+        {
+          "ticker": "EDEN",
+          "name": "EDEN",
+          "historySymbol": "EDENUSDT",
+          "score": 75,
+          "label": "值得觀察",
+          "risk": "高",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "回踩20日線",
+          "signalPrice": 0.11992,
+          "entryLow": 0.0533,
+          "entryPrice": 0.0611,
+          "entryHigh": 0.0675,
+          "stopLoss": 0.0314,
+          "takeProfit1": 0.1575,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "HYPE",
+          "name": "Hyperliquid",
+          "historySymbol": "HYPEUSDT",
+          "score": 35,
+          "label": "偏弱",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 61.31,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "ETH",
+          "name": "Ethereum",
+          "historySymbol": "ETHUSDT",
+          "score": 23,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 1475.26,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "BTC",
+          "name": "Bitcoin",
+          "historySymbol": "BTCUSDT",
+          "score": 17,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 47761.35,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "SOL",
+          "name": "Solana",
+          "historySymbol": "SOLUSDT",
+          "score": 16,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 57.56,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "ZEC",
+          "name": "Zcash",
+          "historySymbol": "ZECUSDT",
+          "score": 14,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 723.73,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "XRP",
+          "name": "XRP",
+          "historySymbol": "XRPUSDT",
+          "score": 13,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 0.7822,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "BNB",
+          "name": "BNB",
+          "historySymbol": "BNBUSDT",
+          "score": 13,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 449.83,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "NEAR",
+          "name": "NEAR Protocol",
+          "historySymbol": "NEARUSDT",
+          "score": 9,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 2.511,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-14T00:21:47.519524+08:00",
           "returnsPct": {}
         }
       ]
