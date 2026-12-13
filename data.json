@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-13T04:50:47.781386-05:00",
+  "asOf": "2026-12-13T05:05:47.225485-05:00",
   "date": "2026-12-13",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -467,9 +467,9 @@
       "marketCap": 260191748096.0,
       "volume": 8821554.0,
       "averageVolume": 5647770.0,
-      "fpe": 20.788214,
-      "forwardEps": 13.24308,
-      "epsGrowthPct": 6.658226196545369,
+      "fpe": 20.773783,
+      "forwardEps": 13.25228,
+      "epsGrowthPct": 6.732321926617835,
       "analysts": 24,
       "priceAvg50": 245.43319946289063,
       "priceAvg200": 244.94754905700682,
@@ -782,8 +782,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -848,8 +848,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -914,8 +914,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -980,8 +980,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "ASML",
@@ -1046,8 +1046,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1108,8 +1108,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "STX",
@@ -1178,8 +1178,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1241,8 +1241,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "LITE",
@@ -1306,12 +1306,12 @@
         "value"
       ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
-  "universeCount": 426,
+  "universeCount": 425,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
