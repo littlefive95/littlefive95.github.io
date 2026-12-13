@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-13T13:50:53.691056-05:00",
+  "asOf": "2026-12-13T14:05:54.571878-05:00",
   "date": "2026-12-13",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -1311,7 +1311,7 @@
     }
   ],
   "coverage": 100,
-  "universeCount": 426,
+  "universeCount": 393,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
