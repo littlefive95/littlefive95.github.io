@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-12T19:35:36.770634-05:00",
+  "asOf": "2026-12-12T19:50:38.840208-05:00",
   "date": "2026-12-12",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -11,7 +11,7 @@
       "exchange": "NasdaqGS",
       "sector": "通訊服務",
       "price": 687.34,
-      "changePct": 5.8520956,
+      "changePct": 5.8521,
       "marketCap": 1757006921728.0,
       "volume": 22200238.0,
       "averageVolume": 20316112.0,
@@ -76,7 +76,7 @@
       "exchange": "NasdaqGS",
       "sector": "科技",
       "price": 117.58,
-      "changePct": 1.2922122,
+      "changePct": 1.29221,
       "marketCap": 463553069056.0,
       "volume": 26807347.0,
       "averageVolume": 20911139.0,
@@ -139,7 +139,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 275.85,
-      "changePct": 2.2461903,
+      "changePct": 2.24619,
       "marketCap": 252063547392.0,
       "volume": 7145140.0,
       "averageVolume": 7565943.0,
@@ -267,7 +267,7 @@
       "exchange": "NasdaqGS",
       "sector": "電商",
       "price": 252.39,
-      "changePct": 1.0004402,
+      "changePct": 1.00044,
       "marketCap": 2729127968768.0,
       "volume": 36144031.0,
       "averageVolume": 42649346.0,
@@ -330,7 +330,7 @@
       "exchange": "NasdaqGS",
       "sector": "應用軟體",
       "price": 161.28,
-      "changePct": 10.314639,
+      "changePct": 10.3146,
       "marketCap": 207490269184.0,
       "volume": 87476610.0,
       "averageVolume": 10029912.0,
@@ -526,7 +526,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 128.85,
-      "changePct": 3.3943214,
+      "changePct": 3.39432,
       "marketCap": 908615811072.0,
       "volume": 17059605.0,
       "averageVolume": 21457010.0,
@@ -591,7 +591,7 @@
       "exchange": "NasdaqGS",
       "sector": "電腦硬體",
       "price": 303.89,
-      "changePct": 2.409525,
+      "changePct": 2.40952,
       "marketCap": 113753104384.0,
       "volume": 5105014.0,
       "averageVolume": 8169168.0,
@@ -657,7 +657,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 127.53,
-      "changePct": 1.5608816,
+      "changePct": 1.56088,
       "marketCap": 3060719943680.0,
       "volume": 271591579.0,
       "averageVolume": 208687756.0,
@@ -782,8 +782,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -791,7 +791,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體設備",
       "price": 309.87,
-      "changePct": 4.3684745,
+      "changePct": 4.36847,
       "marketCap": 245912027136.0,
       "volume": 7042694.0,
       "averageVolume": 7638684.0,
@@ -848,8 +848,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "TSM",
@@ -914,8 +914,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -923,7 +923,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體設備",
       "price": 182.15,
-      "changePct": 2.406251,
+      "changePct": 2.40625,
       "marketCap": 227536486400.0,
       "volume": 11996002.0,
       "averageVolume": 11854046.0,
@@ -980,8 +980,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "ASML",
@@ -989,7 +989,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體設備",
       "price": 1313.11,
-      "changePct": 5.3006773,
+      "changePct": 5.30068,
       "marketCap": 506095861760.0,
       "volume": 1767299.0,
       "averageVolume": 1684293.0,
@@ -1046,8 +1046,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1108,8 +1108,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "STX",
@@ -1117,7 +1117,7 @@
       "exchange": "NasdaqGS",
       "sector": "電腦硬體",
       "price": 509.54,
-      "changePct": 0.9849974,
+      "changePct": 0.984997,
       "marketCap": 116970569728.0,
       "volume": 3380662.0,
       "averageVolume": 4964934.0,
@@ -1178,8 +1178,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -1187,7 +1187,7 @@
       "exchange": "NasdaqGS",
       "sector": "必需消費",
       "price": 124.17,
-      "changePct": -0.16241877,
+      "changePct": -0.162419,
       "marketCap": 983236411392.0,
       "volume": 19179006.0,
       "averageVolume": 22653971.0,
@@ -1241,8 +1241,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "LITE",
@@ -1250,7 +1250,7 @@
       "exchange": "NasdaqGS",
       "sector": "科技",
       "price": 574.78,
-      "changePct": 4.013763,
+      "changePct": 4.01376,
       "marketCap": 52123877376.0,
       "volume": 4744113.0,
       "averageVolume": 5238606.0,
@@ -1306,8 +1306,8 @@
         "value"
       ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
@@ -1341,7 +1341,7 @@
       "name": "Apple Inc.",
       "exchange": "NasdaqGS",
       "price": 338.65,
-      "changePct": -0.81422216,
+      "changePct": -0.814222,
       "score": 56,
       "label": "觀察",
       "risk": "中",
@@ -1364,7 +1364,7 @@
       "name": "Microsoft Corporation",
       "exchange": "NasdaqGS",
       "price": 439.91,
-      "changePct": -0.38269982,
+      "changePct": -0.3827,
       "score": 43,
       "label": "暫不優先",
       "risk": "低",
@@ -1387,7 +1387,7 @@
       "name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
       "price": 127.53,
-      "changePct": 1.5608816,
+      "changePct": 1.56088,
       "score": 70,
       "label": "值得研究",
       "risk": "低",
@@ -1410,7 +1410,7 @@
       "name": "Amazon.com, Inc.",
       "exchange": "NasdaqGS",
       "price": 252.39,
-      "changePct": 1.0004402,
+      "changePct": 1.00044,
       "score": 77,
       "label": "值得研究",
       "risk": "低",
@@ -1433,7 +1433,7 @@
       "name": "Alphabet Inc.",
       "exchange": "NasdaqGS",
       "price": 268.85,
-      "changePct": -1.1508217,
+      "changePct": -1.15082,
       "score": 43,
       "label": "暫不優先",
       "risk": "低",
@@ -1456,7 +1456,7 @@
       "name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
       "price": 687.34,
-      "changePct": 5.8520956,
+      "changePct": 5.8521,
       "score": 93,
       "label": "高分觀察",
       "risk": "低",
@@ -1479,7 +1479,7 @@
       "name": "Tesla, Inc.",
       "exchange": "NasdaqGS",
       "price": 349.17,
-      "changePct": 0.37370807,
+      "changePct": 0.373708,
       "score": 33,
       "label": "高風險觀察",
       "risk": "高",
