@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-13T09:50:58.041990-05:00",
+  "asOf": "2026-12-13T10:05:57.963252-05:00",
   "date": "2026-12-13",
   "snapshotDate": "2026-12-11",
   "dataMode": "LATEST_CLOSE",
@@ -803,7 +803,7 @@
       "priceAvg200": 444.8413996887207,
       "roe": 0.4337,
       "margin": 0.29286,
-      "debt": 25.021,
+      "debt": 27.99,
       "earningsDate": "2027-02-11",
       "quoteSource": "YAHOO",
       "fundamentalSource": "YAHOO_BACKUP",
