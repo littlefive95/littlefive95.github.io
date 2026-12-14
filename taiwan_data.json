@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-15T00:21:36.739025+08:00",
+  "asOf": "2026-12-15T00:36:35.294910+08:00",
   "date": "2026-12-15",
   "snapshotDate": "2026-12-14",
   "dataMode": "LATEST_CLOSE",
@@ -558,7 +558,7 @@
     },
     {
       "ticker": "6140",
-      "name": "訊達",
+      "name": "訊達電腦",
       "exchange": "TPEx",
       "price": 38.349998474121094,
       "changePct": 3.5202086049543677,
