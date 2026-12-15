@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-15T20:22:08.471958+08:00",
+  "asOf": "2026-12-15T20:36:59.284247+08:00",
   "date": "2026-12-15",
   "snapshotDate": "2026-12-15",
   "dataMode": "INTRADAY",
@@ -554,7 +554,7 @@
     },
     {
       "ticker": "6140",
-      "name": "訊達",
+      "name": "訊達電腦",
       "exchange": "TPEx",
       "price": 39.0,
       "changePct": 0.0,
@@ -895,7 +895,7 @@
     },
     {
       "ticker": "6023",
-      "name": "元大期",
+      "name": "元大期貨",
       "exchange": "TPEx",
       "price": 83.4000015258789,
       "changePct": 1.8295910078724915e-06,
