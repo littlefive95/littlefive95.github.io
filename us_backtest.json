@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-15T00:06:56.000662-05:00",
+  "asOf": "2026-12-16T00:07:21.925090-05:00",
   "source": "Yahoo historical daily bars used for forward outcome measurement",
-  "records": 43,
+  "records": 44,
   "method": "Daily TOP20 signal cohorts; close-to-close forward returns; not a simulated fill engine and excludes fees/slippage.",
   "results": {
     "1d": {
