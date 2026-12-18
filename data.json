@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-17T21:23:33.116753-05:00",
+  "asOf": "2026-12-17T21:38:26.002523-05:00",
   "date": "2026-12-17",
   "snapshotDate": "2026-12-17",
   "dataMode": "LATEST_CLOSE",
@@ -719,8 +719,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 13,
-      "rankChange": 2
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "SKHY",
@@ -783,8 +783,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -851,8 +851,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "SHOP",
