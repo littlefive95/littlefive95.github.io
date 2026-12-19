@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-19T06:39:51.095008-05:00",
+  "asOf": "2026-12-19T06:54:49.116058-05:00",
   "date": "2026-12-19",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -80,7 +80,7 @@
       "changePct": 3.1009312,
       "marketCap": 274039701504.0,
       "volume": 28898851.0,
-      "averageVolume": 7503703.0,
+      "averageVolume": 7839212.0,
       "fpe": 25.474016,
       "forwardEps": 11.77278,
       "epsGrowthPct": 28.729682297561034,
@@ -276,7 +276,7 @@
       "changePct": 1.1159813,
       "marketCap": 848783867904.0,
       "volume": 34842057.0,
-      "averageVolume": 30356234.0,
+      "averageVolume": 30428987.0,
       "fpe": 29.12846,
       "forwardEps": 17.60615,
       "epsGrowthPct": 117.76475768527659,
@@ -330,72 +330,6 @@
       "rank": 5,
       "previousRank": 5,
       "rankChange": 0
-    },
-    {
-      "ticker": "ANET",
-      "name": "Arista Networks, Inc.",
-      "exchange": "NYSE",
-      "sector": "電腦硬體",
-      "price": 226.2,
-      "changePct": 2.97264,
-      "marketCap": 285781622784.0,
-      "volume": 15025483.0,
-      "averageVolume": 7338946.0,
-      "fpe": 37.29147,
-      "forwardEps": 6.06573,
-      "epsGrowthPct": 38.60185496198907,
-      "analysts": 29,
-      "priceAvg50": 187.4318002319336,
-      "priceAvg200": 173.9446501159668,
-      "roe": 0.33519,
-      "margin": 0.39966,
-      "debt": null,
-      "earningsDate": "2027-02-09",
-      "quoteSource": "YAHOO",
-      "fundamentalSource": "YAHOO_BACKUP",
-      "dataQualityFlags": [],
-      "priceAvg20": 190.7134994506836,
-      "volumeRatio": 1.800358142928864,
-      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
-      "atr": 11.2188,
-      "atrPct": 4.96,
-      "support": 190.7135,
-      "resistance": 248.6376,
-      "entryLow": 220.4099,
-      "entryPrice": 222.0928,
-      "entryHigh": 225.4584,
-      "stopLoss": 208.0693,
-      "takeProfit1": 248.6376,
-      "takeProfit2": 264.1632,
-      "riskReward": 1.89,
-      "entryType": "突破",
-      "entryStatus": "等待回踩",
-      "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
-      "score": 89,
-      "label": "高分觀察",
-      "risk": "中",
-      "reasons": [
-        "摘要｜站上200日均線、站上50日均線；注意：FPE偏高",
-        "核心優勢｜站上200日均線、站上50日均線",
-        "主要風險｜FPE偏高",
-        "判斷｜條件偏多，但仍需確認風險",
-        "＋25｜站上200日均線",
-        "＋10｜站上50日均線",
-        "＋15｜短線動能健康",
-        "⚠｜FPE偏高"
-      ],
-      "eventSignals": [
-        "突破20日高點",
-        "量能放大"
-      ],
-      "qualityScore": 70,
-      "profiles": [
-        "momentum",
-        "quality"
-      ],
-      "rank": 6,
-      "previousRank": null,
-      "rankChange": null
     },
     {
       "ticker": "V",
@@ -457,9 +391,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 7,
-      "previousRank": 6,
-      "rankChange": -1
+      "rank": 6,
+      "previousRank": 7,
+      "rankChange": 1
     },
     {
       "ticker": "AMZN",
@@ -470,7 +404,7 @@
       "changePct": 1.9080338,
       "marketCap": 2858777575424.0,
       "volume": 89533887.0,
-      "averageVolume": 43108720.0,
+      "averageVolume": 43835296.0,
       "fpe": 24.185486,
       "forwardEps": 10.93135,
       "epsGrowthPct": 13.83858370216091,
@@ -522,9 +456,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1
+      "rank": 7,
+      "previousRank": 8,
+      "rankChange": 1
     },
     {
       "ticker": "PLTR",
@@ -588,9 +522,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1
+      "rank": 8,
+      "previousRank": 9,
+      "rankChange": 1
     },
     {
       "ticker": "MSFT",
@@ -601,7 +535,7 @@
       "changePct": 2.9485385,
       "marketCap": 3357753737216.0,
       "volume": 62141773.0,
-      "averageVolume": 25729250.0,
+      "averageVolume": 26306145.0,
       "fpe": 18.662437,
       "forwardEps": 24.22781,
       "epsGrowthPct": 20.641464280574784,
@@ -654,9 +588,9 @@
         "value",
         "quality"
       ],
-      "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1
+      "rank": 9,
+      "previousRank": 10,
+      "rankChange": 1
     },
     {
       "ticker": "CRWD",
@@ -667,7 +601,7 @@
       "changePct": 5.8233066,
       "marketCap": 262946406400.0,
       "volume": 25327680.0,
-      "averageVolume": 10413246.0,
+      "averageVolume": 10647998.0,
       "fpe": 153.7275,
       "forwardEps": 1.65969,
       "epsGrowthPct": 29.316752764077503,
@@ -721,9 +655,9 @@
       "profiles": [
         "momentum"
       ],
-      "rank": 11,
-      "previousRank": 10,
-      "rankChange": -1
+      "rank": 10,
+      "previousRank": 11,
+      "rankChange": 1
     },
     {
       "ticker": "TSLA",
@@ -788,9 +722,9 @@
       "profiles": [
         "momentum"
       ],
-      "rank": 12,
-      "previousRank": 11,
-      "rankChange": -1
+      "rank": 11,
+      "previousRank": 12,
+      "rankChange": 1
     },
     {
       "ticker": "MU",
@@ -854,9 +788,9 @@
         "value",
         "quality"
       ],
-      "rank": 13,
-      "previousRank": 12,
-      "rankChange": -1
+      "rank": 12,
+      "previousRank": 13,
+      "rankChange": 1
     },
     {
       "ticker": "ORCL",
@@ -919,9 +853,9 @@
         "value",
         "quality"
       ],
-      "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "rank": 13,
+      "previousRank": 14,
+      "rankChange": 1
     },
     {
       "ticker": "QCOM",
@@ -984,9 +918,9 @@
         "value",
         "quality"
       ],
-      "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1
+      "rank": 14,
+      "previousRank": 15,
+      "rankChange": 1
     },
     {
       "ticker": "APP",
@@ -1056,9 +990,9 @@
         "value",
         "quality"
       ],
-      "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1
+      "rank": 15,
+      "previousRank": 16,
+      "rankChange": 1
     },
     {
       "ticker": "AAPL",
@@ -1121,9 +1055,9 @@
         "momentum",
         "quality"
       ],
-      "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "rank": 16,
+      "previousRank": 17,
+      "rankChange": 1
     },
     {
       "ticker": "NVDA",
@@ -1187,9 +1121,9 @@
         "value",
         "quality"
       ],
-      "rank": 18,
-      "previousRank": 17,
-      "rankChange": -1
+      "rank": 17,
+      "previousRank": 18,
+      "rankChange": 1
     },
     {
       "ticker": "AMAT",
@@ -1254,9 +1188,9 @@
         "value",
         "quality"
       ],
-      "rank": 19,
-      "previousRank": 18,
-      "rankChange": -1
+      "rank": 18,
+      "previousRank": 19,
+      "rankChange": 1
     },
     {
       "ticker": "BRK-B",
@@ -1318,9 +1252,73 @@
         "momentum",
         "quality"
       ],
+      "rank": 19,
+      "previousRank": 20,
+      "rankChange": 1
+    },
+    {
+      "ticker": "KO",
+      "name": "The Coca-Cola Company",
+      "exchange": "NYSE",
+      "sector": "必需消費",
+      "price": 93.38,
+      "changePct": 0.63584,
+      "marketCap": 401711628288.0,
+      "volume": 40562184.0,
+      "averageVolume": 18569392.0,
+      "fpe": 26.426008,
+      "forwardEps": 3.53364,
+      "epsGrowthPct": 5.528097403935472,
+      "analysts": 25,
+      "priceAvg50": 94.77420028686524,
+      "priceAvg200": 85.3943000793457,
+      "roe": 0.40592998,
+      "margin": 0.28654,
+      "debt": 107.449,
+      "earningsDate": "2027-02-09",
+      "quoteSource": "YAHOO",
+      "fundamentalSource": "YAHOO_BACKUP",
+      "dataQualityFlags": [],
+      "priceAvg20": 95.27250022888184,
+      "volumeRatio": 1.9106770762185328,
+      "historicalDataSource": "YAHOO_HISTORY_BACKUP",
+      "atr": 1.5636,
+      "atrPct": 1.67,
+      "support": 91.69,
+      "resistance": 98.78,
+      "entryLow": 91.3773,
+      "entryPrice": 91.8151,
+      "entryHigh": 92.1591,
+      "stopLoss": 89.9388,
+      "takeProfit1": 98.78,
+      "takeProfit2": 100.6563,
+      "riskReward": 3.71,
+      "entryType": "支撐回踩",
+      "entryStatus": "價格偏高／不追",
+      "entryNote": "中期趨勢偏多，等待主要支撐／50日線回踩。",
+      "score": 70,
+      "label": "值得研究",
+      "risk": "低",
+      "reasons": [
+        "摘要｜站上200日均線、短線動能健康",
+        "核心優勢｜站上200日均線、短線動能健康",
+        "主要風險｜目前未偵測到明顯風險",
+        "判斷｜條件偏多，但仍需確認風險",
+        "＋25｜站上200日均線",
+        "＋15｜短線動能健康",
+        "＋10｜FPE中性"
+      ],
+      "eventSignals": [
+        "量能放大"
+      ],
+      "qualityScore": 82,
+      "profiles": [
+        "momentum",
+        "quality"
+      ],
       "rank": 20,
-      "previousRank": 19,
-      "rankChange": -1
+      "previousRank": null,
+      "rankChange": null
     }
   ],
   "coverage": 90,
