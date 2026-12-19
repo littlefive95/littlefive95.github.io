@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-18T20:09:12.791762-05:00",
+  "asOf": "2026-12-18T20:24:22.207799-05:00",
   "date": "2026-12-18",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -198,8 +198,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 4,
-      "rankChange": 1
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "CSCO",
@@ -264,8 +264,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 8,
-      "rankChange": 4
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -390,8 +390,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 3,
-      "rankChange": -3
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "V",
@@ -520,8 +520,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 10,
-      "rankChange": 2
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -586,8 +586,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 11,
-      "rankChange": 2
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "CRWD",
@@ -653,8 +653,8 @@
         "momentum"
       ],
       "rank": 10,
-      "previousRank": 13,
-      "rankChange": 3
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "TSLA",
@@ -720,8 +720,8 @@
         "momentum"
       ],
       "rank": 11,
-      "previousRank": 18,
-      "rankChange": 7
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "MU",
@@ -787,8 +787,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 6,
-      "rankChange": -6
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -853,8 +853,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 15,
-      "rankChange": 2
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -918,8 +918,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 16,
-      "rankChange": 2
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "APP",
@@ -990,8 +990,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 12,
-      "rankChange": -3
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -1055,8 +1055,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1121,8 +1121,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -1188,8 +1188,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "BRK-B",
@@ -1252,8 +1252,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1316,8 +1316,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 90,
