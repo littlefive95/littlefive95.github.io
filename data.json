@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-18T22:09:20.951042-05:00",
+  "asOf": "2026-12-18T22:24:22.211209-05:00",
   "date": "2026-12-18",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -343,7 +343,7 @@
       "averageVolume": 6563523.0,
       "fpe": 24.982496,
       "forwardEps": 17.1404,
-      "epsGrowthPct": 14.039126350274245,
+      "epsGrowthPct": 14.04292012258328,
       "analysts": 38,
       "priceAvg50": 417.1497998046875,
       "priceAvg200": 359.3488505554199,
@@ -671,7 +671,7 @@
       "averageVolume": 36172215.0,
       "fpe": 181.6775,
       "forwardEps": 2.16499,
-      "epsGrowthPct": 25.109218251583364,
+      "epsGrowthPct": 25.451395327276096,
       "analysts": 43,
       "priceAvg50": 381.6061993408203,
       "priceAvg200": 379.0737991333008,
@@ -1502,7 +1502,7 @@
       "stopLoss": 362.7662,
       "takeProfit1": 430.5,
       "fpe": 181.6775,
-      "epsGrowthPct": 25.109218251583364,
+      "epsGrowthPct": 25.451395327276096,
       "volumeRatio": 1.5192808527284956,
       "dataQualityFlags": [
         "Forward PE 異常範圍，已標記供核對"
