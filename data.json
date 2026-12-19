@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-19T06:54:49.116058-05:00",
+  "asOf": "2026-12-19T07:09:50.053756-05:00",
   "date": "2026-12-19",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -277,9 +277,9 @@
       "marketCap": 848783867904.0,
       "volume": 34842057.0,
       "averageVolume": 30428987.0,
-      "fpe": 29.12846,
-      "forwardEps": 17.60615,
-      "epsGrowthPct": 117.76475768527659,
+      "fpe": 29.071508,
+      "forwardEps": 17.64064,
+      "epsGrowthPct": 118.19135330627071,
       "analysts": 49,
       "priceAvg50": 494.03220031738283,
       "priceAvg200": 452.34730041503906,
@@ -341,9 +341,9 @@
       "marketCap": 798311514112.0,
       "volume": 13847814.0,
       "averageVolume": 6677356.0,
-      "fpe": 24.982496,
-      "forwardEps": 17.1404,
-      "epsGrowthPct": 14.04292012258328,
+      "fpe": 24.9939,
+      "forwardEps": 17.13258,
+      "epsGrowthPct": 13.9908900862155,
       "analysts": 38,
       "priceAvg50": 417.1497998046875,
       "priceAvg200": 359.3488505554199,
@@ -392,8 +392,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 7,
-      "rankChange": 1
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -457,8 +457,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 8,
-      "rankChange": 1
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "PLTR",
@@ -470,9 +470,9 @@
       "marketCap": 492163956736.0,
       "volume": 42080734.0,
       "averageVolume": 22693756.0,
-      "fpe": 80.26248,
-      "forwardEps": 2.5449,
-      "epsGrowthPct": 49.09397683533403,
+      "fpe": 79.59784,
+      "forwardEps": 2.56615,
+      "epsGrowthPct": 50.33891652166782,
       "analysts": 32,
       "priceAvg50": 180.55719970703126,
       "priceAvg200": 157.856124458313,
@@ -523,8 +523,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 9,
-      "rankChange": 1
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -536,9 +536,9 @@
       "marketCap": 3357753737216.0,
       "volume": 62141773.0,
       "averageVolume": 26306145.0,
-      "fpe": 18.662437,
-      "forwardEps": 24.22781,
-      "epsGrowthPct": 20.641464280574784,
+      "fpe": 18.68098,
+      "forwardEps": 24.20376,
+      "epsGrowthPct": 20.521708214469413,
       "analysts": 54,
       "priceAvg50": 501.83180053710936,
       "priceAvg200": 449.39294921875,
@@ -589,8 +589,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 10,
-      "rankChange": 1
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "CRWD",
@@ -656,8 +656,8 @@
         "momentum"
       ],
       "rank": 10,
-      "previousRank": 11,
-      "rankChange": 1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "TSLA",
@@ -723,8 +723,8 @@
         "momentum"
       ],
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "MU",
@@ -733,7 +733,7 @@
       "sector": "半導體",
       "price": 806.37,
       "changePct": -6.215327,
-      "marketCap": 915176947712.0,
+      "marketCap": 911726346240.0,
       "volume": 69795882.0,
       "averageVolume": 33359485.0,
       "fpe": 3.913576,
@@ -789,8 +789,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -854,8 +854,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -919,8 +919,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "APP",
@@ -991,8 +991,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -1056,8 +1056,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1122,8 +1122,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -1189,8 +1189,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "BRK-B",
@@ -1253,8 +1253,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1317,12 +1317,12 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 90,
-  "universeCount": 424,
+  "universeCount": 430,
   "evaluatedUniverseCount": 50,
   "focusCount": 20,
   "method": "Yahoo fallback screener + seven-magnificent mandatory evaluation",
@@ -1386,8 +1386,8 @@
       "entryHigh": 454.6994,
       "stopLoss": 433.4735,
       "takeProfit1": 526.49,
-      "fpe": 18.662437,
-      "epsGrowthPct": 20.641464280574784,
+      "fpe": 18.68098,
+      "epsGrowthPct": 20.521708214469413,
       "volumeRatio": 2.061735265350432,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
