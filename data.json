@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-20T18:11:34.562249-05:00",
+  "asOf": "2026-12-20T18:26:50.456904-05:00",
   "date": "2026-12-20",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -1453,8 +1453,8 @@
       "entryHigh": null,
       "stopLoss": null,
       "takeProfit1": null,
-      "fpe": 18.334946,
-      "epsGrowthPct": 19.718171964054676,
+      "fpe": 18.345425,
+      "epsGrowthPct": 19.649793504823386,
       "volumeRatio": 1.5533824449387583,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
