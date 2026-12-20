@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-19T20:40:25.919792-05:00",
+  "asOf": "2026-12-19T20:55:43.917042-05:00",
   "date": "2026-12-19",
   "snapshotDate": "2026-12-18",
   "dataMode": "LATEST_CLOSE",
@@ -142,7 +142,7 @@
       "exchange": "NasdaqGS",
       "sector": "通訊服務",
       "price": 712.46,
-      "changePct": 1.23047,
+      "changePct": 1.230468,
       "marketCap": 1821219618816.0,
       "volume": 19636729.0,
       "averageVolume": 19983678.0,
@@ -466,7 +466,7 @@
       "exchange": "NasdaqGS",
       "sector": "基礎軟體",
       "price": 204.26,
-      "changePct": 4.85626,
+      "changePct": 4.8562584,
       "marketCap": 492163956736.0,
       "volume": 42080734.0,
       "averageVolume": 22693756.0,
@@ -532,7 +532,7 @@
       "exchange": "NasdaqGS",
       "sector": "基礎軟體",
       "price": 452.15,
-      "changePct": 2.94854,
+      "changePct": 2.9485385,
       "marketCap": 3357753737216.0,
       "volume": 62141773.0,
       "averageVolume": 26306145.0,
@@ -665,7 +665,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 806.37,
-      "changePct": -6.21533,
+      "changePct": -6.215327,
       "marketCap": 911726346240.0,
       "volume": 69795882.0,
       "averageVolume": 33359485.0,
@@ -722,8 +722,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 12,
-      "rankChange": 1
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -787,8 +787,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 13,
-      "rankChange": 1
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "QCOM",
@@ -796,7 +796,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 168.85,
-      "changePct": 0.499977,
+      "changePct": 0.49997717,
       "marketCap": 180669513728.0,
       "volume": 23811487.0,
       "averageVolume": 12426635.0,
@@ -852,8 +852,8 @@
         "quality"
       ],
       "rank": 13,
-      "previousRank": 14,
-      "rankChange": 1
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "APP",
@@ -924,8 +924,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 15,
-      "rankChange": 1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "AAPL",
@@ -989,8 +989,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -998,7 +998,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 141.22,
-      "changePct": 2.50417,
+      "changePct": 2.5041711,
       "marketCap": 3389279961088.0,
       "volume": 375444553.0,
       "averageVolume": 224278453.0,
@@ -1055,8 +1055,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 17,
-      "rankChange": 1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -1122,8 +1122,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 18,
-      "rankChange": 1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "BRK-B",
@@ -1186,8 +1186,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 19,
-      "rankChange": 1
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -1250,8 +1250,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 20,
-      "rankChange": 1
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "SHOP",
@@ -1259,7 +1259,7 @@
       "exchange": "NasdaqGS",
       "sector": "應用軟體",
       "price": 165.71,
-      "changePct": -0.55212,
+      "changePct": -0.5521203,
       "marketCap": 213189574656.0,
       "volume": 28474848.0,
       "averageVolume": 11245151.0,
@@ -1315,8 +1315,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 95,
@@ -1373,7 +1373,7 @@
       "name": "Microsoft Corporation",
       "exchange": "NasdaqGS",
       "price": 452.15,
-      "changePct": 2.94854,
+      "changePct": 2.9485385,
       "score": 83,
       "label": "進場候選",
       "risk": "低",
@@ -1396,7 +1396,7 @@
       "name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
       "price": 141.22,
-      "changePct": 2.50417,
+      "changePct": 2.5041711,
       "score": 70,
       "label": "值得研究",
       "risk": "低",
@@ -1442,7 +1442,7 @@
       "name": "Alphabet Inc.",
       "exchange": "NasdaqGS",
       "price": 282.49,
-      "changePct": 0.918111,
+      "changePct": 0.9181111,
       "score": 58,
       "label": "觀察",
       "risk": "低",
@@ -1465,7 +1465,7 @@
       "name": "Meta Platforms, Inc.",
       "exchange": "NasdaqGS",
       "price": 712.46,
-      "changePct": 1.23047,
+      "changePct": 1.230468,
       "score": 93,
       "label": "高分觀察",
       "risk": "低",
