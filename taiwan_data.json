@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-22T17:13:05.885181+08:00",
+  "asOf": "2026-12-22T17:24:47.071571+08:00",
   "date": "2026-12-22",
   "snapshotDate": "2026-12-22",
   "dataMode": "INTRADAY",
@@ -1058,7 +1058,7 @@
       "priceAvg200": 122.4470221710205,
       "volumeRatio": 2.0492706578626603,
       "fpe": null,
-      "valuation": 30.652681,
+      "valuation": 31.309525,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
