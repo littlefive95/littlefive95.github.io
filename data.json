@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-21T22:12:40.508686-05:00",
+  "asOf": "2026-12-21T22:27:39.304106-05:00",
   "date": "2026-12-21",
   "snapshotDate": "2026-12-21",
   "dataMode": "LATEST_CLOSE",
@@ -1300,8 +1300,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 90,
