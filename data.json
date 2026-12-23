@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-22T22:58:38.533545-05:00",
+  "asOf": "2026-12-22T23:13:34.489618-05:00",
   "date": "2026-12-22",
   "snapshotDate": "2026-12-22",
   "dataMode": "LATEST_CLOSE",
@@ -832,8 +832,8 @@
         "momentum"
       ],
       "rank": 13,
-      "previousRank": 17,
-      "rankChange": 4
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "WMT",
@@ -895,8 +895,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 13,
-      "rankChange": -1
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -960,8 +960,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": 14,
-      "rankChange": -1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "XOM",
@@ -1026,8 +1026,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": 15,
-      "rankChange": -1
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "CRWD",
@@ -1091,8 +1091,8 @@
         "momentum"
       ],
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": -1
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
