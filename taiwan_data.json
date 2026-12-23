@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-24T00:16:00.151051+08:00",
+  "asOf": "2026-12-24T00:29:28.806479+08:00",
   "date": "2026-12-24",
   "snapshotDate": "2026-12-23",
   "dataMode": "LATEST_CLOSE",
@@ -70,8 +70,8 @@
       "entryStatus": "等待價格靠近",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 1,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 1,
+      "rankChange": 0
     },
     {
       "ticker": "3227",
@@ -211,8 +211,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 3,
-      "previousRank": 9,
-      "rankChange": 6
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "3147",
@@ -282,8 +282,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 4,
-      "previousRank": 1,
-      "rankChange": -3
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "3479",
@@ -350,8 +350,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 5,
-      "previousRank": 7,
-      "rankChange": 2
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "3293",
@@ -417,8 +417,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 6,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "4162",
@@ -487,8 +487,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 7,
-      "previousRank": 3,
-      "rankChange": -4
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "3169",
@@ -503,7 +503,7 @@
       "priceAvg200": 102.23650020599365,
       "volumeRatio": 2.4787112489851832,
       "fpe": null,
-      "valuation": 26.108376,
+      "valuation": 27.461142,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -556,8 +556,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 8,
-      "previousRank": 13,
-      "rankChange": 5
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "1584",
@@ -626,8 +626,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 9,
-      "previousRank": 11,
-      "rankChange": 2
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "4953",
@@ -694,8 +694,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 10,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "3594",
@@ -761,8 +761,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 11,
-      "previousRank": 4,
-      "rankChange": -7
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "4563",
@@ -830,8 +830,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待20日線／近端支撐回踩，不追高。",
       "rank": 12,
-      "previousRank": 6,
-      "rankChange": -6
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "5403",
@@ -900,8 +900,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 13,
-      "previousRank": 10,
-      "rankChange": -3
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "5410",
@@ -970,8 +970,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 14,
-      "previousRank": 12,
-      "rankChange": -2
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "5289",
@@ -1042,8 +1042,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 15,
-      "previousRank": 16,
-      "rankChange": 1
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "3558",
@@ -1058,7 +1058,7 @@
       "priceAvg200": 121.15699996948243,
       "volumeRatio": 17.266782248988655,
       "fpe": null,
-      "valuation": 59.772724,
+      "valuation": 63.221157,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1111,8 +1111,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "5489",
@@ -1127,7 +1127,7 @@
       "priceAvg200": 42.511250038146976,
       "volumeRatio": 13.377230514637837,
       "fpe": null,
-      "valuation": 23.428574,
+      "valuation": 24.974619,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1159,7 +1159,6 @@
       ],
       "profiles": [
         "momentum",
-        "value",
         "quality"
       ],
       "qualityScore": 70,
@@ -1182,8 +1181,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 17,
-      "previousRank": 20,
-      "rankChange": 3
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "4147",
@@ -1251,8 +1250,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 18,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "3529",
@@ -1278,7 +1277,7 @@
       "forwardEpsHigh": 51.51,
       "epsGrowthPct": 31.3,
       "analysts": 7,
-      "earningsDate": null,
+      "earningsDate": "2025-07-22",
       "margin": 0.53451,
       "roe": 0.65318,
       "debt": 0.261,
@@ -1322,8 +1321,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 19,
-      "previousRank": 5,
-      "rankChange": -14
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "5490",
@@ -1338,7 +1337,7 @@
       "priceAvg200": 28.780750007629393,
       "volumeRatio": 2.0241674453562735,
       "fpe": null,
-      "valuation": 18.047945,
+      "valuation": 19.094204,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1393,8 +1392,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 20,
-      "previousRank": 8,
-      "rankChange": -12
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
