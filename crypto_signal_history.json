@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:15:20.077205+08:00",
+  "updatedAt": "2026-12-24T00:18:36.484144+08:00",
   "records": [
     {
       "date": "2026-10-27",
@@ -18230,7 +18230,7 @@
     },
     {
       "date": "2026-12-24",
-      "asOf": "2026-12-24T00:15:09.730053+08:00",
+      "asOf": "2026-12-24T00:18:22.885309+08:00",
       "sourceMode": null,
       "signals": [
         {
@@ -18242,14 +18242,14 @@
           "risk": "低",
           "entryStatus": "失效／跌破停損區",
           "entryType": "突破",
-          "signalPrice": 1.00062,
+          "signalPrice": 1.00063,
           "entryLow": 1.0036,
           "entryPrice": 1.0037,
           "entryHigh": 1.0039,
           "stopLoss": 1.0012,
           "takeProfit1": 1.0087,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18258,17 +18258,17 @@
           "historySymbol": "STRKUSDT",
           "score": 65,
           "label": "中性",
-          "risk": "高",
+          "risk": "中",
           "entryStatus": "價格偏高／不追",
           "entryType": "回踩20日線",
-          "signalPrice": 0.0552,
+          "signalPrice": 0.05515,
           "entryLow": 0.045,
           "entryPrice": 0.0471,
           "entryHigh": 0.0489,
           "stopLoss": 0.0389,
           "takeProfit1": 0.073,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18287,7 +18287,7 @@
           "stopLoss": 0.0,
           "takeProfit1": 0.0,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {},
           "referencePrice": 3.87e-06
         },
@@ -18300,14 +18300,14 @@
           "risk": "低",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 0.1221,
+          "signalPrice": 0.1222,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18319,14 +18319,14 @@
           "risk": "高",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 692.7,
+          "signalPrice": 696.2,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18338,14 +18338,14 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 46693.82,
+          "signalPrice": 46733.1,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18357,14 +18357,14 @@
           "risk": "低",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 66.52,
+          "signalPrice": 66.63,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18376,14 +18376,14 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 1499.81,
+          "signalPrice": 1500.09,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18395,14 +18395,14 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 58.6,
+          "signalPrice": 58.63,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18421,7 +18421,7 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18433,14 +18433,14 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 0.04872,
+          "signalPrice": 0.04877,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18459,7 +18459,7 @@
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18471,14 +18471,14 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 0.7615,
+          "signalPrice": 0.7619,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18490,14 +18490,14 @@
           "risk": "低",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 37.75,
+          "signalPrice": 37.74,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
@@ -18509,33 +18509,33 @@
           "risk": "中",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 2.145,
+          "signalPrice": 2.147,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         },
         {
           "ticker": "NVDAB",
           "name": "NVIDIA Tokenized bStocks",
           "historySymbol": "NVDABUSDT",
-          "score": 27,
+          "score": 21,
           "label": "偏弱",
           "risk": "低",
           "entryStatus": "等待",
           "entryType": "暫無訊號",
-          "signalPrice": 136.01,
+          "signalPrice": 136.02,
           "entryLow": null,
           "entryPrice": null,
           "entryHigh": null,
           "stopLoss": null,
           "takeProfit1": null,
           "dataQualityFlags": [],
-          "signalTime": "2026-12-24T00:15:09.730053+08:00",
+          "signalTime": "2026-12-24T00:18:22.885309+08:00",
           "returnsPct": {}
         }
       ]
