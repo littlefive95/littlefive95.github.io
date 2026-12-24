@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-23T22:14:46.664004-05:00",
+  "asOf": "2026-12-23T22:29:33.745807-05:00",
   "date": "2026-12-23",
   "snapshotDate": "2026-12-23",
   "dataMode": "LATEST_CLOSE",
@@ -1467,7 +1467,7 @@
       "exchange": "NasdaqGS",
       "price": 394.02,
       "changePct": 0.474292,
-      "score": 60,
+      "score": 68,
       "label": "高風險觀察",
       "risk": "高",
       "entryStatus": "等待回踩",
@@ -1477,8 +1477,8 @@
       "entryHigh": 391.1,
       "stopLoss": 366.02,
       "takeProfit1": 430.5,
-      "fpe": 182.90271,
-      "epsGrowthPct": 24.70029811004022,
+      "fpe": 182.39049,
+      "epsGrowthPct": 25.050505050505055,
       "volumeRatio": 0.5964321540069308,
       "dataQualityFlags": [
         "Forward PE 異常範圍，已標記供核對"
