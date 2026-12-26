@@ -1,7 +1,7 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-25T23:46:22.885182-05:00",
-  "date": "2026-12-25",
+  "asOf": "2026-12-26T00:01:17.149181-05:00",
+  "date": "2026-12-26",
   "snapshotDate": "2026-12-24",
   "dataMode": "LATEST_CLOSE",
   "rows": [
@@ -1475,7 +1475,7 @@
     }
   ],
   "holiday": [
-    "NYSE market holiday"
+    "Weekend"
   ],
   "note": "尚未設定 Massive/FMP API Key，目前使用 Yahoo 備援與強制納入七巨頭。高分不等於可買進；進場標籤要求進場區、風險與資料品質同時通過。研究/監控工具，不構成投資建議。"
 }
