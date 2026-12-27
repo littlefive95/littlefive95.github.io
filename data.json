@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-26T20:32:30.128281-05:00",
+  "asOf": "2026-12-26T20:47:06.651580-05:00",
   "date": "2026-12-26",
   "snapshotDate": "2026-12-24",
   "dataMode": "LATEST_CLOSE",
@@ -139,7 +139,7 @@
       "exchange": "NasdaqGS",
       "sector": "半導體",
       "price": 398.38,
-      "changePct": -0.3177753,
+      "changePct": -0.317775,
       "marketCap": 1905840619520.0,
       "volume": 9754935.0,
       "averageVolume": 28952387.0,
