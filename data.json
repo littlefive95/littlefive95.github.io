@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-26T19:47:04.266014-05:00",
+  "asOf": "2026-12-26T20:02:24.536116-05:00",
   "date": "2026-12-26",
   "snapshotDate": "2026-12-24",
   "dataMode": "LATEST_CLOSE",
@@ -267,7 +267,7 @@
       "exchange": "NasdaqGS",
       "sector": "科技",
       "price": 133.23,
-      "changePct": 1.6324658,
+      "changePct": 1.63247,
       "marketCap": 525252362240.0,
       "volume": 9261996.0,
       "averageVolume": 22963919.0,
