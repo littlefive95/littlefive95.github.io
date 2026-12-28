@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-29T01:05:01.584367+08:00",
+  "asOf": "2026-12-29T01:20:10.058352+08:00",
   "date": "2026-12-29",
   "snapshotDate": "2026-12-28",
   "dataMode": "LATEST_CLOSE",
@@ -168,7 +168,7 @@
       "forwardEpsHigh": 51.51,
       "epsGrowthPct": 31.3,
       "analysts": 7,
-      "earningsDate": null,
+      "earningsDate": "2025-07-22",
       "margin": 0.53451,
       "roe": 0.65318,
       "debt": 0.261,
