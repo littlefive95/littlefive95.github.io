@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:08:22.705841+08:00",
+  "updatedAt": "2026-12-30T00:22:13.088015+08:00",
   "records": [
     {
       "date": "2026-10-27",
@@ -14291,9 +14291,12 @@
           "signalTime": "2026-12-10T00:28:13.728992+08:00",
           "returnsPct": {
             "1": 0.01,
-            "5": 0.01
+            "5": 0.01,
+            "20": 0.008
           },
-          "referencePrice": 1.0005
+          "referencePrice": 1.0005,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "STRK",
@@ -14390,9 +14393,12 @@
           "signalTime": "2026-12-10T00:28:13.728992+08:00",
           "returnsPct": {
             "1": -5.4336,
-            "5": -14.7335
+            "5": -14.7335,
+            "20": -21.2818
           },
-          "referencePrice": 2.871
+          "referencePrice": 2.871,
+          "stopHitWithin20d": true,
+          "targetHitWithin20d": false
         },
         {
           "ticker": "SOL",
@@ -19447,6 +19453,184 @@
           "takeProfit1": null,
           "dataQualityFlags": [],
           "signalTime": "2026-12-29T00:20:47.931137+08:00",
+          "returnsPct": {}
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "asOf": "2026-12-30T00:21:51.377731+08:00",
+      "sourceMode": null,
+      "signals": [
+        {
+          "ticker": "HOME",
+          "name": "Defi App",
+          "historySymbol": "HOMEUSDT",
+          "score": 78,
+          "label": "優先研究",
+          "risk": "高",
+          "entryStatus": "價格偏高／不追",
+          "entryType": "深度回調",
+          "signalPrice": 0.0143,
+          "entryLow": 0.0077,
+          "entryPrice": 0.0082,
+          "entryHigh": 0.0087,
+          "stopLoss": 0.0054,
+          "takeProfit1": 0.0168,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "ZEC",
+          "name": "Zcash",
+          "historySymbol": "ZECUSDT",
+          "score": 76,
+          "label": "值得觀察",
+          "risk": "高",
+          "entryStatus": "可考慮進場區",
+          "entryType": "深度回調",
+          "signalPrice": 868.7,
+          "entryLow": 836.6494,
+          "entryPrice": 855.6981,
+          "entryHigh": 870.9371,
+          "stopLoss": 756.6446,
+          "takeProfit1": 1249.69,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "SOL",
+          "name": "Solana",
+          "historySymbol": "SOLUSDT",
+          "score": 36,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 59.54,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "SOXLB",
+          "name": "SOXLB",
+          "historySymbol": "SOXLBUSDT",
+          "score": 35,
+          "label": "偏弱",
+          "risk": "低",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 37.82,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "ETH",
+          "name": "Ethereum",
+          "historySymbol": "ETHUSDT",
+          "score": 33,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 1541.04,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "BTC",
+          "name": "Bitcoin",
+          "historySymbol": "BTCUSDT",
+          "score": 27,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 48106.89,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "NEAR",
+          "name": "NEAR Protocol",
+          "historySymbol": "NEARUSDT",
+          "score": 22,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 2.254,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "BNB",
+          "name": "BNB",
+          "historySymbol": "BNBUSDT",
+          "score": 18,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 457.8,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
+          "returnsPct": {}
+        },
+        {
+          "ticker": "XRP",
+          "name": "XRP",
+          "historySymbol": "XRPUSDT",
+          "score": 15,
+          "label": "偏弱",
+          "risk": "中",
+          "entryStatus": "等待",
+          "entryType": "暫無訊號",
+          "signalPrice": 0.75,
+          "entryLow": null,
+          "entryPrice": null,
+          "entryHigh": null,
+          "stopLoss": null,
+          "takeProfit1": null,
+          "dataQualityFlags": [],
+          "signalTime": "2026-12-30T00:21:51.377731+08:00",
           "returnsPct": {}
         }
       ]
