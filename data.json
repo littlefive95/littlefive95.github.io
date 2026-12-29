@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-28T21:35:21.564053-05:00",
+  "asOf": "2026-12-28T21:50:24.989628-05:00",
   "date": "2026-12-28",
   "snapshotDate": "2026-12-28",
   "dataMode": "LATEST_CLOSE",
@@ -191,8 +191,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 4,
-      "rankChange": 1
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "ANET",
@@ -254,8 +254,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 3,
-      "rankChange": -1
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "META",
