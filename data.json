@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-28T23:05:17.104720-05:00",
+  "asOf": "2026-12-28T23:23:23.206890-05:00",
   "date": "2026-12-28",
   "snapshotDate": "2026-12-28",
   "dataMode": "LATEST_CLOSE",
@@ -1420,7 +1420,7 @@
       "stopLoss": null,
       "takeProfit1": null,
       "fpe": 18.760681,
-      "epsGrowthPct": 20.178172507974246,
+      "epsGrowthPct": 22.447478592419934,
       "volumeRatio": 0.48794092317631504,
       "dataQualityFlags": [],
       "quoteSource": "YAHOO",
