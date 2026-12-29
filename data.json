@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-28T20:05:17.705354-05:00",
+  "asOf": "2026-12-28T20:20:26.147344-05:00",
   "date": "2026-12-28",
   "snapshotDate": "2026-12-28",
   "dataMode": "LATEST_CLOSE",
@@ -194,8 +194,8 @@
         "quality"
       ],
       "rank": 3,
-      "previousRank": 4,
-      "rankChange": 1
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "AMD",
@@ -256,8 +256,8 @@
         "quality"
       ],
       "rank": 4,
-      "previousRank": 7,
-      "rankChange": 3
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "META",
@@ -384,8 +384,8 @@
         "quality"
       ],
       "rank": 6,
-      "previousRank": 3,
-      "rankChange": -3
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "STX",
@@ -453,8 +453,8 @@
         "quality"
       ],
       "rank": 7,
-      "previousRank": 20,
-      "rankChange": 13
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "AMZN",
@@ -515,8 +515,8 @@
         "quality"
       ],
       "rank": 8,
-      "previousRank": 11,
-      "rankChange": 3
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "KO",
@@ -577,8 +577,8 @@
         "quality"
       ],
       "rank": 9,
-      "previousRank": 16,
-      "rankChange": 7
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "AMAT",
@@ -643,8 +643,8 @@
         "quality"
       ],
       "rank": 10,
-      "previousRank": 18,
-      "rankChange": 8
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "SHOP",
@@ -706,8 +706,8 @@
         "quality"
       ],
       "rank": 11,
-      "previousRank": 13,
-      "rankChange": 2
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "PLTR",
@@ -769,8 +769,8 @@
         "quality"
       ],
       "rank": 12,
-      "previousRank": 14,
-      "rankChange": 2
+      "previousRank": 12,
+      "rankChange": 0
     },
     {
       "ticker": "DIS",
@@ -831,8 +831,8 @@
         "value"
       ],
       "rank": 13,
-      "previousRank": 15,
-      "rankChange": 2
+      "previousRank": 13,
+      "rankChange": 0
     },
     {
       "ticker": "MSFT",
@@ -896,8 +896,8 @@
         "quality"
       ],
       "rank": 14,
-      "previousRank": 6,
-      "rankChange": -8
+      "previousRank": 14,
+      "rankChange": 0
     },
     {
       "ticker": "LRCX",
@@ -962,8 +962,8 @@
         "quality"
       ],
       "rank": 15,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 15,
+      "rankChange": 0
     },
     {
       "ticker": "ASML",
@@ -1027,8 +1027,8 @@
         "quality"
       ],
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "WDC",
@@ -1092,8 +1092,8 @@
         "quality"
       ],
       "rank": 17,
-      "previousRank": 8,
-      "rankChange": -9
+      "previousRank": 17,
+      "rankChange": 0
     },
     {
       "ticker": "ORCL",
@@ -1157,8 +1157,8 @@
         "quality"
       ],
       "rank": 18,
-      "previousRank": 9,
-      "rankChange": -9
+      "previousRank": 18,
+      "rankChange": 0
     },
     {
       "ticker": "PG",
@@ -1220,8 +1220,8 @@
         "quality"
       ],
       "rank": 19,
-      "previousRank": 10,
-      "rankChange": -9
+      "previousRank": 19,
+      "rankChange": 0
     },
     {
       "ticker": "NVDA",
@@ -1285,8 +1285,8 @@
         "quality"
       ],
       "rank": 20,
-      "previousRank": 17,
-      "rankChange": -3
+      "previousRank": 20,
+      "rankChange": 0
     }
   ],
   "coverage": 100,
