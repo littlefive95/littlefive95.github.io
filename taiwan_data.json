@@ -1,6 +1,6 @@
 {
   "status": "MARKET_CLOSED",
-  "asOf": "2026-12-30T05:36:26.154204+08:00",
+  "asOf": "2026-12-30T06:06:20.985496+08:00",
   "date": "2026-12-30",
   "snapshotDate": "2026-12-29",
   "dataMode": "LATEST_CLOSE",
@@ -138,8 +138,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 2,
-      "previousRank": 8,
-      "rankChange": 6
+      "previousRank": 2,
+      "rankChange": 0
     },
     {
       "ticker": "4153",
@@ -208,8 +208,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 3,
-      "previousRank": 2,
-      "rankChange": -1
+      "previousRank": 3,
+      "rankChange": 0
     },
     {
       "ticker": "4953",
@@ -277,8 +277,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 4,
-      "previousRank": 10,
-      "rankChange": 6
+      "previousRank": 4,
+      "rankChange": 0
     },
     {
       "ticker": "6146",
@@ -300,7 +300,7 @@
       "forwardEps": 13.47,
       "forwardEpsSource": "YAHOO_INFO",
       "forwardEpsAnalysts": 2,
-      "forwardEpsLow": 12.31,
+      "forwardEpsLow": 13.21,
       "forwardEpsHigh": 13.73,
       "epsGrowthPct": 21.8,
       "analysts": 2,
@@ -348,8 +348,8 @@
       "entryStatus": "可考慮進場區",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 5,
-      "previousRank": 3,
-      "rankChange": -2
+      "previousRank": 5,
+      "rankChange": 0
     },
     {
       "ticker": "5536",
@@ -420,8 +420,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "20日高點突破後確認；突破後拉離區間過大不追。",
       "rank": 6,
-      "previousRank": 4,
-      "rankChange": -2
+      "previousRank": 6,
+      "rankChange": 0
     },
     {
       "ticker": "3479",
@@ -487,8 +487,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 7,
-      "previousRank": 5,
-      "rankChange": -2
+      "previousRank": 7,
+      "rankChange": 0
     },
     {
       "ticker": "3227",
@@ -554,8 +554,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 8,
-      "previousRank": 6,
-      "rankChange": -2
+      "previousRank": 8,
+      "rankChange": 0
     },
     {
       "ticker": "3529",
@@ -621,8 +621,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 9,
-      "previousRank": 7,
-      "rankChange": -2
+      "previousRank": 9,
+      "rankChange": 0
     },
     {
       "ticker": "3310",
@@ -637,7 +637,7 @@
       "priceAvg200": 69.0065001296997,
       "volumeRatio": 10.964385972834997,
       "fpe": null,
-      "valuation": 18.713137,
+      "valuation": 18.563831,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -689,8 +689,8 @@
       "entryStatus": "等待回踩",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 10,
-      "previousRank": 9,
-      "rankChange": -1
+      "previousRank": 10,
+      "rankChange": 0
     },
     {
       "ticker": "3580",
@@ -761,8 +761,8 @@
       "entryStatus": "等待",
       "entryNote": "尚未形成可接受的多頭趨勢／回踩結構。",
       "rank": 11,
-      "previousRank": 16,
-      "rankChange": 5
+      "previousRank": 11,
+      "rankChange": 0
     },
     {
       "ticker": "5474",
@@ -915,7 +915,7 @@
       "priceAvg200": 49.19574989318848,
       "volumeRatio": 1.534766644855096,
       "fpe": null,
-      "valuation": 90.149254,
+      "valuation": 95.87302,
       "valuationSource": "PE",
       "fpeSource": null,
       "valuationConfidence": 50,
@@ -1105,8 +1105,8 @@
       "entryStatus": "價格偏高／不追",
       "entryNote": "等待更深支撐區才評估。",
       "rank": 16,
-      "previousRank": null,
-      "rankChange": null
+      "previousRank": 16,
+      "rankChange": 0
     },
     {
       "ticker": "6199",
@@ -1400,8 +1400,5 @@
   "holiday": [
     "Outside Taiwan cash-session; latest completed trading day shown"
   ],
-  "note": "目前非台股即時交易時段；顯示最近交易日 2026-12-29 收盤 TOP 20，並維持量化排序，研究/監控工具，不構成投資建議。",
-  "fallback": true,
-  "refreshCheckedAt": "2026-12-30T05:54:24.096317+08:00",
-  "refreshError": "Yahoo Finance Taiwan fallback unavailable: HTTP Error 401: "
+  "note": "目前非台股即時交易時段；顯示最近交易日 2026-12-29 收盤 TOP 20，並維持量化排序，研究/監控工具，不構成投資建議。"
 }
