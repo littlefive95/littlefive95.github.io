@@ -1,6 +1,6 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-30T22:37:10.160049+08:00",
+  "asOf": "2026-12-30T22:52:13.431772+08:00",
   "date": "2026-12-30",
   "snapshotDate": "2026-12-30",
   "dataMode": "INTRADAY",
@@ -301,7 +301,7 @@
       "forwardEps": 13.47,
       "forwardEpsSource": "YAHOO_INFO",
       "forwardEpsAnalysts": 2,
-      "forwardEpsLow": 13.21,
+      "forwardEpsLow": 13.2,
       "forwardEpsHigh": 13.73,
       "epsGrowthPct": 21.8,
       "analysts": 2,
