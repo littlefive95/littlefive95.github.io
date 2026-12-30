@@ -1,8 +1,8 @@
 {
   "status": "LIVE",
-  "asOf": "2026-12-29T23:51:28.706529-05:00",
-  "date": "2026-12-29",
-  "snapshotDate": "2026-12-29",
+  "asOf": "2026-12-30T00:06:43.333225-05:00",
+  "date": "2026-12-30",
+  "snapshotDate": "2026-12-30",
   "dataMode": "LATEST_CLOSE",
   "rows": [
     {
@@ -1171,9 +1171,9 @@
       "marketCap": 986720567296.0,
       "volume": 11950506.0,
       "averageVolume": 22920761.0,
-      "fpe": 38.599262,
-      "forwardEps": 3.2283,
-      "epsGrowthPct": 11.720572255175421,
+      "fpe": 38.613018,
+      "forwardEps": 3.22715,
+      "epsGrowthPct": 11.680774634727054,
       "analysts": 42,
       "priceAvg50": 124.77220031738281,
       "priceAvg200": 118.81504978179932,
